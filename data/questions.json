@@ -1,0 +1,3407 @@
+[
+  {
+    "id": 1,
+    "title": "Oscillations and resonance",
+    "description": "SHM, energy, damping and driven motion",
+    "questions": [
+      {
+        "id": "1-1",
+        "question": "What condition defines simple harmonic motion?",
+        "answer": "The restoring force is proportional to −x",
+        "distractors": [
+          "The force is constant",
+          "The force is proportional to velocity",
+          "The acceleration is always zero"
+        ],
+        "explanation": "F = −kx gives acceleration opposite and proportional to displacement."
+      },
+      {
+        "id": "1-2",
+        "question": "In x = A cos(ωt + φ), what is A?",
+        "answer": "Maximum displacement from equilibrium",
+        "distractors": [
+          "Distance travelled per cycle",
+          "Angular frequency",
+          "Initial velocity"
+        ],
+        "explanation": "Amplitude is the largest magnitude of displacement, measured in metres."
+      },
+      {
+        "id": "1-3",
+        "question": "How are period and angular frequency related?",
+        "answer": "T = 2π/ω",
+        "distractors": [
+          "T = ω/2π",
+          "T = 1/ω²",
+          "T = 2πω"
+        ],
+        "explanation": "One cycle advances the phase by 2π radians, so ωT = 2π."
+      },
+      {
+        "id": "1-4",
+        "question": "For a spring–mass oscillator, what is its natural angular frequency?",
+        "answer": "√(k/m)",
+        "distractors": [
+          "√(m/k)",
+          "k/m",
+          "2π√(m/k)"
+        ],
+        "explanation": "Combining ma = −kx with a = −ω²x gives ω² = k/m."
+      },
+      {
+        "id": "1-5",
+        "question": "What is the acceleration in SHM?",
+        "answer": "a = −ω²x",
+        "distractors": [
+          "a = ωx",
+          "a = −ωv",
+          "a = Aω"
+        ],
+        "explanation": "Acceleration always points toward equilibrium and grows with displacement."
+      },
+      {
+        "id": "1-6",
+        "question": "Where is the speed of a harmonic oscillator greatest?",
+        "answer": "At equilibrium",
+        "distractors": [
+          "At either turning point",
+          "At maximum potential energy",
+          "At maximum displacement"
+        ],
+        "explanation": "At equilibrium the potential energy is minimum and kinetic energy is maximum."
+      },
+      {
+        "id": "1-7",
+        "question": "Where does an oscillator have zero speed?",
+        "answer": "At the turning points",
+        "distractors": [
+          "At equilibrium only",
+          "At every quarter wavelength in space",
+          "At every instant"
+        ],
+        "explanation": "At a turning point the displacement reverses direction, so instantaneous velocity is zero."
+      },
+      {
+        "id": "1-8",
+        "question": "What is the maximum speed in SHM?",
+        "answer": "Aω",
+        "distractors": [
+          "Aω²",
+          "A/ω",
+          "ω/A"
+        ],
+        "explanation": "Differentiating x = A cos(ωt + φ) gives v = −Aω sin(ωt + φ)."
+      },
+      {
+        "id": "1-9",
+        "question": "What is the total energy of an ideal spring oscillator?",
+        "answer": "kA²/2",
+        "distractors": [
+          "kA/2",
+          "mA²/2",
+          "kA²"
+        ],
+        "explanation": "At a turning point all energy is spring potential energy, kA²/2."
+      },
+      {
+        "id": "1-10",
+        "question": "If the oscillation amplitude doubles, how does total energy change?",
+        "answer": "It increases fourfold",
+        "distractors": [
+          "It doubles",
+          "It halves",
+          "It remains constant"
+        ],
+        "explanation": "Total energy is proportional to A², so replacing A by 2A multiplies energy by four."
+      },
+      {
+        "id": "1-11",
+        "question": "If the attached mass becomes four times larger, what happens to the spring period?",
+        "answer": "It doubles",
+        "distractors": [
+          "It halves",
+          "It becomes four times larger",
+          "It is unchanged"
+        ],
+        "explanation": "T = 2π√(m/k), so a fourfold mass gives a twofold period."
+      },
+      {
+        "id": "1-12",
+        "question": "What is the small-angle period of a simple pendulum?",
+        "answer": "2π√(ℓ/g)",
+        "distractors": [
+          "2π√(g/ℓ)",
+          "2π√(m/g)",
+          "√(ℓ/g)/2π"
+        ],
+        "explanation": "The small-angle restoring torque produces angular frequency √(g/ℓ)."
+      },
+      {
+        "id": "1-13",
+        "question": "When is the simple-pendulum SHM approximation valid?",
+        "answer": "When the angular displacement is small",
+        "distractors": [
+          "Only when its mass is small",
+          "Only in a vacuum",
+          "At every angular amplitude"
+        ],
+        "explanation": "For small angles in radians, sin θ ≈ θ, making the restoring torque linear."
+      },
+      {
+        "id": "1-14",
+        "question": "What does the phase constant φ specify?",
+        "answer": "The oscillator's position in its cycle at t = 0",
+        "distractors": [
+          "Its energy loss per cycle",
+          "Its mass",
+          "Its spring constant"
+        ],
+        "explanation": "Initial displacement and velocity determine the initial phase."
+      },
+      {
+        "id": "1-15",
+        "question": "What is the displacement–velocity phase difference in SHM?",
+        "answer": "π/2 radians",
+        "distractors": [
+          "0 radians",
+          "π radians",
+          "2π radians"
+        ],
+        "explanation": "Displacement and velocity follow cosine and negative sine, a quarter-cycle apart."
+      },
+      {
+        "id": "1-16",
+        "question": "What is the effect of damping on an unforced oscillator?",
+        "answer": "Mechanical energy decreases with time",
+        "distractors": [
+          "Mechanical energy increases forever",
+          "Its amplitude must stay constant",
+          "Its restoring force vanishes"
+        ],
+        "explanation": "Dissipative forces convert mechanical energy into other forms, usually heat."
+      },
+      {
+        "id": "1-17",
+        "question": "For A(t) = A₀e^(−t/τ), what is the amplitude after time τ?",
+        "answer": "A₀/e",
+        "distractors": [
+          "A₀/2",
+          "Zero",
+          "eA₀"
+        ],
+        "explanation": "Substitute t = τ into the exponential envelope."
+      },
+      {
+        "id": "1-18",
+        "question": "What is resonance in a weakly damped driven oscillator?",
+        "answer": "A large response when driving frequency is near natural frequency",
+        "distractors": [
+          "Zero motion at every frequency",
+          "Motion only at zero frequency",
+          "A response independent of frequency"
+        ],
+        "explanation": "Near resonance, repeated driving transfers energy efficiently into the oscillation."
+      },
+      {
+        "id": "1-19",
+        "question": "What does a larger quality factor Q usually indicate?",
+        "answer": "Weaker damping and a narrower resonance peak",
+        "distractors": [
+          "Stronger damping and a broader peak",
+          "No restoring force",
+          "A smaller natural frequency in all systems"
+        ],
+        "explanation": "High-Q oscillators lose a smaller fraction of their stored energy each cycle."
+      },
+      {
+        "id": "1-20",
+        "question": "Equal-amplitude perpendicular oscillations have the same frequency and phase difference π/2. What path results?",
+        "answer": "A circle",
+        "distractors": [
+          "A straight line",
+          "A parabola",
+          "A hyperbola"
+        ],
+        "explanation": "For x = A cos ωt and y = A sin ωt, x² + y² = A²."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Mechanical and electromagnetic waves",
+    "description": "Wave motion, energy transport, reflection and Maxwell's equations",
+    "questions": [
+      {
+        "id": "2-1",
+        "question": "What does a travelling wave primarily transport?",
+        "answer": "Energy",
+        "distractors": [
+          "A permanent bulk flow of all medium particles",
+          "Only electric charge",
+          "Only rest mass"
+        ],
+        "explanation": "Medium particles generally oscillate locally while energy propagates."
+      },
+      {
+        "id": "2-2",
+        "question": "Which wave requires a material medium?",
+        "answer": "A sound wave in air",
+        "distractors": [
+          "Visible light",
+          "An X-ray",
+          "A radio wave in vacuum"
+        ],
+        "explanation": "Sound is mechanical and needs interacting particles to propagate."
+      },
+      {
+        "id": "2-3",
+        "question": "In a transverse wave, how do particles oscillate?",
+        "answer": "Perpendicular to wave propagation",
+        "distractors": [
+          "Parallel to wave propagation",
+          "Only in circles",
+          "Without any displacement"
+        ],
+        "explanation": "Transverse describes displacement perpendicular to the direction of travel."
+      },
+      {
+        "id": "2-4",
+        "question": "In a longitudinal sound wave, how do air particles oscillate?",
+        "answer": "Parallel to wave propagation",
+        "distractors": [
+          "Perpendicular to propagation",
+          "Only vertically",
+          "Only along circular paths"
+        ],
+        "explanation": "Compressions and rarefactions arise from back-and-forth motion along the propagation direction."
+      },
+      {
+        "id": "2-5",
+        "question": "What is the relationship between wave speed, frequency and wavelength?",
+        "answer": "v = fλ",
+        "distractors": [
+          "v = f/λ",
+          "v = λ/f",
+          "v = f + λ"
+        ],
+        "explanation": "A crest travels one wavelength during one period: v = λ/T = fλ."
+      },
+      {
+        "id": "2-6",
+        "question": "A wave has f = 50 Hz and λ = 2 m. What is its speed?",
+        "answer": "100 m/s",
+        "distractors": [
+          "25 m/s",
+          "52 m/s",
+          "0.04 m/s"
+        ],
+        "explanation": "Use v = fλ = 50 × 2 = 100 m/s."
+      },
+      {
+        "id": "2-7",
+        "question": "What is the wave number k?",
+        "answer": "2π/λ",
+        "distractors": [
+          "2πλ",
+          "λ/2π",
+          "1/f"
+        ],
+        "explanation": "The phase changes by 2π radians over a distance of one wavelength."
+      },
+      {
+        "id": "2-8",
+        "question": "Which expression describes a sinusoidal wave moving in the +x direction?",
+        "answer": "y = A cos(kx − ωt)",
+        "distractors": [
+          "y = A cos(kx + ωt)",
+          "y = A cos(ωt) only",
+          "y = A cos(kx) only"
+        ],
+        "explanation": "Constant phase kx − ωt = constant moves toward increasing x as time increases."
+      },
+      {
+        "id": "2-9",
+        "question": "What sets the speed of a transverse wave on a stretched string?",
+        "answer": "√(F/μ)",
+        "distractors": [
+          "√(μ/F)",
+          "Fμ",
+          "F/μ²"
+        ],
+        "explanation": "F is tension and μ is mass per unit length; v = √(F/μ)."
+      },
+      {
+        "id": "2-10",
+        "question": "If string tension increases fourfold while μ is fixed, how does speed change?",
+        "answer": "It doubles",
+        "distractors": [
+          "It becomes four times larger",
+          "It halves",
+          "It is unchanged"
+        ],
+        "explanation": "Speed is proportional to √F."
+      },
+      {
+        "id": "2-11",
+        "question": "How does average power in a sinusoidal string wave depend on amplitude?",
+        "answer": "It is proportional to A²",
+        "distractors": [
+          "It is proportional to A",
+          "It is inversely proportional to A",
+          "It does not depend on A"
+        ],
+        "explanation": "For fixed μ, v and ω, average power is μvω²A²/2."
+      },
+      {
+        "id": "2-12",
+        "question": "What is wave intensity?",
+        "answer": "Average power per unit area",
+        "distractors": [
+          "Energy per unit mass",
+          "Force per unit length",
+          "Frequency per unit area"
+        ],
+        "explanation": "Intensity measures the rate of energy transfer through unit area, in W/m²."
+      },
+      {
+        "id": "2-13",
+        "question": "For an isotropic point source without absorption, how does intensity depend on distance r?",
+        "answer": "I ∝ 1/r²",
+        "distractors": [
+          "I ∝ r²",
+          "I ∝ 1/r",
+          "I is independent of r"
+        ],
+        "explanation": "The same power spreads over sphere area 4πr²."
+      },
+      {
+        "id": "2-14",
+        "question": "How does a pulse reflect from an ideal fixed end?",
+        "answer": "It is inverted",
+        "distractors": [
+          "It keeps its orientation",
+          "It disappears without reflection",
+          "It doubles its speed"
+        ],
+        "explanation": "The fixed boundary requires zero displacement, producing a phase reversal."
+      },
+      {
+        "id": "2-15",
+        "question": "How does a displacement pulse reflect from an ideal free end?",
+        "answer": "Without inversion",
+        "distractors": [
+          "With inversion",
+          "With zero wavelength",
+          "As an electromagnetic wave"
+        ],
+        "explanation": "A free end can move, so the reflected displacement pulse retains its orientation."
+      },
+      {
+        "id": "2-16",
+        "question": "What happens to the observed sound frequency as a source approaches a stationary observer?",
+        "answer": "It increases",
+        "distractors": [
+          "It decreases",
+          "It becomes zero",
+          "It always stays equal to the emitted frequency"
+        ],
+        "explanation": "Approaching motion reduces the spacing between arriving wavefronts."
+      },
+      {
+        "id": "2-17",
+        "question": "In a plane electromagnetic wave in vacuum, how are E, B and propagation oriented?",
+        "answer": "Mutually perpendicular",
+        "distractors": [
+          "All parallel",
+          "E parallel to B, both perpendicular to travel",
+          "E parallel to travel, B perpendicular"
+        ],
+        "explanation": "Electromagnetic waves are transverse; the propagation direction follows E × B."
+      },
+      {
+        "id": "2-18",
+        "question": "What is E/B for a plane electromagnetic wave in vacuum?",
+        "answer": "c",
+        "distractors": [
+          "1/c",
+          "c²",
+          "1"
+        ],
+        "explanation": "The electric- and magnetic-field magnitudes satisfy E = cB."
+      },
+      {
+        "id": "2-19",
+        "question": "What does the Poynting vector describe?",
+        "answer": "Electromagnetic energy flow per unit area per unit time",
+        "distractors": [
+          "Electric charge density",
+          "Magnetic monopole density",
+          "Mechanical displacement"
+        ],
+        "explanation": "S = E × B/μ₀ gives the energy-flow direction and power per area in vacuum."
+      },
+      {
+        "id": "2-20",
+        "question": "For normally incident light of intensity I, what pressure acts on a perfect reflector?",
+        "answer": "2I/c",
+        "distractors": [
+          "I/c",
+          "Ic",
+          "I/(2c)"
+        ],
+        "explanation": "Reflection reverses photon momentum, doubling the transfer compared with complete absorption."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Alternating current",
+    "description": "Phasors, RMS, reactance and series RLC resonance",
+    "questions": [
+      {
+        "id": "3-1",
+        "question": "What is the phase difference between voltage and current in an ideal resistor?",
+        "answer": "0°",
+        "distractors": [
+          "90°",
+          "180°",
+          "45°"
+        ],
+        "explanation": "Ohm's law v = iR makes current and voltage rise and fall together."
+      },
+      {
+        "id": "3-2",
+        "question": "For sinusoidal current, how is RMS current related to peak current?",
+        "answer": "Iᵣₘₛ = Iₘₐₓ/√2",
+        "distractors": [
+          "Iᵣₘₛ = Iₘₐₓ/2",
+          "Iᵣₘₛ = √2 Iₘₐₓ",
+          "Iᵣₘₛ = 2Iₘₐₓ"
+        ],
+        "explanation": "The mean of sin² over a full cycle is 1/2; take the square root."
+      },
+      {
+        "id": "3-3",
+        "question": "A sinusoidal voltage has a peak of 100 V. What is its RMS value?",
+        "answer": "70.7 V",
+        "distractors": [
+          "50 V",
+          "141.4 V",
+          "100 V"
+        ],
+        "explanation": "Vᵣₘₛ = 100/√2 ≈ 70.7 V."
+      },
+      {
+        "id": "3-4",
+        "question": "What is the average value of a purely sinusoidal current over a complete cycle?",
+        "answer": "Zero",
+        "distractors": [
+          "Its peak value",
+          "Its RMS value",
+          "Half its RMS value"
+        ],
+        "explanation": "Positive and negative halves cancel; this differs from RMS current."
+      },
+      {
+        "id": "3-5",
+        "question": "In an ideal inductor, current does what relative to voltage?",
+        "answer": "Lags by 90°",
+        "distractors": [
+          "Leads by 90°",
+          "Is in phase",
+          "Lags by 180°"
+        ],
+        "explanation": "With v = L di/dt, sinusoidal voltage leads the resulting current by a quarter-cycle."
+      },
+      {
+        "id": "3-6",
+        "question": "In an ideal capacitor, current does what relative to voltage?",
+        "answer": "Leads by 90°",
+        "distractors": [
+          "Lags by 90°",
+          "Is in phase",
+          "Leads by 180°"
+        ],
+        "explanation": "The relation i = C dv/dt makes current lead capacitor voltage by a quarter-cycle."
+      },
+      {
+        "id": "3-7",
+        "question": "What is inductive reactance?",
+        "answer": "Xᴸ = ωL",
+        "distractors": [
+          "Xᴸ = 1/(ωL)",
+          "Xᴸ = ω/L",
+          "Xᴸ = L/ω"
+        ],
+        "explanation": "Inductive reactance rises linearly with angular frequency and inductance."
+      },
+      {
+        "id": "3-8",
+        "question": "What is capacitive reactance?",
+        "answer": "Xᶜ = 1/(ωC)",
+        "distractors": [
+          "Xᶜ = ωC",
+          "Xᶜ = C/ω",
+          "Xᶜ = ω/C"
+        ],
+        "explanation": "A capacitor opposes low-frequency current more strongly than high-frequency current."
+      },
+      {
+        "id": "3-9",
+        "question": "If frequency doubles, what happens to inductive reactance?",
+        "answer": "It doubles",
+        "distractors": [
+          "It halves",
+          "It becomes four times larger",
+          "It stays constant"
+        ],
+        "explanation": "Xᴸ = 2πfL is proportional to frequency."
+      },
+      {
+        "id": "3-10",
+        "question": "If frequency doubles, what happens to capacitive reactance?",
+        "answer": "It halves",
+        "distractors": [
+          "It doubles",
+          "It becomes four times larger",
+          "It stays constant"
+        ],
+        "explanation": "Xᶜ = 1/(2πfC) is inversely proportional to frequency."
+      },
+      {
+        "id": "3-11",
+        "question": "What is the magnitude of impedance in a series RLC circuit?",
+        "answer": "√[R² + (Xᴸ − Xᶜ)²]",
+        "distractors": [
+          "R + Xᴸ + Xᶜ",
+          "√[R² + (Xᴸ + Xᶜ)²]",
+          "R² + Xᴸ − Xᶜ"
+        ],
+        "explanation": "Resistive and net reactive voltage components are perpendicular in the phasor diagram."
+      },
+      {
+        "id": "3-12",
+        "question": "What is the SI unit of impedance?",
+        "answer": "Ohm",
+        "distractors": [
+          "Henry",
+          "Farad",
+          "Watt"
+        ],
+        "explanation": "Impedance relates voltage to current and has unit V/A = Ω."
+      },
+      {
+        "id": "3-13",
+        "question": "What is the condition for series RLC resonance?",
+        "answer": "Xᴸ = Xᶜ",
+        "distractors": [
+          "R = 0 in every case",
+          "Xᴸ = 0 and Xᶜ = 0",
+          "Xᴸ = R + Xᶜ"
+        ],
+        "explanation": "Inductive and capacitive reactances cancel, leaving impedance R."
+      },
+      {
+        "id": "3-14",
+        "question": "What is the resonance angular frequency of an ideal series RLC circuit?",
+        "answer": "1/√(LC)",
+        "distractors": [
+          "√(LC)",
+          "L/C",
+          "R/L"
+        ],
+        "explanation": "Set ωL = 1/(ωC), giving ω²LC = 1."
+      },
+      {
+        "id": "3-15",
+        "question": "At series resonance with R > 0, what is the impedance magnitude?",
+        "answer": "R",
+        "distractors": [
+          "Zero",
+          "Xᴸ + Xᶜ",
+          "Infinite"
+        ],
+        "explanation": "The net reactance vanishes, but the resistance remains."
+      },
+      {
+        "id": "3-16",
+        "question": "At resonance and fixed source RMS voltage, the series RLC current is what?",
+        "answer": "Maximum",
+        "distractors": [
+          "Zero",
+          "Minimum",
+          "Independent of R"
+        ],
+        "explanation": "Iᵣₘₛ = Vᵣₘₛ/Z is largest when Z reaches its minimum R."
+      },
+      {
+        "id": "3-17",
+        "question": "What is average real power in an AC circuit?",
+        "answer": "VᵣₘₛIᵣₘₛ cos φ",
+        "distractors": [
+          "VᵣₘₛIᵣₘₛ sin φ",
+          "VₘₐₓIₘₐₓ",
+          "Vᵣₘₛ/Iᵣₘₛ"
+        ],
+        "explanation": "Only the in-phase component of current contributes to net energy consumption."
+      },
+      {
+        "id": "3-18",
+        "question": "What is the average power consumed by an ideal inductor over a complete cycle?",
+        "answer": "Zero",
+        "distractors": [
+          "VᵣₘₛIᵣₘₛ",
+          "Iᵣₘₛ²L",
+          "Its peak stored energy"
+        ],
+        "explanation": "An ideal inductor stores and returns energy without net dissipation."
+      },
+      {
+        "id": "3-19",
+        "question": "A series circuit has R = 3 Ω and net reactance 4 Ω. What is Z?",
+        "answer": "5 Ω",
+        "distractors": [
+          "7 Ω",
+          "1 Ω",
+          "25 Ω"
+        ],
+        "explanation": "Z = √(3² + 4²) = 5 Ω."
+      },
+      {
+        "id": "3-20",
+        "question": "What does the power factor equal in a series RLC circuit?",
+        "answer": "cos φ = R/Z",
+        "distractors": [
+          "cos φ = Z/R",
+          "cos φ = Xᴸ/Xᶜ",
+          "cos φ = RZ"
+        ],
+        "explanation": "The resistive voltage component is IR, while source voltage magnitude is IZ."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Geometric optics",
+    "description": "Reflection, refraction, mirrors and lenses",
+    "questions": [
+      {
+        "id": "4-1",
+        "question": "When is the ray approximation most appropriate?",
+        "answer": "When wavelength is much smaller than relevant apertures",
+        "distractors": [
+          "When wavelength exceeds every object size",
+          "Only for X-rays",
+          "Only inside glass"
+        ],
+        "explanation": "Diffraction is relatively small when the wavelength is much smaller than the geometric dimensions."
+      },
+      {
+        "id": "4-2",
+        "question": "How are angles in the law of reflection measured?",
+        "answer": "From the normal to the surface",
+        "distractors": [
+          "From the surface",
+          "From the reflected ray only",
+          "From the optical axis in every situation"
+        ],
+        "explanation": "Both incidence and reflection angles are measured relative to the local normal."
+      },
+      {
+        "id": "4-3",
+        "question": "What is the law of reflection?",
+        "answer": "θᵣ = θᵢ",
+        "distractors": [
+          "θᵣ = 2θᵢ",
+          "θᵣ = θᵢ/2",
+          "θᵣ + θᵢ = 90°"
+        ],
+        "explanation": "The reflected ray makes the same angle with the normal as the incident ray."
+      },
+      {
+        "id": "4-4",
+        "question": "What is refractive index n?",
+        "answer": "c/v",
+        "distractors": [
+          "v/c",
+          "cv",
+          "c + v"
+        ],
+        "explanation": "n compares vacuum light speed c with phase speed v in the medium."
+      },
+      {
+        "id": "4-5",
+        "question": "What is Snell's law?",
+        "answer": "n₁ sin θ₁ = n₂ sin θ₂",
+        "distractors": [
+          "n₁ cos θ₁ = n₂ cos θ₂",
+          "n₁θ₂ = n₂θ₁ for all angles",
+          "n₁ + n₂ = sin θ₁"
+        ],
+        "explanation": "Snell's law relates incidence and refraction angles measured from the normal."
+      },
+      {
+        "id": "4-6",
+        "question": "When light enters a higher-index medium obliquely, it bends how?",
+        "answer": "Toward the normal",
+        "distractors": [
+          "Away from the normal",
+          "Always through 90°",
+          "Without any change in direction"
+        ],
+        "explanation": "Increasing n reduces sin θ according to Snell's law."
+      },
+      {
+        "id": "4-7",
+        "question": "Which quantity stays unchanged when light refracts at a stationary boundary?",
+        "answer": "Frequency",
+        "distractors": [
+          "Speed",
+          "Wavelength",
+          "Direction in every case"
+        ],
+        "explanation": "The oscillation frequency is set by the source; speed and wavelength can change."
+      },
+      {
+        "id": "4-8",
+        "question": "Light travels in glass with n = 1.5. What is its speed?",
+        "answer": "2.0 × 10⁸ m/s",
+        "distractors": [
+          "4.5 × 10⁸ m/s",
+          "3.0 × 10⁸ m/s",
+          "1.5 × 10⁸ m/s"
+        ],
+        "explanation": "v = c/n ≈ 3.0 × 10⁸/1.5."
+      },
+      {
+        "id": "4-9",
+        "question": "What conditions permit total internal reflection?",
+        "answer": "Travel from higher to lower index above the critical angle",
+        "distractors": [
+          "Travel from lower to higher index at any angle",
+          "Normal incidence into glass",
+          "Any reflection from metal"
+        ],
+        "explanation": "A refracted propagating ray is impossible above the critical angle when n₁ > n₂."
+      },
+      {
+        "id": "4-10",
+        "question": "For n₁ > n₂, what defines the critical angle?",
+        "answer": "sin θᶜ = n₂/n₁",
+        "distractors": [
+          "sin θᶜ = n₁/n₂",
+          "tan θᶜ = n₁/n₂",
+          "cos θᶜ = n₂/n₁"
+        ],
+        "explanation": "At the critical angle the refracted ray is at 90° to the normal."
+      },
+      {
+        "id": "4-11",
+        "question": "What principle guides light along a step-index optical fibre?",
+        "answer": "Total internal reflection",
+        "distractors": [
+          "Radioactive decay",
+          "Photoelectric emission",
+          "Nuclear resonance"
+        ],
+        "explanation": "A higher-index core and lower-index cladding can confine suitable rays by total internal reflection."
+      },
+      {
+        "id": "4-12",
+        "question": "What is dispersion?",
+        "answer": "Refractive index depends on wavelength",
+        "distractors": [
+          "Frequency changes at every boundary",
+          "Light loses all energy in glass",
+          "All colours always travel equally fast in matter"
+        ],
+        "explanation": "Different wavelengths can refract through different angles, separating colours."
+      },
+      {
+        "id": "4-13",
+        "question": "What does Huygens's principle say?",
+        "answer": "Each wavefront point acts as a source of secondary wavelets",
+        "distractors": [
+          "Light always follows circular rays",
+          "Only particles can produce light",
+          "Wave speed is independent of medium"
+        ],
+        "explanation": "The next wavefront is the envelope of secondary wavelets."
+      },
+      {
+        "id": "4-14",
+        "question": "What does Fermat's principle describe?",
+        "answer": "The optical travel time is stationary along the actual path",
+        "distractors": [
+          "The geometric distance is always greatest",
+          "All rays have identical wavelengths",
+          "Only straight paths are possible"
+        ],
+        "explanation": "Stationary travel time leads to the laws of reflection and refraction."
+      },
+      {
+        "id": "4-15",
+        "question": "What is the focal length of a paraxial concave spherical mirror of radius R?",
+        "answer": "R/2",
+        "distractors": [
+          "R",
+          "2R",
+          "R/4"
+        ],
+        "explanation": "Parallel paraxial rays meet halfway between the mirror vertex and its centre of curvature."
+      },
+      {
+        "id": "4-16",
+        "question": "For a real object in front of a convex mirror, what image forms?",
+        "answer": "Virtual, upright and reduced",
+        "distractors": [
+          "Real, inverted and enlarged",
+          "Real, upright and equal-sized",
+          "Virtual, inverted and enlarged"
+        ],
+        "explanation": "Reflected rays diverge; their backward extensions meet behind the convex mirror."
+      },
+      {
+        "id": "4-17",
+        "question": "A real object lies inside the focal length of a converging lens. What image forms?",
+        "answer": "Virtual, upright and enlarged",
+        "distractors": [
+          "Real, inverted and reduced",
+          "Real, inverted and enlarged",
+          "Virtual, inverted and reduced"
+        ],
+        "explanation": "The emerging rays diverge and appear to originate from an enlarged image on the object side."
+      },
+      {
+        "id": "4-18",
+        "question": "For a real object, what image does a diverging thin lens produce?",
+        "answer": "Virtual, upright and reduced",
+        "distractors": [
+          "Real, inverted and enlarged",
+          "Real, upright and reduced",
+          "Virtual, inverted and enlarged"
+        ],
+        "explanation": "A diverging lens makes rays spread; their backward extensions form a reduced virtual image."
+      },
+      {
+        "id": "4-19",
+        "question": "A converging lens has f = 10 cm and object distance p = 30 cm. What is q?",
+        "answer": "15 cm",
+        "distractors": [
+          "20 cm",
+          "30 cm",
+          "−15 cm"
+        ],
+        "explanation": "Using 1/f = 1/p + 1/q gives 1/q = 1/10 − 1/30 = 1/15 cm⁻¹."
+      },
+      {
+        "id": "4-20",
+        "question": "With the real-is-positive distance convention, what is lateral magnification?",
+        "answer": "M = −q/p",
+        "distractors": [
+          "M = p/q",
+          "M = p + q",
+          "M = fq"
+        ],
+        "explanation": "The distance ratio gives image scale; the minus sign indicates inversion for a real image."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Interference and diffraction",
+    "description": "Young's experiment, single slits, gratings and resolution",
+    "questions": [
+      {
+        "id": "5-1",
+        "question": "What does constructive interference require for two waves?",
+        "answer": "A phase difference equal to an integer multiple of 2π",
+        "distractors": [
+          "A phase difference of π only",
+          "Different frequencies in every case",
+          "Zero amplitude in both waves"
+        ],
+        "explanation": "In-phase contributions reinforce each other."
+      },
+      {
+        "id": "5-2",
+        "question": "What path difference gives destructive interference of equal-amplitude coherent waves?",
+        "answer": "Δ = (m + 1/2)λ",
+        "distractors": [
+          "Δ = mλ",
+          "Δ = 2mλ only",
+          "Δ = 0"
+        ],
+        "explanation": "An odd half-wavelength path difference produces a phase difference of an odd multiple of π."
+      },
+      {
+        "id": "5-3",
+        "question": "What does coherence mean?",
+        "answer": "A stable relative phase",
+        "distractors": [
+          "Identical intensity only",
+          "Opposite propagation directions only",
+          "Absence of frequency"
+        ],
+        "explanation": "A stable phase relation keeps interference fringes from washing out over time."
+      },
+      {
+        "id": "5-4",
+        "question": "Why can two slits illuminated by one monochromatic source act coherently?",
+        "answer": "Both are driven by the same incident wave",
+        "distractors": [
+          "Each slit creates a different random frequency",
+          "The slits absorb all light",
+          "The screen sets their phases independently"
+        ],
+        "explanation": "Splitting the same wave produces a stable relative phase between the slit outputs."
+      },
+      {
+        "id": "5-5",
+        "question": "What is the condition for double-slit bright fringes?",
+        "answer": "d sin θ = mλ",
+        "distractors": [
+          "d sin θ = (m + 1/2)λ",
+          "a sin θ = 0 only",
+          "d cos θ = mλ"
+        ],
+        "explanation": "The path difference between slit waves must be an integer number of wavelengths."
+      },
+      {
+        "id": "5-6",
+        "question": "For small angles, what is double-slit fringe spacing?",
+        "answer": "Δy = λL/d",
+        "distractors": [
+          "Δy = dL/λ",
+          "Δy = λd/L",
+          "Δy = L/(λd)"
+        ],
+        "explanation": "Adjacent bright orders differ by one wavelength in path difference."
+      },
+      {
+        "id": "5-7",
+        "question": "If the slit separation doubles, how does fringe spacing change?",
+        "answer": "It halves",
+        "distractors": [
+          "It doubles",
+          "It increases fourfold",
+          "It stays constant"
+        ],
+        "explanation": "Fringe spacing is inversely proportional to slit separation d."
+      },
+      {
+        "id": "5-8",
+        "question": "If wavelength increases with L and d fixed, what happens to fringe spacing?",
+        "answer": "It increases",
+        "distractors": [
+          "It decreases",
+          "It remains constant",
+          "Every fringe disappears"
+        ],
+        "explanation": "Δy = λL/d grows linearly with wavelength."
+      },
+      {
+        "id": "5-9",
+        "question": "For λ = 500 nm, L = 2 m and d = 0.5 mm, what is fringe spacing?",
+        "answer": "2 mm",
+        "distractors": [
+          "0.2 mm",
+          "20 mm",
+          "0.02 mm"
+        ],
+        "explanation": "Convert to SI: Δy = (500 × 10⁻⁹)(2)/(0.5 × 10⁻³) = 0.002 m."
+      },
+      {
+        "id": "5-10",
+        "question": "What is diffraction?",
+        "answer": "Wave spreading around obstacles or through apertures",
+        "distractors": [
+          "Only reflection from smooth surfaces",
+          "Only absorption of photons",
+          "Conversion of light into sound"
+        ],
+        "explanation": "Different parts of a wavefront interfere and produce spreading and intensity patterns."
+      },
+      {
+        "id": "5-11",
+        "question": "When does diffraction become especially noticeable?",
+        "answer": "When aperture size is comparable to wavelength",
+        "distractors": [
+          "Only when aperture size is infinite",
+          "Only in a vacuum",
+          "Only for longitudinal waves"
+        ],
+        "explanation": "Wave effects become strong when the geometric scale is not much larger than λ."
+      },
+      {
+        "id": "5-12",
+        "question": "What is the condition for a single-slit diffraction minimum?",
+        "answer": "a sin θ = mλ, m = ±1, ±2, …",
+        "distractors": [
+          "a sin θ = 0 only",
+          "a sin θ = (m + 1/2)λ for every minimum",
+          "a cos θ = mλ"
+        ],
+        "explanation": "Contributions across a slit cancel pairwise at nonzero integer multiples of λ in total path difference."
+      },
+      {
+        "id": "5-13",
+        "question": "What happens to the central diffraction maximum if slit width decreases?",
+        "answer": "It becomes wider",
+        "distractors": [
+          "It becomes narrower",
+          "Its width is unchanged",
+          "Its centre necessarily shifts sideways"
+        ],
+        "explanation": "The first minima satisfy sin θ = ±λ/a, so reducing a increases their angular separation."
+      },
+      {
+        "id": "5-14",
+        "question": "How wide is the central single-slit maximum on a distant screen at small angles?",
+        "answer": "Approximately 2Lλ/a",
+        "distractors": [
+          "Approximately Lλ/(2a)",
+          "Approximately La/λ",
+          "Approximately λa/L"
+        ],
+        "explanation": "The first minima lie at y ≈ ±Lλ/a; the width is their separation."
+      },
+      {
+        "id": "5-15",
+        "question": "What characterizes Fraunhofer diffraction?",
+        "answer": "Far-field diffraction or equivalent lens arrangement",
+        "distractors": [
+          "Only near-field curved wavefronts",
+          "No interference between slit regions",
+          "An aperture with zero width"
+        ],
+        "explanation": "Plane-wave and far-field approximations simplify the path differences."
+      },
+      {
+        "id": "5-16",
+        "question": "At the centre of a single-slit diffraction pattern, how do contributions combine?",
+        "answer": "They arrive in phase",
+        "distractors": [
+          "They cancel completely",
+          "They have random frequencies",
+          "They are all π out of phase"
+        ],
+        "explanation": "At θ = 0 all parts of the slit have equal path length to the central direction."
+      },
+      {
+        "id": "5-17",
+        "question": "What is Rayleigh's criterion for just-resolved images?",
+        "answer": "One central maximum falls on the other's first minimum",
+        "distractors": [
+          "Both central maxima coincide",
+          "The images have identical brightness",
+          "Their wavelengths must be different"
+        ],
+        "explanation": "This criterion compares the separation of diffraction patterns with their widths."
+      },
+      {
+        "id": "5-18",
+        "question": "What is the minimum resolvable angle for a circular aperture?",
+        "answer": "1.22λ/D",
+        "distractors": [
+          "D/(1.22λ)",
+          "λD",
+          "2πD/λ"
+        ],
+        "explanation": "The first dark ring of the Airy pattern sets θₘᵢₙ ≈ 1.22λ/D in radians."
+      },
+      {
+        "id": "5-19",
+        "question": "How can a telescope improve its diffraction-limited angular resolution?",
+        "answer": "Increase the aperture diameter",
+        "distractors": [
+          "Decrease the aperture diameter",
+          "Increase wavelength",
+          "Increase focal length without changing aperture or wavelength"
+        ],
+        "explanation": "A larger D reduces the smallest resolvable angle 1.22λ/D."
+      },
+      {
+        "id": "5-20",
+        "question": "What is the condition for principal maxima of a normally illuminated grating?",
+        "answer": "d sin θ = mλ",
+        "distractors": [
+          "d sin θ = (m + 1/2)λ",
+          "d cos θ = λ/2",
+          "d = mλ cos θ"
+        ],
+        "explanation": "Adjacent slits reinforce when their path difference is an integer wavelength."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Polarization",
+    "description": "Malus's law, Brewster angle and scattering",
+    "questions": [
+      {
+        "id": "6-1",
+        "question": "What defines the polarization direction of linearly polarized light?",
+        "answer": "The direction of electric-field oscillation",
+        "distractors": [
+          "The propagation direction",
+          "The direction of energy loss",
+          "The wavelength direction"
+        ],
+        "explanation": "Polarization is conventionally specified by the electric field, transverse to propagation."
+      },
+      {
+        "id": "6-2",
+        "question": "What does the ability to polarize light demonstrate?",
+        "answer": "Light waves are transverse",
+        "distractors": [
+          "Light waves are purely longitudinal",
+          "Light has no electric field",
+          "Light cannot propagate in vacuum"
+        ],
+        "explanation": "Only transverse oscillations have independent orientations perpendicular to propagation."
+      },
+      {
+        "id": "6-3",
+        "question": "What characterizes unpolarized light?",
+        "answer": "Its transverse electric-field direction varies randomly",
+        "distractors": [
+          "Its electric field is always zero",
+          "Its electric field is parallel to propagation",
+          "Its frequency must be zero"
+        ],
+        "explanation": "Many randomly oriented transverse oscillations produce unpolarized light."
+      },
+      {
+        "id": "6-4",
+        "question": "An ideal polarizer receives unpolarized intensity I₀. What is transmitted?",
+        "answer": "I₀/2",
+        "distractors": [
+          "I₀",
+          "I₀/4",
+          "Zero"
+        ],
+        "explanation": "Averaging cos² θ over random input polarization directions gives 1/2."
+      },
+      {
+        "id": "6-5",
+        "question": "What is Malus's law for linearly polarized input?",
+        "answer": "I = Iᵢ cos² θ",
+        "distractors": [
+          "I = Iᵢ sin θ",
+          "I = Iᵢ cos θ",
+          "I = Iᵢ tan² θ"
+        ],
+        "explanation": "Only the electric-field component along the analyzer axis passes; intensity is proportional to its square."
+      },
+      {
+        "id": "6-6",
+        "question": "Polarized intensity Iᵢ passes through an analyzer at 60°. What emerges?",
+        "answer": "Iᵢ/4",
+        "distractors": [
+          "Iᵢ/2",
+          "3Iᵢ/4",
+          "Zero"
+        ],
+        "explanation": "cos 60° = 1/2, so cos² 60° = 1/4."
+      },
+      {
+        "id": "6-7",
+        "question": "What happens for two ideal crossed polarizers with no element between them?",
+        "answer": "No light is transmitted",
+        "distractors": [
+          "All light is transmitted",
+          "Half the incident light is transmitted",
+          "The transmitted intensity doubles"
+        ],
+        "explanation": "The second axis is at 90° to the first, so Malus's law gives zero."
+      },
+      {
+        "id": "6-8",
+        "question": "When does an analyzer transmit the maximum intensity of polarized light?",
+        "answer": "When its axis is parallel to the polarization",
+        "distractors": [
+          "When its axis is perpendicular",
+          "Only at 45°",
+          "Only at Brewster's angle"
+        ],
+        "explanation": "At θ = 0°, cos² θ = 1."
+      },
+      {
+        "id": "6-9",
+        "question": "Unpolarized light passes through two aligned ideal polarizers. What fraction remains?",
+        "answer": "1/2",
+        "distractors": [
+          "1",
+          "1/4",
+          "0"
+        ],
+        "explanation": "The first transmits half; the aligned second transmits all of that polarized light."
+      },
+      {
+        "id": "6-10",
+        "question": "Unpolarized light passes through polarizers separated by 45°. What fraction remains?",
+        "answer": "1/4",
+        "distractors": [
+          "1/2",
+          "1/8",
+          "3/4"
+        ],
+        "explanation": "The first transmits I₀/2; the second multiplies this by cos² 45° = 1/2."
+      },
+      {
+        "id": "6-11",
+        "question": "What is Brewster's law for incidence from n₁ into n₂?",
+        "answer": "tan θᴮ = n₂/n₁",
+        "distractors": [
+          "sin θᴮ = n₂/n₁",
+          "tan θᴮ = n₁/n₂",
+          "cos θᴮ = n₂/n₁"
+        ],
+        "explanation": "At Brewster incidence, reflection and refraction geometry combined with Snell's law give this tangent ratio."
+      },
+      {
+        "id": "6-12",
+        "question": "At Brewster incidence, what is the angle between reflected and refracted rays?",
+        "answer": "90°",
+        "distractors": [
+          "0°",
+          "45°",
+          "180°"
+        ],
+        "explanation": "The reflected and transmitted directions are perpendicular at the polarizing angle."
+      },
+      {
+        "id": "6-13",
+        "question": "At Brewster incidence, how is the reflected beam polarized?",
+        "answer": "Perpendicular to the plane of incidence",
+        "distractors": [
+          "Parallel to propagation",
+          "Only parallel to the plane of incidence",
+          "It must remain unpolarized"
+        ],
+        "explanation": "The reflected component with electric field in the incidence plane vanishes for ideal dielectric reflection."
+      },
+      {
+        "id": "6-14",
+        "question": "For air-to-glass incidence with n = 1.5, what is the Brewster angle?",
+        "answer": "About 56.3°",
+        "distractors": [
+          "About 33.7°",
+          "About 41.8°",
+          "About 90°"
+        ],
+        "explanation": "θᴮ = arctan(1.5) ≈ 56.3°."
+      },
+      {
+        "id": "6-15",
+        "question": "What is birefringence?",
+        "answer": "Polarization-dependent refractive indices in an anisotropic material",
+        "distractors": [
+          "Identical speed for all polarizations in every crystal",
+          "Complete absorption of all light",
+          "Two different source frequencies"
+        ],
+        "explanation": "In a birefringent medium, different polarization modes can propagate with different phase speeds."
+      },
+      {
+        "id": "6-16",
+        "question": "What are the polarization directions of ordinary and extraordinary rays in the standard double-refraction arrangement?",
+        "answer": "Mutually perpendicular",
+        "distractors": [
+          "Always parallel",
+          "Both longitudinal",
+          "Random and inseparable"
+        ],
+        "explanation": "The crystal separates the incident light into orthogonally polarized modes."
+      },
+      {
+        "id": "6-17",
+        "question": "Which material in the lecture is a standard example of double refraction?",
+        "answer": "Calcite",
+        "distractors": [
+          "Vacuum",
+          "Ordinary air",
+          "An ideal isotropic liquid"
+        ],
+        "explanation": "Calcite is optically anisotropic and can produce distinct ordinary and extraordinary rays."
+      },
+      {
+        "id": "6-18",
+        "question": "For Rayleigh scattering, how does scattered intensity depend on wavelength?",
+        "answer": "I ∝ 1/λ⁴",
+        "distractors": [
+          "I ∝ λ⁴",
+          "I ∝ λ",
+          "I ∝ 1/λ"
+        ],
+        "explanation": "Small scatterers reradiate shorter wavelengths much more efficiently."
+      },
+      {
+        "id": "6-19",
+        "question": "Why does the daytime sky appear blue?",
+        "answer": "Shorter visible wavelengths are scattered more strongly",
+        "distractors": [
+          "Air molecules emit only blue photons",
+          "Red light cannot enter the atmosphere",
+          "The atmosphere totally reflects blue light"
+        ],
+        "explanation": "Rayleigh scattering sends blue sunlight into many viewing directions more effectively than red."
+      },
+      {
+        "id": "6-20",
+        "question": "Why can the Sun appear red near sunset?",
+        "answer": "The long atmospheric path scatters much of the blue out of the direct beam",
+        "distractors": [
+          "Red light travels faster in vacuum",
+          "The Sun emits only red light at sunset",
+          "Blue photons turn into red photons in every collision"
+        ],
+        "explanation": "After a long path through air, direct sunlight is relatively depleted in shorter wavelengths."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Photons and thermal radiation",
+    "description": "Blackbody laws, photoelectric effect and Compton scattering",
+    "questions": [
+      {
+        "id": "7-1",
+        "question": "What is an ideal blackbody?",
+        "answer": "An object that absorbs all incident electromagnetic radiation",
+        "distractors": [
+          "An object that never emits radiation",
+          "An object that reflects all radiation",
+          "An object that emits only visible light"
+        ],
+        "explanation": "A perfect absorber is also an ideal thermal emitter at its temperature."
+      },
+      {
+        "id": "7-2",
+        "question": "What is the emissivity of an ideal blackbody?",
+        "answer": "1",
+        "distractors": [
+          "0",
+          "1/2",
+          "Infinity"
+        ],
+        "explanation": "Emissivity is the emission relative to a blackbody and reaches unity for an ideal blackbody."
+      },
+      {
+        "id": "7-3",
+        "question": "What is the Stefan–Boltzmann law for emitted thermal power?",
+        "answer": "P = εσAT⁴",
+        "distractors": [
+          "P = εσAT",
+          "P = σT/A",
+          "P = εσA/T⁴"
+        ],
+        "explanation": "Thermal emission grows with area, emissivity and the fourth power of absolute temperature."
+      },
+      {
+        "id": "7-4",
+        "question": "If absolute temperature doubles at fixed area and emissivity, how does emitted power change?",
+        "answer": "It increases 16-fold",
+        "distractors": [
+          "It doubles",
+          "It increases fourfold",
+          "It halves"
+        ],
+        "explanation": "The temperature dependence is T⁴, giving 2⁴ = 16."
+      },
+      {
+        "id": "7-5",
+        "question": "What is Wien's displacement law?",
+        "answer": "λₘₐₓT = b",
+        "distractors": [
+          "λₘₐₓ/T = b",
+          "λₘₐₓT² = b",
+          "λₘₐₓ = bT"
+        ],
+        "explanation": "The wavelength of maximum spectral emission is inversely proportional to temperature."
+      },
+      {
+        "id": "7-6",
+        "question": "A blackbody becomes hotter. What happens to its wavelength-spectrum peak?",
+        "answer": "It shifts to shorter wavelength",
+        "distractors": [
+          "It shifts to longer wavelength",
+          "It stays fixed",
+          "It moves to zero frequency immediately"
+        ],
+        "explanation": "λₘₐₓ = b/T decreases when T increases."
+      },
+      {
+        "id": "7-7",
+        "question": "Why does the classical Rayleigh–Jeans result fail?",
+        "answer": "It predicts divergent high-frequency radiation",
+        "distractors": [
+          "It predicts no low-frequency radiation",
+          "It assumes photons have rest mass",
+          "It predicts a finite correct total power"
+        ],
+        "explanation": "Its high-frequency growth leads to the ultraviolet catastrophe."
+      },
+      {
+        "id": "7-8",
+        "question": "What was Planck's key hypothesis?",
+        "answer": "Energy exchange occurs in quanta proportional to frequency",
+        "distractors": [
+          "Energy exchange has any continuous value only",
+          "The speed of light depends on photon energy in vacuum",
+          "Atoms absorb only sound"
+        ],
+        "explanation": "Quantized exchanges E = hf yield the observed blackbody spectrum."
+      },
+      {
+        "id": "7-9",
+        "question": "What is a photon's energy?",
+        "answer": "E = hf",
+        "distractors": [
+          "E = h/f",
+          "E = f/h",
+          "E = hc f²"
+        ],
+        "explanation": "Photon energy is proportional to frequency, with proportionality constant h."
+      },
+      {
+        "id": "7-10",
+        "question": "What is a photon's momentum in vacuum?",
+        "answer": "p = h/λ",
+        "distractors": [
+          "p = hλ",
+          "p = λ/h",
+          "p = hcλ"
+        ],
+        "explanation": "Using E = hc/λ and p = E/c gives h/λ."
+      },
+      {
+        "id": "7-11",
+        "question": "What is the photoelectric effect?",
+        "answer": "Electron emission caused by incident light",
+        "distractors": [
+          "Nuclear splitting caused by light",
+          "Light emission by accelerating protons only",
+          "Reflection with no energy exchange"
+        ],
+        "explanation": "A photon can transfer enough energy to release an electron from a material."
+      },
+      {
+        "id": "7-12",
+        "question": "What is the work function W?",
+        "answer": "Minimum energy needed to liberate an electron from the material",
+        "distractors": [
+          "Maximum energy of every incident photon",
+          "The electric current through the metal",
+          "The speed of the emitted electron"
+        ],
+        "explanation": "An electron must overcome this energy requirement before emerging."
+      },
+      {
+        "id": "7-13",
+        "question": "What is Einstein's photoelectric equation?",
+        "answer": "Kₘₐₓ = hf − W",
+        "distractors": [
+          "Kₘₐₓ = hf + W",
+          "Kₘₐₓ = W − hf",
+          "Kₘₐₓ = hW/f"
+        ],
+        "explanation": "Photon energy supplies the work function and any remaining energy becomes kinetic energy."
+      },
+      {
+        "id": "7-14",
+        "question": "What is the threshold frequency for ordinary single-photon photoemission?",
+        "answer": "f₀ = W/h",
+        "distractors": [
+          "f₀ = h/W",
+          "f₀ = Wh",
+          "f₀ = cW"
+        ],
+        "explanation": "At threshold the emitted electron can have zero kinetic energy, so hf₀ = W."
+      },
+      {
+        "id": "7-15",
+        "question": "Below threshold, what does increasing intensity do in the ordinary single-photon model?",
+        "answer": "It still produces no photoelectrons",
+        "distractors": [
+          "It necessarily causes emission after a long wait",
+          "It lowers the work function to zero",
+          "It increases individual photon energy"
+        ],
+        "explanation": "Intensity changes photon flux, while each photon still lacks the required energy."
+      },
+      {
+        "id": "7-16",
+        "question": "At fixed frequency above threshold, increasing intensity mainly increases what?",
+        "answer": "The emitted photoelectron rate",
+        "distractors": [
+          "Maximum photoelectron kinetic energy",
+          "Threshold frequency",
+          "Planck's constant"
+        ],
+        "explanation": "More photons per unit time can release more electrons; individual photon energy stays fixed."
+      },
+      {
+        "id": "7-17",
+        "question": "A photon has 5 eV energy and the work function is 2 eV. What is Kₘₐₓ?",
+        "answer": "3 eV",
+        "distractors": [
+          "7 eV",
+          "2.5 eV",
+          "10 eV"
+        ],
+        "explanation": "Subtract the work function: 5 − 2 = 3 eV."
+      },
+      {
+        "id": "7-18",
+        "question": "How is stopping potential related to maximum electron kinetic energy?",
+        "answer": "eVₛ = Kₘₐₓ",
+        "distractors": [
+          "Vₛ = eKₘₐₓ",
+          "eVₛ = W always",
+          "Vₛ = hf without unit conversion"
+        ],
+        "explanation": "The retarding electric potential removes kinetic energy eVₛ from an electron."
+      },
+      {
+        "id": "7-19",
+        "question": "For scattering by a free electron initially at rest, what is the Compton wavelength shift?",
+        "answer": "Δλ = h(1 − cos θ)/(mₑc)",
+        "distractors": [
+          "Δλ = h cos θ/(mₑc)",
+          "Δλ = mₑc/h",
+          "Δλ = h(1 + cos θ)/(mₑc)"
+        ],
+        "explanation": "Conservation of photon–electron energy and momentum gives the angular wavelength shift."
+      },
+      {
+        "id": "7-20",
+        "question": "At what photon scattering angle is the Compton shift largest?",
+        "answer": "180°",
+        "distractors": [
+          "0°",
+          "45°",
+          "90°"
+        ],
+        "explanation": "The factor 1 − cos θ reaches its maximum value of 2 for backscattering."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Bohr model and atomic states",
+    "description": "Hydrogen levels, transitions, angular momentum and spin",
+    "questions": [
+      {
+        "id": "8-1",
+        "question": "What is a central Bohr postulate?",
+        "answer": "Certain stationary electron orbits do not radiate",
+        "distractors": [
+          "Electrons radiate continuously in every allowed orbit",
+          "Every orbit has the same energy",
+          "Electrons have no charge"
+        ],
+        "explanation": "Stationary states were introduced to account for atomic stability and line spectra."
+      },
+      {
+        "id": "8-2",
+        "question": "In the Bohr model, what is the allowed orbital angular momentum?",
+        "answer": "L = nℏ",
+        "distractors": [
+          "L = nh²",
+          "L = ℏ/n",
+          "L = 0 for every orbit"
+        ],
+        "explanation": "Bohr imposed integer multiples of the reduced Planck constant."
+      },
+      {
+        "id": "8-3",
+        "question": "What is the relation between ℏ and h?",
+        "answer": "ℏ = h/(2π)",
+        "distractors": [
+          "ℏ = 2πh",
+          "ℏ = h²",
+          "ℏ = h/π²"
+        ],
+        "explanation": "The reduced Planck constant converts cycle frequency relations into angular-frequency relations."
+      },
+      {
+        "id": "8-4",
+        "question": "For hydrogen in the Bohr model, how do orbit radii scale?",
+        "answer": "rₙ = a₀n²",
+        "distractors": [
+          "rₙ = a₀/n²",
+          "rₙ = a₀n",
+          "rₙ = a₀/n"
+        ],
+        "explanation": "Combining the Coulomb centripetal force with L = nℏ gives r ∝ n²."
+      },
+      {
+        "id": "8-5",
+        "question": "What is the approximate Bohr radius a₀?",
+        "answer": "5.29 × 10⁻¹¹ m",
+        "distractors": [
+          "5.29 × 10⁻⁶ m",
+          "5.29 × 10⁻¹⁵ m",
+          "5.29 × 10⁻² m"
+        ],
+        "explanation": "The first hydrogen Bohr orbit has radius about 0.0529 nm."
+      },
+      {
+        "id": "8-6",
+        "question": "What are hydrogen's nonrelativistic energy levels?",
+        "answer": "Eₙ = −13.6 eV/n²",
+        "distractors": [
+          "Eₙ = −13.6n² eV",
+          "Eₙ = 13.6n eV",
+          "Eₙ = −13.6 eV/n"
+        ],
+        "explanation": "The negative sign denotes a state bound relative to a separated electron and proton."
+      },
+      {
+        "id": "8-7",
+        "question": "What is the hydrogen ground-state energy?",
+        "answer": "−13.6 eV",
+        "distractors": [
+          "0 eV",
+          "+13.6 eV",
+          "−3.4 eV"
+        ],
+        "explanation": "The ground state has principal quantum number n = 1."
+      },
+      {
+        "id": "8-8",
+        "question": "What is hydrogen's energy at n = 2?",
+        "answer": "−3.4 eV",
+        "distractors": [
+          "−27.2 eV",
+          "−6.8 eV",
+          "+3.4 eV"
+        ],
+        "explanation": "E₂ = −13.6/2² = −3.4 eV."
+      },
+      {
+        "id": "8-9",
+        "question": "How much energy ionizes ground-state hydrogen?",
+        "answer": "13.6 eV",
+        "distractors": [
+          "3.4 eV",
+          "10.2 eV",
+          "27.2 eV"
+        ],
+        "explanation": "Ionization raises the energy from −13.6 eV to the continuum threshold at zero."
+      },
+      {
+        "id": "8-10",
+        "question": "What occurs when an atom absorbs a matching photon?",
+        "answer": "An electron can move to a higher-energy state",
+        "distractors": [
+          "The electron must move to a lower state",
+          "The nucleus always splits",
+          "The photon energy remains in a free photon unchanged"
+        ],
+        "explanation": "Absorption supplies an energy equal to the difference between allowed levels."
+      },
+      {
+        "id": "8-11",
+        "question": "For an emission transition, what is the photon energy?",
+        "answer": "Eᵢ − E𝒇, with Eᵢ > E𝒇",
+        "distractors": [
+          "E𝒇 − Eᵢ, with Eᵢ > E𝒇",
+          "Eᵢ + E𝒇",
+          "The electron's total rest energy in every case"
+        ],
+        "explanation": "The emitted photon carries the positive energy lost by the atom."
+      },
+      {
+        "id": "8-12",
+        "question": "Hydrogen makes an n = 2 to n = 1 transition. What photon energy is emitted?",
+        "answer": "10.2 eV",
+        "distractors": [
+          "13.6 eV",
+          "3.4 eV",
+          "17.0 eV"
+        ],
+        "explanation": "Subtract E₁ = −13.6 eV from E₂ = −3.4 eV."
+      },
+      {
+        "id": "8-13",
+        "question": "As n becomes large, how do adjacent hydrogen energy levels behave?",
+        "answer": "They get closer together",
+        "distractors": [
+          "They become equally spaced at 13.6 eV",
+          "They move farther apart without bound",
+          "They all become positive bound levels"
+        ],
+        "explanation": "The dependence −13.6/n² makes adjacent gaps shrink toward the ionization limit."
+      },
+      {
+        "id": "8-14",
+        "question": "What does Bohr's correspondence principle require?",
+        "answer": "Quantum results approach classical predictions in appropriate large-quantum-number limits",
+        "distractors": [
+          "Quantum predictions always equal classical results",
+          "Planck's constant becomes zero physically",
+          "All atoms become classical at n = 1"
+        ],
+        "explanation": "Classical behaviour emerges as a limiting description of quantum systems."
+      },
+      {
+        "id": "8-15",
+        "question": "What orbital quantum numbers ℓ are permitted for a given n?",
+        "answer": "0, 1, …, n − 1",
+        "distractors": [
+          "1, 2, …, n only",
+          "−n, …, +n",
+          "Only ℓ = n"
+        ],
+        "explanation": "The orbital angular-momentum index is a nonnegative integer smaller than n."
+      },
+      {
+        "id": "8-16",
+        "question": "What is the quantum-mechanical orbital angular-momentum magnitude?",
+        "answer": "√[ℓ(ℓ + 1)]ℏ",
+        "distractors": [
+          "ℓ²ℏ",
+          "nℏ for every state",
+          "mℏ for every state"
+        ],
+        "explanation": "The eigenvalue of L² is ℓ(ℓ + 1)ℏ²."
+      },
+      {
+        "id": "8-17",
+        "question": "For a given ℓ, how many magnetic quantum numbers mℓ are possible?",
+        "answer": "2ℓ + 1",
+        "distractors": [
+          "ℓ + 1",
+          "2ℓ",
+          "ℓ²"
+        ],
+        "explanation": "mℓ takes every integer value from −ℓ to +ℓ, inclusive."
+      },
+      {
+        "id": "8-18",
+        "question": "What is the electric-dipole orbital selection rule discussed in the lecture?",
+        "answer": "Δℓ = ±1",
+        "distractors": [
+          "Δℓ = 0 only",
+          "Δℓ = ±2 only",
+          "Any Δℓ without restriction"
+        ],
+        "explanation": "Electric-dipole transitions connect orbital angular momenta differing by one unit."
+      },
+      {
+        "id": "8-19",
+        "question": "What are the allowed electron spin-projection quantum numbers?",
+        "answer": "+1/2 and −1/2",
+        "distractors": [
+          "0 and 1",
+          "−1, 0 and +1",
+          "Only +1"
+        ],
+        "explanation": "An electron has intrinsic spin s = 1/2 and two projections on a chosen axis."
+      },
+      {
+        "id": "8-20",
+        "question": "What is the Zeeman effect?",
+        "answer": "Splitting of atomic energy levels in a magnetic field",
+        "distractors": [
+          "Ionization caused solely by gravity",
+          "Splitting a nucleus into fragments",
+          "Elimination of electron spin"
+        ],
+        "explanation": "Magnetic interactions shift states with different magnetic moments by different amounts."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Quantum mechanics",
+    "description": "Matter waves, uncertainty, wavefunctions and confinement",
+    "questions": [
+      {
+        "id": "9-1",
+        "question": "What is the de Broglie wavelength of a particle?",
+        "answer": "λ = h/p",
+        "distractors": [
+          "λ = hp",
+          "λ = p/h",
+          "λ = mc/h"
+        ],
+        "explanation": "The de Broglie relation associates wavelength with momentum."
+      },
+      {
+        "id": "9-2",
+        "question": "If particle momentum doubles, what happens to its de Broglie wavelength?",
+        "answer": "It halves",
+        "distractors": [
+          "It doubles",
+          "It becomes four times larger",
+          "It remains constant"
+        ],
+        "explanation": "Wavelength and momentum are inversely proportional."
+      },
+      {
+        "id": "9-3",
+        "question": "For a nonrelativistic particle, which wavelength expression is valid?",
+        "answer": "λ = h/(mv)",
+        "distractors": [
+          "λ = hmv",
+          "λ = mv/h",
+          "λ = hc/v"
+        ],
+        "explanation": "At speeds much smaller than c, momentum is approximately mv."
+      },
+      {
+        "id": "9-4",
+        "question": "What is the position–momentum uncertainty relation?",
+        "answer": "ΔxΔpₓ ≥ ℏ/2",
+        "distractors": [
+          "ΔxΔpₓ = 0",
+          "Δx/Δpₓ ≥ ℏ/2",
+          "ΔxΔpₓ ≥ h²"
+        ],
+        "explanation": "Position and momentum spreads in the same direction cannot both be arbitrarily small."
+      },
+      {
+        "id": "9-5",
+        "question": "If Δx is reduced, what happens to the minimum allowed Δpₓ?",
+        "answer": "It increases",
+        "distractors": [
+          "It decreases",
+          "It becomes exactly zero",
+          "It must stay fixed"
+        ],
+        "explanation": "The product bound requires a larger minimum momentum spread as position is localized."
+      },
+      {
+        "id": "9-6",
+        "question": "Can perfect instruments eliminate quantum position–momentum uncertainty?",
+        "answer": "No, it is intrinsic to the state",
+        "distractors": [
+          "Yes, by cooling any object to zero",
+          "Yes, by using brighter light",
+          "Yes, by measuring faster"
+        ],
+        "explanation": "The uncertainty bound follows from quantum structure rather than ordinary instrument imperfections."
+      },
+      {
+        "id": "9-7",
+        "question": "What does the Schrödinger equation determine?",
+        "answer": "Evolution of a quantum wavefunction",
+        "distractors": [
+          "Only the classical path of a planet",
+          "Only radioactive half-lives",
+          "The speed of light in every medium"
+        ],
+        "explanation": "It is the dynamical equation for the nonrelativistic quantum state."
+      },
+      {
+        "id": "9-8",
+        "question": "What is the physical meaning of the squared modulus of a wavefunction?",
+        "answer": "Probability density",
+        "distractors": [
+          "Electric current in every system",
+          "A classical trajectory",
+          "Total energy directly"
+        ],
+        "explanation": "The Born interpretation gives probability density from the squared wavefunction magnitude."
+      },
+      {
+        "id": "9-9",
+        "question": "What does normalization of a bound-state wavefunction require?",
+        "answer": "Total probability equals 1",
+        "distractors": [
+          "Wavefunction equals 1 everywhere",
+          "Energy equals 1 joule",
+          "Probability density is negative somewhere"
+        ],
+        "explanation": "Integrating probability density over all space gives unity."
+      },
+      {
+        "id": "9-10",
+        "question": "In Ĥψ = Eψ, what is E?",
+        "answer": "An energy eigenvalue",
+        "distractors": [
+          "Electric-field strength in every case",
+          "Wave amplitude",
+          "An arbitrary spatial coordinate"
+        ],
+        "explanation": "The Hamiltonian acting on an energy eigenstate returns the same state multiplied by its energy."
+      },
+      {
+        "id": "9-11",
+        "question": "Why are bound-state energies often discrete?",
+        "answer": "Boundary conditions restrict acceptable wavefunctions",
+        "distractors": [
+          "Energy can have no units",
+          "Time must be discrete",
+          "Gravity always fixes one energy"
+        ],
+        "explanation": "Only particular energies permit physically admissible normalized solutions for confining potentials."
+      },
+      {
+        "id": "9-12",
+        "question": "For an infinite well from 0 to L, what happens at its walls?",
+        "answer": "The wavefunction vanishes",
+        "distractors": [
+          "The wavefunction becomes infinite",
+          "The probability density must equal 1",
+          "The particle speed becomes zero in every state"
+        ],
+        "explanation": "An infinite potential outside requires zero wavefunction at both boundaries."
+      },
+      {
+        "id": "9-13",
+        "question": "What are the energies in a one-dimensional infinite well?",
+        "answer": "Eₙ = n²h²/(8mL²), n = 1, 2, …",
+        "distractors": [
+          "Eₙ = nh/(mL)",
+          "Eₙ = n²h²/(8mL), n = 0, 1, …",
+          "Eₙ = −13.6 eV/n²"
+        ],
+        "explanation": "Standing-wave boundary conditions give p = nπℏ/L and E = p²/(2m)."
+      },
+      {
+        "id": "9-14",
+        "question": "What is E₂/E₁ for a particle in a one-dimensional infinite well?",
+        "answer": "4",
+        "distractors": [
+          "2",
+          "1/2",
+          "1"
+        ],
+        "explanation": "The levels scale as n², so the ratio is 2²/1²."
+      },
+      {
+        "id": "9-15",
+        "question": "If the infinite-well width doubles, what happens to each level Eₙ?",
+        "answer": "It becomes one quarter as large",
+        "distractors": [
+          "It doubles",
+          "It halves",
+          "It increases fourfold"
+        ],
+        "explanation": "At fixed n and m, energy is proportional to 1/L²."
+      },
+      {
+        "id": "9-16",
+        "question": "Why is the infinite-well ground-state energy nonzero?",
+        "answer": "Confinement prevents zero momentum spread",
+        "distractors": [
+          "The walls supply unlimited energy",
+          "The particle must have electric charge",
+          "Energy conservation is violated"
+        ],
+        "explanation": "A localized quantum state cannot have both exact position confinement and zero momentum spread."
+      },
+      {
+        "id": "9-17",
+        "question": "How does a finite-well bound state differ from an infinite-well state?",
+        "answer": "Its wavefunction can extend into the classically forbidden region",
+        "distractors": [
+          "Its energy is always continuous",
+          "Its wavefunction must vanish everywhere outside the well edge immediately",
+          "It has no normalization"
+        ],
+        "explanation": "Finite barriers allow exponentially decaying wavefunction tails outside the well."
+      },
+      {
+        "id": "9-18",
+        "question": "What is quantum tunnelling?",
+        "answer": "Transmission through a finite barrier with energy below its height",
+        "distractors": [
+          "Only reflection from a wall",
+          "A classical increase of energy above the barrier",
+          "Motion requiring zero wavefunction inside the barrier"
+        ],
+        "explanation": "A nonzero wavefunction can penetrate the barrier and emerge on the other side."
+      },
+      {
+        "id": "9-19",
+        "question": "For fixed barrier height and particle energy below it, increasing barrier width usually does what?",
+        "answer": "Reduces tunnelling probability",
+        "distractors": [
+          "Increases tunnelling probability",
+          "Makes tunnelling exactly unity",
+          "Leaves tunnelling unchanged"
+        ],
+        "explanation": "The wavefunction decays through the barrier; a longer forbidden region suppresses transmission."
+      },
+      {
+        "id": "9-20",
+        "question": "What are ideal quantum harmonic-oscillator energy levels?",
+        "answer": "Eₙ = (n + 1/2)ℏω, n = 0, 1, …",
+        "distractors": [
+          "Eₙ = n²ℏω",
+          "Eₙ = −13.6 eV/n²",
+          "Eₙ = nℏω with zero ground energy"
+        ],
+        "explanation": "The harmonic potential produces equally spaced levels and a nonzero zero-point energy."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Atomic and molecular structure",
+    "description": "Pauli principle, spin statistics and molecular spectra",
+    "questions": [
+      {
+        "id": "10-1",
+        "question": "What did the Stern–Gerlach beam splitting demonstrate?",
+        "answer": "Quantized angular-momentum projections",
+        "distractors": [
+          "A continuous range of all projections only",
+          "The absence of electron magnetism",
+          "Classical trajectories for all electrons"
+        ],
+        "explanation": "The silver beam separated into discrete components instead of a continuous classical distribution."
+      },
+      {
+        "id": "10-2",
+        "question": "Why is a nonuniform magnetic field needed in Stern–Gerlach separation?",
+        "answer": "A field gradient produces a force on magnetic dipoles",
+        "distractors": [
+          "A uniform field necessarily ionizes every atom",
+          "Only a gradient cancels gravity",
+          "It removes spin from atoms"
+        ],
+        "explanation": "A magnetic moment experiences a translational force when the field varies with position."
+      },
+      {
+        "id": "10-3",
+        "question": "How many principal beam components arise for silver's effective spin-1/2 system?",
+        "answer": "Two",
+        "distractors": [
+          "One",
+          "Three",
+          "Four"
+        ],
+        "explanation": "A spin-1/2 degree of freedom has two allowed projections along a measurement axis."
+      },
+      {
+        "id": "10-4",
+        "question": "What is the Pauli exclusion principle for electrons in an atom?",
+        "answer": "No two electrons share all four quantum numbers",
+        "distractors": [
+          "No two electrons may have equal energy",
+          "Every orbital contains four electrons",
+          "Electrons must have integer spin"
+        ],
+        "explanation": "The restriction concerns the complete one-electron quantum state, including spin."
+      },
+      {
+        "id": "10-5",
+        "question": "How many electrons can occupy one spatial orbital?",
+        "answer": "Two with opposite spin projections",
+        "distractors": [
+          "One under all circumstances",
+          "Four with arbitrary spins",
+          "Unlimited"
+        ],
+        "explanation": "The orbital specifies n, ℓ and mℓ; the two spin states remain available."
+      },
+      {
+        "id": "10-6",
+        "question": "Which particles obey the Pauli exclusion principle?",
+        "answer": "Identical fermions",
+        "distractors": [
+          "All bosons only",
+          "Only photons",
+          "All classical waves"
+        ],
+        "explanation": "Identical half-integer-spin particles cannot occupy the same complete single-particle state."
+      },
+      {
+        "id": "10-7",
+        "question": "Which particle is a fermion?",
+        "answer": "An electron",
+        "distractors": [
+          "A photon",
+          "A spin-0 meson",
+          "A helium-4 atom in its ground state"
+        ],
+        "explanation": "Electrons have spin 1/2 and follow Fermi–Dirac statistics."
+      },
+      {
+        "id": "10-8",
+        "question": "Which particle is a boson?",
+        "answer": "A photon",
+        "distractors": [
+          "An electron",
+          "A proton",
+          "A neutron"
+        ],
+        "explanation": "Photons have integer spin and follow Bose–Einstein statistics."
+      },
+      {
+        "id": "10-9",
+        "question": "What spin values characterize fermions?",
+        "answer": "Half-integer values",
+        "distractors": [
+          "Only zero",
+          "Only integer values",
+          "Only 2"
+        ],
+        "explanation": "Half-integer spin values include 1/2 and 3/2."
+      },
+      {
+        "id": "10-10",
+        "question": "What distinguishes bosons from fermions in state occupation?",
+        "answer": "Many bosons may occupy the same complete state",
+        "distractors": [
+          "Bosons always obey electron exclusion rules",
+          "Only one boson can occupy any energy level",
+          "Bosons have no quantum states"
+        ],
+        "explanation": "Integer-spin particles are not subject to the Pauli restriction."
+      },
+      {
+        "id": "10-11",
+        "question": "What principle guides ground-state electron filling?",
+        "answer": "Occupy the lowest available states consistent with exclusion",
+        "distractors": [
+          "Always fill the highest energy first",
+          "Place every electron in the 1s orbital",
+          "Ignore electron spin"
+        ],
+        "explanation": "Ground-state configurations minimize total energy while respecting the allowed occupations."
+      },
+      {
+        "id": "10-12",
+        "question": "What is helium's ground-state configuration?",
+        "answer": "1s²",
+        "distractors": [
+          "1s¹2s¹",
+          "1s³",
+          "2p²"
+        ],
+        "explanation": "The two electrons fill the 1s spatial orbital with opposite spin projections."
+      },
+      {
+        "id": "10-13",
+        "question": "What is lithium's ground-state configuration?",
+        "answer": "1s²2s¹",
+        "distractors": [
+          "1s³",
+          "1s¹2p²",
+          "2s³"
+        ],
+        "explanation": "Once 1s is full, lithium's third electron occupies the next lowest available orbital."
+      },
+      {
+        "id": "10-14",
+        "question": "Which electrons most strongly determine ordinary chemical bonding?",
+        "answer": "Valence electrons",
+        "distractors": [
+          "Only nuclear electrons",
+          "Only neutrons",
+          "Only electrons in every completely closed inner shell"
+        ],
+        "explanation": "Outer electrons are the ones most available to interact with neighbouring atoms."
+      },
+      {
+        "id": "10-15",
+        "question": "What characterizes an electronically excited atom?",
+        "answer": "At least one electron occupies a higher-energy configuration",
+        "distractors": [
+          "All electrons have left the atom",
+          "The nucleus necessarily decays",
+          "Its energy is lower than its ground state"
+        ],
+        "explanation": "Excitation raises electronic energy without necessarily ionizing the atom."
+      },
+      {
+        "id": "10-16",
+        "question": "Which additional motions contribute to molecular spectra?",
+        "answer": "Vibrations and rotations",
+        "distractors": [
+          "Only nuclear fission",
+          "Only translation of the laboratory",
+          "Only gravitational collapse"
+        ],
+        "explanation": "Molecules have quantized internal vibrational and rotational degrees of freedom."
+      },
+      {
+        "id": "10-17",
+        "question": "Which molecular energy scale is usually smallest?",
+        "answer": "Rotational level spacing",
+        "distractors": [
+          "Electronic excitation spacing",
+          "Rest-mass energy",
+          "Nuclear excitation spacing"
+        ],
+        "explanation": "Rotational spacings are commonly around 10⁻³ eV, below typical vibrational and electronic scales."
+      },
+      {
+        "id": "10-18",
+        "question": "Near a stable molecular equilibrium, what potential is a useful approximation?",
+        "answer": "A harmonic parabolic potential",
+        "distractors": [
+          "A purely linear potential at every separation",
+          "Zero potential for all separations",
+          "An infinite attractive constant"
+        ],
+        "explanation": "A Taylor expansion around a smooth minimum begins with a positive quadratic term."
+      },
+      {
+        "id": "10-19",
+        "question": "For nuclear masses m₁ and m₂, what is the reduced mass?",
+        "answer": "μ = m₁m₂/(m₁ + m₂)",
+        "distractors": [
+          "μ = m₁ + m₂",
+          "μ = m₁ − m₂",
+          "μ = √(m₁m₂)"
+        ],
+        "explanation": "The relative-coordinate problem for two bodies behaves like one body of reduced mass."
+      },
+      {
+        "id": "10-20",
+        "question": "What is Bose–Einstein condensation?",
+        "answer": "Macroscopic occupation of a common quantum state by bosons",
+        "distractors": [
+          "Every fermion entering one identical spin state",
+          "Nuclear fusion at room temperature",
+          "Loss of all quantum effects"
+        ],
+        "explanation": "At sufficiently low temperature a large fraction of suitable bosons can occupy the lowest state."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "X-ray spectra",
+    "description": "X-ray tubes, emission mechanisms, absorption and Bragg diffraction",
+    "questions": [
+      {
+        "id": "11-1",
+        "question": "What is the principal distinction between X-rays and gamma rays?",
+        "answer": "Their production mechanism or origin",
+        "distractors": [
+          "An absolute energy boundary with no overlap",
+          "Their electric charge",
+          "Their vacuum speed"
+        ],
+        "explanation": "X-rays arise chiefly from electronic processes; gamma rays arise from nuclear processes, and energies can overlap."
+      },
+      {
+        "id": "11-2",
+        "question": "What emits electrons in a conventional X-ray tube?",
+        "answer": "A heated cathode",
+        "distractors": [
+          "The exit window",
+          "The vacuum itself",
+          "The cooling water"
+        ],
+        "explanation": "Heating the cathode causes thermionic electron emission."
+      },
+      {
+        "id": "11-3",
+        "question": "What is the role of the accelerating voltage U?",
+        "answer": "It gives an electron kinetic energy approximately eU",
+        "distractors": [
+          "It fixes the target's atomic number",
+          "It gives every photon identical energy",
+          "It changes the electron charge"
+        ],
+        "explanation": "An electron crossing a potential difference U gains kinetic energy eU, ignoring initial thermal energy."
+      },
+      {
+        "id": "11-4",
+        "question": "Why does an X-ray tube use a vacuum?",
+        "answer": "To reduce electron collisions with gas molecules",
+        "distractors": [
+          "To make the speed of light infinite",
+          "To eliminate the target",
+          "To stop all electrons reaching the anode"
+        ],
+        "explanation": "Electrons should reach the target without substantial scattering or energy loss in gas."
+      },
+      {
+        "id": "11-5",
+        "question": "What happens to most electron energy deposited in a typical X-ray target?",
+        "answer": "It becomes heat",
+        "distractors": [
+          "It becomes characteristic X-rays with 100% efficiency",
+          "It becomes nuclear fusion energy",
+          "It vanishes"
+        ],
+        "explanation": "X-ray conversion efficiency is limited, so target cooling is needed."
+      },
+      {
+        "id": "11-6",
+        "question": "What is bremsstrahlung?",
+        "answer": "Radiation from electron acceleration or deceleration in a target's electric field",
+        "distractors": [
+          "Only a transition between nuclear states",
+          "Only photon reflection from a mirror",
+          "Light produced without electron energy loss"
+        ],
+        "explanation": "Different electron energy losses give a continuous photon-energy spectrum."
+      },
+      {
+        "id": "11-7",
+        "question": "What causes characteristic X-ray lines?",
+        "answer": "Electronic transitions filling inner-shell vacancies",
+        "distractors": [
+          "Thermal motion with no electronic transitions",
+          "The nucleus splitting into two fragments",
+          "Changing tube current alone"
+        ],
+        "explanation": "Atomic shell energy differences set the discrete photon energies."
+      },
+      {
+        "id": "11-8",
+        "question": "What determines the bremsstrahlung maximum photon energy?",
+        "answer": "Eₘₐₓ = eU",
+        "distractors": [
+          "Eₘₐₓ = h/U",
+          "Eₘₐₓ = e/U",
+          "Eₘₐₓ = U² in joules"
+        ],
+        "explanation": "A single photon cannot receive more than the incident electron's kinetic energy."
+      },
+      {
+        "id": "11-9",
+        "question": "What is the Duane–Hunt law?",
+        "answer": "λₘᵢₙ = hc/(eU)",
+        "distractors": [
+          "λₘᵢₙ = heU/c",
+          "λₘᵢₙ = eU/(hc)",
+          "λₘᵢₙ = hU/e"
+        ],
+        "explanation": "At the cutoff, one photon takes essentially all of one accelerated electron's kinetic energy."
+      },
+      {
+        "id": "11-10",
+        "question": "For U = 40 kV, what is Eₘₐₓ?",
+        "answer": "40 keV",
+        "distractors": [
+          "40 eV",
+          "4 keV",
+          "400 keV"
+        ],
+        "explanation": "An electron accelerated through 40,000 V gains 40,000 eV."
+      },
+      {
+        "id": "11-11",
+        "question": "Using hc = 1.240 keV·nm, what is λₘᵢₙ at 40 kV?",
+        "answer": "0.0310 nm",
+        "distractors": [
+          "0.310 nm",
+          "3.10 nm",
+          "31.0 nm"
+        ],
+        "explanation": "Divide 1.240 keV·nm by the maximum photon energy of 40 keV."
+      },
+      {
+        "id": "11-12",
+        "question": "If tube voltage doubles, what happens to the cutoff wavelength?",
+        "answer": "It halves",
+        "distractors": [
+          "It doubles",
+          "It increases fourfold",
+          "It stays fixed"
+        ],
+        "explanation": "The Duane–Hunt cutoff is inversely proportional to voltage."
+      },
+      {
+        "id": "11-13",
+        "question": "At fixed voltage, increasing tube current primarily does what?",
+        "answer": "Increases X-ray intensity without moving the cutoff",
+        "distractors": [
+          "Doubles every characteristic-line energy",
+          "Increases the cutoff wavelength",
+          "Changes the target element"
+        ],
+        "explanation": "More electrons arrive per second, but each has the same maximum kinetic energy."
+      },
+      {
+        "id": "11-14",
+        "question": "Which electronic transition produces a Kα line?",
+        "answer": "L shell to K shell",
+        "distractors": [
+          "M shell to L shell",
+          "K shell to L shell by emission",
+          "L shell to M shell by emission"
+        ],
+        "explanation": "Kα emission fills a K-shell vacancy from the next principal shell."
+      },
+      {
+        "id": "11-15",
+        "question": "For the same element, how do Kβ and Kα photon energies compare?",
+        "answer": "Kβ is higher",
+        "distractors": [
+          "Kα is higher",
+          "They must be identical",
+          "Both are zero"
+        ],
+        "explanation": "The M-to-K transition releases more energy than the L-to-K transition."
+      },
+      {
+        "id": "11-16",
+        "question": "Why is there an excitation threshold for K-series characteristic emission?",
+        "answer": "An incident electron must have enough energy to create a K-shell vacancy",
+        "distractors": [
+          "Every photon must have less than zero energy",
+          "The target must first change atomic number",
+          "The tube current must be exactly zero"
+        ],
+        "explanation": "Inner-shell ionization requires overcoming the K-shell electron binding energy."
+      },
+      {
+        "id": "11-17",
+        "question": "What trend does Moseley's law express for a selected characteristic series?",
+        "answer": "√f is approximately proportional to Z − σ",
+        "distractors": [
+          "f is independent of target Z",
+          "f is inversely proportional to Z²",
+          "f is set only by tube current"
+        ],
+        "explanation": "Screening modifies the effective nuclear charge, giving f proportional to (Z − σ)²."
+      },
+      {
+        "id": "11-18",
+        "question": "For a narrow monoenergetic beam, what is the attenuation law?",
+        "answer": "I = I₀e^(−μx)",
+        "distractors": [
+          "I = I₀e^(+μx)",
+          "I = I₀μx for all x",
+          "I = I₀ + x"
+        ],
+        "explanation": "The transmitted intensity decreases exponentially with material thickness x."
+      },
+      {
+        "id": "11-19",
+        "question": "What is beam hardening by filtration?",
+        "answer": "An increase in mean beam energy after preferential removal of low-energy photons",
+        "distractors": [
+          "An increase in maximum photon energy beyond eU",
+          "Conversion of photons to protons",
+          "Creation of a new target element"
+        ],
+        "explanation": "Filtering can remove more low-energy photons, changing the mean energy without raising the source cutoff."
+      },
+      {
+        "id": "11-20",
+        "question": "What is Bragg's diffraction law, with θ measured from crystal planes?",
+        "answer": "nλ = 2d sin θ",
+        "distractors": [
+          "nλ = d cos θ",
+          "nλ = 2d cos 2θ",
+          "nλ = d sin 2θ"
+        ],
+        "explanation": "The path difference between reflections from neighbouring planes is 2d sin θ."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Semiconductors and junctions",
+    "description": "Band theory, doping, diodes, rectifiers and transistors",
+    "questions": [
+      {
+        "id": "12-1",
+        "question": "Why do energy bands form in a crystal?",
+        "answer": "Interactions split many atomic levels into closely spaced levels",
+        "distractors": [
+          "Every atom loses all electrons",
+          "All electron energies become forbidden",
+          "The nuclei merge into a single nucleus"
+        ],
+        "explanation": "Bringing many atoms together creates a very large number of closely separated allowed states."
+      },
+      {
+        "id": "12-2",
+        "question": "What is a band gap?",
+        "answer": "An energy interval without allowed bulk electron states",
+        "distractors": [
+          "The physical distance between two atoms",
+          "The current through a diode",
+          "The full width of a crystal"
+        ],
+        "explanation": "The forbidden gap separates allowed energy bands in the band model."
+      },
+      {
+        "id": "12-3",
+        "question": "What is the conduction band's role?",
+        "answer": "It provides mobile electron states that can carry current",
+        "distractors": [
+          "It binds all electrons permanently to one atom",
+          "It contains only protons",
+          "It prevents every current at every temperature"
+        ],
+        "explanation": "Electrons in available extended conduction states can respond to an electric field."
+      },
+      {
+        "id": "12-4",
+        "question": "What band structure typically permits metallic conduction?",
+        "answer": "A partially filled band or overlapping bands",
+        "distractors": [
+          "A full valence band separated by a huge gap",
+          "No electron states",
+          "Only localized nuclear levels"
+        ],
+        "explanation": "Nearby accessible states let electrons change motion under an applied field."
+      },
+      {
+        "id": "12-5",
+        "question": "How does an insulator generally differ from a semiconductor?",
+        "answer": "It has a larger gap that strongly suppresses thermal excitation",
+        "distractors": [
+          "It has no electrons",
+          "It always has overlapping valence and conduction bands",
+          "It is defined only by colour"
+        ],
+        "explanation": "A large gap makes it much harder to populate conducting states thermally."
+      },
+      {
+        "id": "12-6",
+        "question": "What is an intrinsic semiconductor?",
+        "answer": "A nominally pure semiconductor without intentional doping",
+        "distractors": [
+          "A metal with infinite conductivity",
+          "A heavily donor-doped semiconductor only",
+          "A material with no valence electrons"
+        ],
+        "explanation": "Intrinsic carriers arise from the semiconductor itself, rather than intentional impurities."
+      },
+      {
+        "id": "12-7",
+        "question": "In an intrinsic semiconductor at equilibrium, how are electron and hole concentrations related?",
+        "answer": "n = p",
+        "distractors": [
+          "n = 0 at every temperature",
+          "p = 0 at every temperature",
+          "n = 2p in every material"
+        ],
+        "explanation": "Each thermal excitation across the gap creates one electron and one hole."
+      },
+      {
+        "id": "12-8",
+        "question": "What is a hole in a semiconductor?",
+        "answer": "A mobile absence of a valence-band electron",
+        "distractors": [
+          "A proton moving through the lattice",
+          "An empty physical tunnel",
+          "A neutron vacancy only"
+        ],
+        "explanation": "Neighbouring electrons can fill the vacancy, making the positive effective carrier move."
+      },
+      {
+        "id": "12-9",
+        "question": "What is semiconductor doping?",
+        "answer": "Introducing controlled impurities to modify carrier concentrations",
+        "distractors": [
+          "Removing every atom from a crystal",
+          "Heating until the solid melts",
+          "Changing only the shape of the sample"
+        ],
+        "explanation": "Donor or acceptor impurities alter the electrical properties of the semiconductor."
+      },
+      {
+        "id": "12-10",
+        "question": "What does a pentavalent donor usually produce in silicon?",
+        "answer": "n-type material",
+        "distractors": [
+          "p-type material",
+          "A perfect vacuum",
+          "A crystal without electrons"
+        ],
+        "explanation": "The donor contributes a relatively easily liberated extra electron."
+      },
+      {
+        "id": "12-11",
+        "question": "What are the majority carriers in n-type material?",
+        "answer": "Electrons",
+        "distractors": [
+          "Holes",
+          "Protons",
+          "Photons"
+        ],
+        "explanation": "Donor impurities increase electron concentration above hole concentration."
+      },
+      {
+        "id": "12-12",
+        "question": "What are the majority carriers in p-type material?",
+        "answer": "Holes",
+        "distractors": [
+          "Electrons",
+          "Neutrons",
+          "Positive silicon nuclei in motion"
+        ],
+        "explanation": "Acceptor impurities create readily available valence-band vacancies."
+      },
+      {
+        "id": "12-13",
+        "question": "In n-type material, the Fermi level generally shifts toward what?",
+        "answer": "The conduction band",
+        "distractors": [
+          "The bottom of the nuclear potential",
+          "The valence band",
+          "Zero energy in every reference system"
+        ],
+        "explanation": "Higher electron concentration moves the equilibrium chemical potential toward conduction states."
+      },
+      {
+        "id": "12-14",
+        "question": "How does a p–n depletion region form?",
+        "answer": "Carrier diffusion and recombination leave fixed ionized dopants",
+        "distractors": [
+          "All nuclei diffuse out of the junction",
+          "External light removes the whole crystal",
+          "A metallic wire cuts the junction"
+        ],
+        "explanation": "Electrons and holes recombine near contact, exposing fixed donor and acceptor charges."
+      },
+      {
+        "id": "12-15",
+        "question": "How is a p–n junction forward biased?",
+        "answer": "Connect p to positive and n to negative",
+        "distractors": [
+          "Connect p to negative and n to positive",
+          "Connect both sides only to the same isolated point",
+          "Remove the p region"
+        ],
+        "explanation": "Forward bias lowers the junction barrier and promotes carrier injection."
+      },
+      {
+        "id": "12-16",
+        "question": "What does reverse bias generally do before breakdown?",
+        "answer": "Widens the depletion region and suppresses majority-carrier flow",
+        "distractors": [
+          "Eliminates the junction barrier",
+          "Creates unlimited current",
+          "Makes p and n exchange their dopants"
+        ],
+        "explanation": "Reverse bias increases the barrier; a small leakage current may still flow."
+      },
+      {
+        "id": "12-17",
+        "question": "What is rectification?",
+        "answer": "Converting alternating input into unidirectional current",
+        "distractors": [
+          "Converting electrons into neutrons",
+          "Keeping current perfectly sinusoidal",
+          "Making every voltage exactly zero"
+        ],
+        "explanation": "Diodes select current paths so the load current has a consistent direction."
+      },
+      {
+        "id": "12-18",
+        "question": "How many diodes are in a conventional full-wave bridge rectifier?",
+        "answer": "Four",
+        "distractors": [
+          "One",
+          "Two",
+          "Six"
+        ],
+        "explanation": "Four diodes route both AC half-cycles through the load in the same direction."
+      },
+      {
+        "id": "12-19",
+        "question": "What does a smoothing capacitor do in a rectifier supply?",
+        "answer": "Reduces output voltage ripple",
+        "distractors": [
+          "Creates an infinite DC voltage",
+          "Reverses the diode polarity each cycle",
+          "Removes all load current"
+        ],
+        "explanation": "It charges near voltage peaks and supplies the load between peaks."
+      },
+      {
+        "id": "12-20",
+        "question": "A BJT has β = 100 and Iᴮ = 20 μA in its active region. What is approximate Iᶜ?",
+        "answer": "2 mA",
+        "distractors": [
+          "0.2 mA",
+          "20 mA",
+          "200 mA"
+        ],
+        "explanation": "Use Iᶜ ≈ βIᴮ = 100 × 20 μA = 2000 μA."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Nuclear structure",
+    "description": "Rutherford scattering, nucleons, nuclear forces and models",
+    "questions": [
+      {
+        "id": "13-1",
+        "question": "What did Thomson's atomic model propose?",
+        "answer": "Electrons embedded in distributed positive charge",
+        "distractors": [
+          "A tiny central nucleus containing almost all mass",
+          "Only neutrons arranged in shells",
+          "Electrons entirely outside the atom"
+        ],
+        "explanation": "The plum-pudding model spread positive charge across the atom rather than concentrating it in a nucleus."
+      },
+      {
+        "id": "13-2",
+        "question": "What observation challenged Thomson's model most directly?",
+        "answer": "A small fraction of alpha particles scattered through very large angles",
+        "distractors": [
+          "Most alpha particles passed through thin foil",
+          "The foil was visible",
+          "Atoms could absorb light"
+        ],
+        "explanation": "Rare large deflections require a compact region of strong positive electric field."
+      },
+      {
+        "id": "13-3",
+        "question": "What did Rutherford's experiment reveal?",
+        "answer": "A small dense positively charged nucleus",
+        "distractors": [
+          "A uniformly filled atom with no nucleus",
+          "A negative nuclear core",
+          "The absence of electrons"
+        ],
+        "explanation": "Alpha scattering showed that positive charge and nearly all atomic mass are concentrated centrally."
+      },
+      {
+        "id": "13-4",
+        "question": "Why did most alpha particles pass through the thin foil with little deflection?",
+        "answer": "Atoms are mostly empty space on the nuclear scale",
+        "distractors": [
+          "Alpha particles have no charge",
+          "All nuclei are transparent to electrostatic forces",
+          "The foil contains no atoms"
+        ],
+        "explanation": "The nucleus occupies a tiny fraction of the atomic volume."
+      },
+      {
+        "id": "13-5",
+        "question": "What interaction mainly causes Rutherford alpha deflections?",
+        "answer": "Electrostatic repulsion from the positive nucleus",
+        "distractors": [
+          "Gravitational attraction from electrons",
+          "Magnetic attraction to neutrons only",
+          "Friction in empty space"
+        ],
+        "explanation": "Both the alpha particle and target nucleus are positively charged."
+      },
+      {
+        "id": "13-6",
+        "question": "Which particles are nucleons?",
+        "answer": "Protons and neutrons",
+        "distractors": [
+          "Electrons and photons",
+          "Only electrons",
+          "Only alpha particles"
+        ],
+        "explanation": "Nucleons are the constituent particles of atomic nuclei."
+      },
+      {
+        "id": "13-7",
+        "question": "What does atomic number Z count?",
+        "answer": "Protons",
+        "distractors": [
+          "Neutrons",
+          "All nucleons",
+          "Electrons plus neutrons"
+        ],
+        "explanation": "The proton number identifies the chemical element."
+      },
+      {
+        "id": "13-8",
+        "question": "What does mass number A count?",
+        "answer": "Protons plus neutrons",
+        "distractors": [
+          "Only protons",
+          "Only electrons",
+          "Protons minus neutrons"
+        ],
+        "explanation": "A is the total nucleon count in the nucleus."
+      },
+      {
+        "id": "13-9",
+        "question": "How is neutron number calculated?",
+        "answer": "N = A − Z",
+        "distractors": [
+          "N = A + Z",
+          "N = AZ",
+          "N = Z − A"
+        ],
+        "explanation": "Subtract the proton count from the total nucleon count."
+      },
+      {
+        "id": "13-10",
+        "question": "For A = 56 and Z = 26, how many neutrons are present?",
+        "answer": "30",
+        "distractors": [
+          "26",
+          "56",
+          "82"
+        ],
+        "explanation": "N = 56 − 26 = 30."
+      },
+      {
+        "id": "13-11",
+        "question": "What are isotopes of one element?",
+        "answer": "Nuclei with the same Z and different neutron numbers",
+        "distractors": [
+          "Nuclei with identical A and different Z only",
+          "Atoms with different proton counts",
+          "Particles with identical mass and no charge"
+        ],
+        "explanation": "Isotopes share elemental identity while differing in mass number."
+      },
+      {
+        "id": "13-12",
+        "question": "What is the approximate nuclear-radius scaling?",
+        "answer": "R = r₀A^(1/3)",
+        "distractors": [
+          "R = r₀A³",
+          "R = r₀/A",
+          "R = r₀Z²"
+        ],
+        "explanation": "Approximately constant nuclear density implies nuclear volume is proportional to nucleon number."
+      },
+      {
+        "id": "13-13",
+        "question": "If A increases eightfold, how does the nuclear radius approximately change?",
+        "answer": "It doubles",
+        "distractors": [
+          "It becomes eight times larger",
+          "It becomes four times larger",
+          "It halves"
+        ],
+        "explanation": "R ∝ A^(1/3), and the cube root of 8 is 2."
+      },
+      {
+        "id": "13-14",
+        "question": "What does the radius law imply about average nuclear density?",
+        "answer": "It is approximately independent of A",
+        "distractors": [
+          "It is proportional to A³",
+          "It becomes zero for heavy nuclei",
+          "It equals ordinary gas density"
+        ],
+        "explanation": "Mass and volume both grow approximately in proportion to A."
+      },
+      {
+        "id": "13-15",
+        "question": "What holds nucleons together against proton repulsion?",
+        "answer": "The residual strong nuclear interaction",
+        "distractors": [
+          "Gravity alone",
+          "Electron drag",
+          "Electrostatic attraction between protons"
+        ],
+        "explanation": "The short-range attractive nuclear force overcomes Coulomb repulsion at nuclear separations."
+      },
+      {
+        "id": "13-16",
+        "question": "What is a characteristic of the nuclear force discussed in the lecture?",
+        "answer": "It is strong and short ranged",
+        "distractors": [
+          "It is weak and infinitely long ranged",
+          "It acts only on electrons",
+          "It is identical to gravity"
+        ],
+        "explanation": "Nuclear binding is effective over distances of a few femtometres."
+      },
+      {
+        "id": "13-17",
+        "question": "What does the nuclear shell model emphasize?",
+        "answer": "Discrete nucleon levels and shell closures",
+        "distractors": [
+          "A continuous electron fluid only",
+          "The absence of quantum states",
+          "Only the crystal lattice"
+        ],
+        "explanation": "Nucleons occupy quantized levels; filled shells help explain enhanced stability."
+      },
+      {
+        "id": "13-18",
+        "question": "Which number is a standard nuclear magic number?",
+        "answer": "82",
+        "distractors": [
+          "40",
+          "60",
+          "100"
+        ],
+        "explanation": "The common magic sequence is 2, 8, 20, 28, 50, 82 and 126."
+      },
+      {
+        "id": "13-19",
+        "question": "What does the liquid-drop model help describe?",
+        "answer": "Bulk nuclear binding and fission tendencies",
+        "distractors": [
+          "Only electron spin splitting",
+          "Only optical refraction",
+          "Only molecular rotations"
+        ],
+        "explanation": "Volume, surface, Coulomb and other terms capture average nuclear-binding trends."
+      },
+      {
+        "id": "13-20",
+        "question": "How much energy is 1 eV in joules?",
+        "answer": "About 1.602 × 10⁻¹⁹ J",
+        "distractors": [
+          "About 1.602 × 10¹⁹ J",
+          "About 9.11 × 10⁻³¹ J",
+          "Exactly 1 J"
+        ],
+        "explanation": "One electronvolt is the energy change of an elementary charge through a 1-volt potential difference."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Radioactivity",
+    "description": "Decay law, half-life, activity and decay modes",
+    "questions": [
+      {
+        "id": "14-1",
+        "question": "What is radioactivity?",
+        "answer": "Spontaneous transformation of unstable nuclei with radiation emission",
+        "distractors": [
+          "Chemical burning only",
+          "Electron reflection from mirrors",
+          "Any periodic vibration"
+        ],
+        "explanation": "Unstable nuclear states can transform while emitting particles or photons."
+      },
+      {
+        "id": "14-2",
+        "question": "Can the exact decay instant of one unstable nucleus be predicted?",
+        "answer": "No, only probabilities can be assigned",
+        "distractors": [
+          "Yes, from the nucleus's visible colour",
+          "Yes, from the sample's shape alone",
+          "Yes, by counting its electrons once"
+        ],
+        "explanation": "Individual decays are random even though large ensembles follow a predictable statistical law."
+      },
+      {
+        "id": "14-3",
+        "question": "What is the exponential decay law?",
+        "answer": "N(t) = N₀e^(−λt)",
+        "distractors": [
+          "N(t) = N₀e^(+λt)",
+          "N(t) = N₀ − λ for all times",
+          "N(t) = λt²"
+        ],
+        "explanation": "A constant probability of decay per unit time yields an exponentially decreasing population."
+      },
+      {
+        "id": "14-4",
+        "question": "What is the decay constant λ's unit?",
+        "answer": "s⁻¹",
+        "distractors": [
+          "s",
+          "kg",
+          "Bq·kg"
+        ],
+        "explanation": "λ is the decay probability rate per surviving nucleus."
+      },
+      {
+        "id": "14-5",
+        "question": "What is activity?",
+        "answer": "The number of decays per unit time",
+        "distractors": [
+          "The total number of protons",
+          "The sample temperature",
+          "The mass number"
+        ],
+        "explanation": "Activity measures the transformation rate, not the remaining mass alone."
+      },
+      {
+        "id": "14-6",
+        "question": "How is activity related to N?",
+        "answer": "𝒜 = λN",
+        "distractors": [
+          "𝒜 = N/λ",
+          "𝒜 = λ/N",
+          "𝒜 = N + λ"
+        ],
+        "explanation": "With dN/dt = −λN, activity is the positive magnitude of the loss rate."
+      },
+      {
+        "id": "14-7",
+        "question": "What is one becquerel?",
+        "answer": "One decay per second",
+        "distractors": [
+          "One joule per second",
+          "One decay per hour",
+          "One coulomb per second"
+        ],
+        "explanation": "The SI activity unit Bq is equivalent to s⁻¹ for nuclear transformations."
+      },
+      {
+        "id": "14-8",
+        "question": "What is the half-life?",
+        "answer": "Time for the expected undecayed population to fall to half",
+        "distractors": [
+          "Time when every nucleus has decayed",
+          "Half the mean nuclear radius",
+          "Time for activity to double"
+        ],
+        "explanation": "After a half-life, N = N₀/2 and the activity is also half its initial value."
+      },
+      {
+        "id": "14-9",
+        "question": "How are half-life and decay constant related?",
+        "answer": "T½ = ln 2/λ",
+        "distractors": [
+          "T½ = λ ln 2",
+          "T½ = 1/(2λ²)",
+          "T½ = 2λ"
+        ],
+        "explanation": "Set e^(−λT½) = 1/2 and take logarithms."
+      },
+      {
+        "id": "14-10",
+        "question": "What fraction remains after three half-lives?",
+        "answer": "1/8",
+        "distractors": [
+          "1/3",
+          "1/6",
+          "3/4"
+        ],
+        "explanation": "Each half-life multiplies the remaining fraction by 1/2, giving (1/2)³."
+      },
+      {
+        "id": "14-11",
+        "question": "A sample has a 5-hour half-life. What fraction remains after 10 hours?",
+        "answer": "1/4",
+        "distractors": [
+          "1/2",
+          "1/10",
+          "3/4"
+        ],
+        "explanation": "Ten hours is two half-lives, so the remaining fraction is (1/2)²."
+      },
+      {
+        "id": "14-12",
+        "question": "For fixed initial N, what does a larger λ imply?",
+        "answer": "Higher initial activity and shorter half-life",
+        "distractors": [
+          "Lower initial activity and longer half-life",
+          "Higher activity and longer half-life",
+          "No change in activity or half-life"
+        ],
+        "explanation": "Activity grows with λ, whereas half-life is inversely proportional to λ."
+      },
+      {
+        "id": "14-13",
+        "question": "What is mean lifetime τ for exponential decay?",
+        "answer": "1/λ",
+        "distractors": [
+          "λ",
+          "ln 2/λ",
+          "2/λ²"
+        ],
+        "explanation": "The mean of the exponential lifetime distribution is the inverse decay constant."
+      },
+      {
+        "id": "14-14",
+        "question": "What is an alpha particle?",
+        "answer": "A helium-4 nucleus",
+        "distractors": [
+          "An electron",
+          "A photon",
+          "A single neutron"
+        ],
+        "explanation": "It consists of two protons and two neutrons with charge +2e."
+      },
+      {
+        "id": "14-15",
+        "question": "How do A and Z change in alpha decay?",
+        "answer": "A decreases by 4 and Z decreases by 2",
+        "distractors": [
+          "A decreases by 2 and Z decreases by 4",
+          "A stays fixed and Z increases by 1",
+          "Neither changes"
+        ],
+        "explanation": "The emitted helium nucleus carries away four nucleons, including two protons."
+      },
+      {
+        "id": "14-16",
+        "question": "What happens in beta-minus decay at the nucleon level?",
+        "answer": "A neutron becomes a proton, electron and electron antineutrino",
+        "distractors": [
+          "A proton becomes two neutrons",
+          "An electron becomes an alpha particle",
+          "A neutron emits only a photon"
+        ],
+        "explanation": "The weak interaction changes neutron identity while conserving charge and lepton number."
+      },
+      {
+        "id": "14-17",
+        "question": "How do A and Z change in beta-minus decay?",
+        "answer": "A stays fixed and Z increases by 1",
+        "distractors": [
+          "A decreases by 4 and Z decreases by 2",
+          "A increases by 1 and Z stays fixed",
+          "A and Z both decrease by 1"
+        ],
+        "explanation": "A neutron converts into a proton, leaving total nucleon number unchanged."
+      },
+      {
+        "id": "14-18",
+        "question": "What is emitted in gamma decay?",
+        "answer": "A high-energy photon",
+        "distractors": [
+          "A helium nucleus",
+          "A proton only",
+          "An electron and antineutrino in every case"
+        ],
+        "explanation": "An excited nucleus loses energy through electromagnetic radiation."
+      },
+      {
+        "id": "14-19",
+        "question": "How do A and Z change in gamma decay?",
+        "answer": "Both remain unchanged",
+        "distractors": [
+          "A decreases by 4",
+          "Z increases by 1",
+          "Both double"
+        ],
+        "explanation": "Gamma emission changes the nuclear excitation state without changing proton or neutron counts."
+      },
+      {
+        "id": "14-20",
+        "question": "What is 1 curie in becquerels?",
+        "answer": "3.7 × 10¹⁰ Bq",
+        "distractors": [
+          "3.7 × 10⁻¹⁰ Bq",
+          "37 Bq",
+          "10³ Bq"
+        ],
+        "explanation": "The curie is defined as 37 billion nuclear transformations per second."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Nuclear reactions and energy",
+    "description": "Mass defect, binding energy, fission and fusion",
+    "questions": [
+      {
+        "id": "15-1",
+        "question": "What is mass–energy equivalence?",
+        "answer": "E = mc²",
+        "distractors": [
+          "E = mc",
+          "E = m/c²",
+          "E = c²/m"
+        ],
+        "explanation": "A rest-mass difference corresponds to an energy difference multiplied by c²."
+      },
+      {
+        "id": "15-2",
+        "question": "What is nuclear mass defect?",
+        "answer": "The sum of free nucleon masses minus the bound nucleus mass",
+        "distractors": [
+          "The number of missing electrons only",
+          "The difference between A and Z",
+          "The mass of the nucleus plus every free nucleon"
+        ],
+        "explanation": "A bound nucleus has lower mass-energy than its separated constituent nucleons."
+      },
+      {
+        "id": "15-3",
+        "question": "How is binding energy related to mass defect?",
+        "answer": "B = Δmc²",
+        "distractors": [
+          "B = Δm/c²",
+          "B = Δmc",
+          "B = c²/Δm"
+        ],
+        "explanation": "Binding releases energy, and that released energy corresponds to the decrease in rest mass."
+      },
+      {
+        "id": "15-4",
+        "question": "What does binding energy per nucleon indicate?",
+        "answer": "Average energy required per nucleon to separate a nucleus completely",
+        "distractors": [
+          "The electron orbital radius",
+          "The total electric charge",
+          "The rate of radioactive decay directly"
+        ],
+        "explanation": "B/A is a useful measure for comparing how tightly nucleons are bound."
+      },
+      {
+        "id": "15-5",
+        "question": "In an energy-releasing nuclear reaction, how do total product rest masses compare with reactant rest masses?",
+        "answer": "They are smaller",
+        "distractors": [
+          "They are larger",
+          "They are always identical",
+          "They must all be zero"
+        ],
+        "explanation": "The rest-mass decrease supplies kinetic energy and radiation."
+      },
+      {
+        "id": "15-6",
+        "question": "How is reaction Q-value defined using consistent rest masses?",
+        "answer": "Q = (mᵢₙᵢₜᵢₐₗ − m𝒇ᵢₙₐₗ)c²",
+        "distractors": [
+          "Q = (m𝒇ᵢₙₐₗ − mᵢₙᵢₜᵢₐₗ)c²",
+          "Q = mᵢₙᵢₜᵢₐₗ + m𝒇ᵢₙₐₗ",
+          "Q = c/(mᵢₙᵢₜᵢₐₗ − m𝒇ᵢₙₐₗ)"
+        ],
+        "explanation": "Positive Q means rest-mass energy is available to the outgoing particles and radiation."
+      },
+      {
+        "id": "15-7",
+        "question": "A mass difference of 0.001 u is converted to energy. Using 1 u c² = 931.5 MeV, what is released?",
+        "answer": "0.9315 MeV",
+        "distractors": [
+          "931.5 MeV",
+          "0.001 MeV",
+          "931500 MeV"
+        ],
+        "explanation": "Multiply 0.001 by 931.5 MeV."
+      },
+      {
+        "id": "15-8",
+        "question": "What is nuclear fission?",
+        "answer": "Splitting a heavy nucleus into smaller fragments",
+        "distractors": [
+          "Combining two light nuclei",
+          "Removing an outer electron only",
+          "Emission of visible light without nuclear change"
+        ],
+        "explanation": "A heavy nucleus divides into fragments, often releasing neutrons and energy."
+      },
+      {
+        "id": "15-9",
+        "question": "Why can fission of very heavy nuclei release energy?",
+        "answer": "The fragments can have greater binding energy per nucleon",
+        "distractors": [
+          "The fragments always contain more total rest mass",
+          "Every proton becomes a photon",
+          "The strong force vanishes completely"
+        ],
+        "explanation": "Moving toward more tightly bound nuclei lowers total rest-mass energy."
+      },
+      {
+        "id": "15-10",
+        "question": "What commonly initiates induced uranium-235 fission?",
+        "answer": "Neutron absorption",
+        "distractors": [
+          "A visible-light reflection",
+          "Cooling below absolute zero",
+          "Emission of a molecular vibration"
+        ],
+        "explanation": "Neutron capture can form excited uranium-236, which can split."
+      },
+      {
+        "id": "15-11",
+        "question": "What makes a fission chain reaction possible?",
+        "answer": "Emitted neutrons can induce additional fissions",
+        "distractors": [
+          "Every fragment is an electron",
+          "Photons always turn into uranium",
+          "The products all recombine immediately"
+        ],
+        "explanation": "Some fission neutrons trigger further events, continuing the sequence."
+      },
+      {
+        "id": "15-12",
+        "question": "Why are actual fission fragments not always equal in mass?",
+        "answer": "Nuclear structure modifies the simple bulk-model prediction",
+        "distractors": [
+          "Mass is not conserved as energy",
+          "All nuclei contain equal proton and neutron numbers",
+          "There are no nuclear shell effects"
+        ],
+        "explanation": "Shell effects and the detailed fission-energy landscape influence the fragment distribution."
+      },
+      {
+        "id": "15-13",
+        "question": "What can allow spontaneous fission through an energy barrier?",
+        "answer": "Quantum tunnelling",
+        "distractors": [
+          "A violation of charge conservation",
+          "Classical motion requiring zero energy",
+          "Absorption of visible light in every case"
+        ],
+        "explanation": "Quantum barrier penetration permits decay even without classical over-barrier motion."
+      },
+      {
+        "id": "15-14",
+        "question": "What is nuclear fusion?",
+        "answer": "Combining light nuclei into a more tightly bound system",
+        "distractors": [
+          "Splitting every heavy nucleus",
+          "Separating all electrons from a molecule",
+          "Producing only chemical bonds"
+        ],
+        "explanation": "Light nuclei can form products with larger binding energy per nucleon and release energy."
+      },
+      {
+        "id": "15-15",
+        "question": "What obstacle must positively charged nuclei overcome to fuse?",
+        "answer": "Coulomb repulsion",
+        "distractors": [
+          "Magnetic monopole attraction",
+          "Only air resistance",
+          "Pauli exclusion between photons"
+        ],
+        "explanation": "Nuclei must approach closely enough for the short-range nuclear interaction to act."
+      },
+      {
+        "id": "15-16",
+        "question": "Why does fusion occur in hot stellar cores?",
+        "answer": "High particle energies and tunnelling permit close nuclear encounters",
+        "distractors": [
+          "The nuclei become electrically neutral at all distances",
+          "Gravity converts every proton directly into light",
+          "Electrons absorb all nuclear repulsion"
+        ],
+        "explanation": "High temperature increases encounter energies, while tunnelling also assists barrier penetration."
+      },
+      {
+        "id": "15-17",
+        "question": "What is the net nuclear conversion in the proton–proton chain?",
+        "answer": "Four protons ultimately form helium-4",
+        "distractors": [
+          "One helium nucleus becomes four protons",
+          "Two carbon nuclei form one electron",
+          "A uranium nucleus splits into hydrogen"
+        ],
+        "explanation": "The chain converts hydrogen into helium, also producing energy, positrons and neutrinos."
+      },
+      {
+        "id": "15-18",
+        "question": "What are the main products of deuterium–tritium fusion?",
+        "answer": "Helium-4 and a neutron",
+        "distractors": [
+          "Two protons only",
+          "Carbon-12 and an electron",
+          "Uranium-235 and a photon"
+        ],
+        "explanation": "The D–T reaction conserves five nucleons and charge, producing an alpha particle and neutron."
+      },
+      {
+        "id": "15-19",
+        "question": "How much energy is released in a standard D–T fusion event?",
+        "answer": "About 17.6 MeV",
+        "distractors": [
+          "About 17.6 eV",
+          "About 13.6 eV",
+          "About 0.511 keV"
+        ],
+        "explanation": "The combined outgoing kinetic energy is approximately 17.6 MeV."
+      },
+      {
+        "id": "15-20",
+        "question": "Why is lithium useful in proposed D–T fuel cycles?",
+        "answer": "Neutron reactions with lithium can breed tritium",
+        "distractors": [
+          "Lithium replaces every neutron with an electron",
+          "Lithium prevents all nuclear reactions",
+          "Lithium is already a heavy fission fuel"
+        ],
+        "explanation": "Tritium fuel can be produced through appropriate neutron–lithium reactions."
+      }
+    ]
+  }
+]

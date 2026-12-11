@@ -1,0 +1,1 @@
+try{const t=localStorage.getItem('physics2-theme');document.body.dataset.theme=['gold','classic','ocean','violet'].includes(t)?t:'gold'}catch{document.body.dataset.theme='gold'}

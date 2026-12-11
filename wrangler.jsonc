@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "physics2-final",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "keep_vars": true,
+  "limits": {
+    "cpu_ms": 10
+  },
+  "observability": {
+    "enabled": false
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "physics2-final-db",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

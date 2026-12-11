@@ -1,0 +1,1 @@
+document.getElementById('account-signout').onclick=async function(){this.disabled=true;try{const r=await fetch('/api/auth/logout',{method:'POST',credentials:'same-origin'});if(r.ok)location.assign('/');else this.disabled=false}catch{this.disabled=false}};

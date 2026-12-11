@@ -42,3 +42,4 @@ This repository contains **no production accounts, password hashes, sessions or 
 - https://developers.cloudflare.com/workers/ci-cd/builds/
 - https://developers.cloudflare.com/workers/configuration/secrets/
 - https://developers.cloudflare.com/d1/get-started/
+
