@@ -1,6 +1,6 @@
 # Physics II · Study & Practice
 
-Physics 2 practice site with **300 multiple-choice questions** from 15 lectures, answer explanations, mistake review, animated lecture covers and four switchable themes. Includes independent email/password accounts and per-account saved progress.
+Physics 2 practice site with **300 multiple-choice questions** from 15 lectures, answer explanations, mistake review, animated lecture covers and four switchable themes. Opens immediately without registration. Guest progress and current tests stay in this browser, with no progress API requests. Optional email/password accounts at `/account` provide per-account progress sync. Guest and account progress remain separate; clearing browser data removes guest progress.
 
 ## Project files
 
