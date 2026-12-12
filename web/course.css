@@ -78,3 +78,41 @@ body[data-theme] .option{font-size:16px;line-height:1.65;min-height:60px}.page-t
  .lesson-local-nav{gap:6px}.lesson-local-nav a{font-size:12px;padding:9px 12px}.lesson-navigation .btn{flex:1;text-align:center;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Fast study defaults: instant content, one navigation bar, no blurred layers. */
+:root{--navigation-offset:94px}
+html{scroll-padding-top:calc(var(--navigation-offset) + 20px)}
+body[data-theme] header.studio-header{position:sticky;top:0;z-index:50;background:var(--page);box-shadow:0 8px 18px color-mix(in srgb,var(--page) 85%,transparent);border-bottom:1px solid var(--studio-line)}
+.display-settings{position:relative;justify-self:end;font:13px/1.5 system-ui,sans-serif}
+.display-settings>summary{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;padding:10px 14px;border:1px solid var(--studio-line);border-radius:10px;list-style:none;color:var(--text);background:var(--surface)}
+.display-settings>summary::-webkit-details-marker{display:none}.display-settings>summary:after{content:'⌄';color:var(--soft)}.display-settings[open]>summary{border-color:var(--accent)}
+.display-settings-body{position:absolute;top:calc(100% + 10px);right:0;z-index:60;width:min(270px,85vw);padding:20px;border:1px solid var(--edge);border-radius:14px;background:var(--surface);box-shadow:0 12px 30px #0002}
+body[data-theme] .display-settings-body .theme-control{display:grid;gap:8px;width:100%;font-size:13px}
+body[data-theme] .display-settings-body .theme-control>span{display:block;color:var(--soft)}
+body[data-theme] .display-settings-body .theme-control select{max-width:none;width:100%;font-size:14px;background:var(--surface2);min-height:44px}
+.display-settings-body p{font-size:12px;line-height:1.7;margin:14px 0 0;color:var(--soft)}
+.display-settings-body .motion-switch{width:100%;margin-top:14px;min-height:44px;border-radius:8px;font-size:14px}
+body[data-theme] .lesson-sidebar,body[data-theme] .practice-sidebar{top:calc(var(--navigation-offset) + 16px)}
+.theory-block,.lesson-formula,.practice-task{scroll-margin-top:calc(var(--navigation-offset) + 22px)}
+body[data-theme] .card-number{backdrop-filter:none;background:var(--surface)}
+body[data-theme] .reveal,body[data-theme] .motion-ready .reveal{opacity:1!important;transform:none!important;transition:none!important}
+body[data-theme] .hero:before{animation:none}.btn.primary:after{display:none}
+body[data-theme] .lecture-card{transform:none;transition:border-color .15s,transform .15s}
+body[data-theme] .lecture-card:hover{box-shadow:0 8px 22px #0002}
+body[data-theme] .hero-visual{will-change:auto}
+body.motion-off .cover-field,body.motion-off .scene-atmosphere{display:none!important}
+body[data-theme] .page-title h1{max-width:24ch}.practice-intro p{max-width:65ch}
+@media(hover:hover) and (pointer:fine){body:not(.motion-off) .lecture-card:hover{transform:perspective(950px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-2px)}}
+@media(max-width:1200px){:root{--navigation-offset:142px}}
+@media(max-width:760px){
+ :root{--navigation-offset:130px}
+ body[data-theme] .display-settings>summary{font-size:12px;padding:10px 12px}
+ body[data-theme] header.studio-header{grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+ body[data-theme] .studio-header .account-tools{max-width:90px}
+ body[data-theme] .studio-header nav{padding-bottom:5px;padding-top:3px}
+ body[data-theme] .studio-header .brand{gap:7px}
+ body[data-theme] .lesson-sidebar,body[data-theme] .practice-sidebar{position:static}
+ body[data-theme] .panel,body[data-theme] .lecture-card{box-shadow:none}
+ body[data-theme] .lesson-heading h1{font-size:30px}
+ body[data-theme] .page-title h1{font-size:32px}
+}
