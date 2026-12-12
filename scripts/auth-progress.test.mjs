@@ -23,11 +23,11 @@ test('guest answers persist across reloads without progress API calls',async()=>
  const saved=new Map();let requests=0;
  function boot(){
   const elements=new Map();
-  const element=id=>{if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',addEventListener(){}});return elements.get(id)};
+  const element=id=>{if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',addEventListener(){},querySelectorAll(selector){this.buttons=selector==='[data-final-answer]'?[...this.innerHTML.matchAll(/data-final-answer="(\d+)"/g)].map(m=>({dataset:{finalAnswer:m[1]}})):[];return this.buttons},querySelector(){return null}});return elements.get(id)};
   const window={PHYSICS_ACCOUNT:{id:'guest',isGuest:true},addEventListener(){},scrollTo(){}};
   const context=createContext({window,document:{getElementById:element,querySelectorAll:()=>[],addEventListener(){},activeElement:{tagName:'BODY'}},localStorage:{getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)},location:{hash:'#home'},addEventListener(){},setTimeout,clearTimeout,fetch:async()=>{requests++;throw Error('Guest must not sync')},AbortSignal});
   const source=readFileSync(new URL('../web/js/app.js',import.meta.url),'utf8').replace('__QUESTION_BANK__',readFileSync(new URL('../data/questions.json',import.meta.url),'utf8'));
-  runInContext(source,context);return context;
+  runInContext(readFileSync(new URL('../web/js/final-review.js',import.meta.url),'utf8'),context);runInContext(source,context);return context;
  }
  const first=boot();await new Promise(resolve=>setImmediate(resolve));
  runInContext("start(lectures[0].questions,'Guest test','lecture');choose(0)",first);
@@ -41,8 +41,12 @@ test('guest answers persist across reloads without progress API calls',async()=>
  assert.match(runInContext("document.getElementById('app').innerHTML",second),/Worked solutions/);
  assert.match(runInContext("document.getElementById('app').innerHTML",second),/document\/solutions\/39/);
  runInContext("location.hash='#document/final/14';route()",second);
- assert.match(runInContext("document.getElementById('app').innerHTML",second),/final-notes.pdf#page=14/);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Compton scattering/);
+ assert.doesNotMatch(runInContext("document.getElementById('app').innerHTML",second),/<iframe/);
+ assert.equal(runInContext('window.PHYSICS_FINAL_ITEMS.length',second),10);
+ runInContext("document.getElementById('app').buttons[1].onclick()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Correct\./);
  runInContext("location.hash='#document/final/999';route()",second);
- assert.match(runInContext("document.getElementById('app').innerHTML",second),/final-notes.pdf#page=1/);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Bohr model/);
 });
 

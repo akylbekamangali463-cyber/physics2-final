@@ -47,3 +47,9 @@ This repository contains **no production accounts, password hashes, sessions or 
 ## Practice & Finals
 
 The `#materials` section includes 42-page practice solutions and 14-page annotated exam notes. The source documents are served from `public/materials/` using Workers Static Assets and can be read or downloaded without an account. The image-heavy exam PDF is optimized for web delivery; the source notes and solutions are reference documents, not automatically graded questions. Edit document titles and page indexes in `web/js/app.js`.
+
+
+
+## Interactive final ticket
+
+`web/js/final-review.js` provides ten transcribed exam questions with answer checking, formulas, worked explanations and common mistakes. The native reader replaces the final PDF embed at `#document/final`; the annotated PDF remains an optional reference. Final-ticket answers are saved locally, separately from lecture progress, for both guests and signed-in users.

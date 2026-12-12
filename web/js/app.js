@@ -58,13 +58,14 @@ function result(){const score=session.answers.filter(a=>a.correct).length;const 
 
 const studyDocuments={
  solutions:{title:'Worked solutions',file:'/materials/worked-solutions.pdf',pages:42,description:'Worked practice solutions with English problem statements and Russian explanations. Includes notes about ambiguities in the source answer keys.',chapters:[[1,'Practice 1 · Oscillations'],[5,'Practice 2 · Waves'],[9,'Practice 3 · RLC circuits'],[12,'Practice 5 · Optics'],[18,'Practice 6 · Wave optics'],[22,'Practice 8 · Quantum physics'],[26,'Practice 9 · Bohr model'],[31,'Practice 10 · Matter waves & uncertainty'],[35,'Practice 12 · Quantum physics'],[39,'Practice 13 · Nuclear physics']]},
- final:{title:'Final exam notes',file:'/materials/final-notes.pdf',pages:14,description:'Your annotated Final O-ticket: exam questions, formulas and handwritten explanations. Optimized for faster loading.',chapters:[[1,'Cover'],[2,'Bohr model & angular momentum'],[3,'Harmonic oscillations'],[5,'Physical pendulum'],[6,'Polarization'],[7,'Radioactive decay'],[8,'Oscillator energy'],[9,'Mirrors & image properties'],[10,'Photon momentum'],[11,'Interference'],[14,'Compton scattering']]}
+ final:{title:'Final exam notes',file:'/materials/final-notes.pdf',pages:14,description:'10 interactive questions with formulas, worked explanations and common pitfalls. Original notes are available as an optional PDF.',chapters:[[1,'Cover'],[2,'Bohr model & angular momentum'],[3,'Harmonic oscillations'],[5,'Physical pendulum'],[6,'Polarization'],[7,'Radioactive decay'],[8,'Oscillator energy'],[9,'Mirrors & image properties'],[10,'Photon momentum'],[11,'Interference'],[14,'Compton scattering']]}
 };
 function materialsPage(){
  app.innerHTML=title('PRACTICE & FINALS','Your study materials.','Open complete solutions and annotated exam notes. No account is needed.')+
  '<div class="study-layout">'+Object.entries(studyDocuments).map(([id,d])=>`<section class="panel"><span class="badge">${d.pages} pages · PDF</span><h2>${esc(d.title)}</h2><p>${esc(d.description)}</p><div class="actions"><a class="btn primary" href="#document/${id}">Read material</a><a class="btn" href="${d.file}" download>Download PDF</a></div><div class="material-chapters">${d.chapters.map(([page,label])=>`<a class="text-link" href="#document/${id}/${page}">${esc(label)} <span class="muted">· p. ${page}</span></a>`).join('')}</div></section>`).join('')+'</div>';
 }
 function documentPage(id,page=1){
+ if(id==='final'&&window.renderFinalStudy){window.renderFinalStudy(page);return}
  const d=studyDocuments[id];if(!d){location.hash='materials';return}
  page=Number(page);if(!Number.isInteger(page)||page<1||page>d.pages)page=1;
  const url=d.file+'#page='+page;
@@ -78,3 +79,4 @@ app.addEventListener('click',e=>{const choice=e.target.closest('[data-choice]');
 document.addEventListener('keydown',e=>{if(location.hash!=='#quiz'||!session||session.finished||/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return;if(['1','2','3','4'].includes(e.key))choose(Number(e.key)-1)});
 window.addEventListener('hashchange',route);
 Promise.resolve(EMBEDDED_QUESTIONS).then(async data=>{lectures=data;all=lectures.flatMap(l=>l.questions.map(q=>({...q,lecture:l.id})));const ids=new Set(all.map(q=>q.id));if(session&&(!Array.isArray(session.ids)||!session.ids.length||!session.ids.every(id=>ids.has(id))||!Array.isArray(session.options)||!Array.isArray(session.answers)||!Number.isInteger(session.index)||session.index<0||session.index>=session.ids.length)){session=null;persist()}await loadCloudProgress();route()}).catch(()=>{app.innerHTML='<div class="panel"><h1>Could not load the questions.</h1><p>Reload the page to try again.</p><button class="btn" onclick="location.reload()">Reload</button></div>'});
+
