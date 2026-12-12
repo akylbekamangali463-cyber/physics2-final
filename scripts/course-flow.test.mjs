@@ -90,3 +90,30 @@ test('legacy theme preferences migrate to the three supported reading themes',()
  }
 });
 
+
+
+test('expanded theory and glossary remain available across every topic',async()=>{
+ const t=await boot();let terms=0;
+ for(let id=1;id<=15;id++){
+  for(let step=0;step<3;step++){
+   t.route('#learn/'+id+'/'+step);const html=t.element('app').innerHTML;
+   assert.match(html,/Start with the physical picture/);assert.match(html,/See the idea in use/);assert.match(html,/Common mistake/);assert.match(html,/Quick check:/);assert.match(html,/Key terms in plain English/);
+   assert.doesNotMatch(html,/undefined|href="#lesson-/);
+  }
+  t.route('#glossary/'+id);const html=t.element('app').innerHTML;
+  const unit=JSON.parse(read('data/course.json'))[id-1];terms+=unit.terms.length;
+  assert.equal((html.match(/class="panel glossary-card"/g)||[]).length,unit.terms.length);
+  assert.match(html,new RegExp('href="#learn/'+id+'/0"'));
+ }
+ t.route('#glossary');assert.equal((t.element('app').innerHTML.match(/class="panel glossary-card"/g)||[]).length,terms);
+ assert.equal(terms,78);
+});
+test('term filtering preserves the typed query and reports empty results',async()=>{
+ const t=await boot();t.route('#glossary');
+ const cards=[{textContent:'Photon: a quantum of electromagnetic energy',hidden:false},{textContent:'Amplitude: maximum displacement',hidden:false}];
+ const app=t.element('app');app.querySelectorAll=selector=>selector==='.glossary-card'?cards:[];
+ const input=t.element('term-search');input.value='photon';input.oninput();
+ assert.equal(cards[0].hidden,false);assert.equal(cards[1].hidden,true);assert.equal(input.value,'photon');assert.equal(t.element('term-count').textContent,'1 matching terms');
+ input.value='not-a-term';input.oninput();assert.equal(t.element('terms-empty').hidden,false);
+ input.value='';input.oninput();assert.equal(cards.filter(c=>!c.hidden).length,2);assert.equal(t.element('terms-empty').hidden,true);
+});

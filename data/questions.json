@@ -1168,9 +1168,9 @@
         "question": "If wavelength increases with L and d fixed, what happens to fringe spacing?",
         "answer": "It increases",
         "distractors": [
-          "The fringe spacing decreases in inverse proportion to screen distance",
-          "The fringe spacing stays fixed because wavelength is unchanged",
-          "The fringe spacing increases in proportion to the square root of screen distance"
+          "It decreases as wavelength increases",
+          "It remains unchanged because slit separation is fixed",
+          "It increases in proportion to the square of wavelength"
         ],
         "explanation": "Δy = λL/d grows linearly with wavelength.",
         "skill": "core concept",

@@ -15,7 +15,14 @@
         ],
         "formula": "x(t) = A cos(ωt + φ); ω = 2πf; T = 2π/ω",
         "meaning": "x and A in m; ω in rad/s; f in Hz; T in s. Phase φ fixes the starting point in the cycle.",
-        "condition": "Ideal linear restoring force; small displacements if the force is only approximately linear."
+        "condition": "Ideal linear restoring force; small displacements if the force is only approximately linear.",
+        "intuition": "Imagine a spring mass released from the right-hand side. The spring initially pulls it left. The mass speeds up toward equilibrium, passes through because of inertia, then slows as the spring pulls it back. Repetition comes from the combination of a restoring force and inertia. Periodic motion alone does not guarantee SHM: the force must be linear in displacement.",
+        "miniExample": "For x = 0.040 cos(10t + π/3) m, read A = 0.040 m and ω = 10 rad/s directly. Then f = 10/(2π) = 1.59 Hz and T = 0.628 s. The initial displacement is A cos(π/3) = 0.020 m, so the mass does not start at its maximum displacement.",
+        "commonMistake": "Do not substitute angular frequency into T = 1/f. Convert ω to f first, or use T = 2π/ω.",
+        "recall": {
+          "question": "If amplitude doubles in an ideal spring oscillator, does the period change?",
+          "answer": "No. T = 2π√(m/k) depends on mass and stiffness, not amplitude, within the linear model."
+        }
       },
       {
         "title": "Speed, acceleration and energy",
@@ -25,7 +32,14 @@
         ],
         "formula": "ω = √(k/m); vₘₐₓ = Aω; a = −ω²x; E = ½kA²",
         "meaning": "k is spring stiffness in N/m and m is mass in kg. At equilibrium K = E; at the ends U = E.",
-        "condition": "Ideal spring and constant mass. A simple pendulum has T ≈ 2π√(ℓ/g) only for small angles."
+        "condition": "Ideal spring and constant mass. A simple pendulum has T ≈ 2π√(ℓ/g) only for small angles.",
+        "intuition": "Restoring force determines acceleration, not the direction of velocity. At x > 0, acceleration points left even while the mass may be moving right. This is why an oscillator slows before turning. At equilibrium the force is zero for that instant, but the mass is already moving at its greatest speed.",
+        "miniExample": "At x = A/2, spring potential energy is ½k(A/2)² = E/4. The remaining 3E/4 is kinetic, giving speed √3/2 times the maximum speed. The sign of velocity still depends on whether the mass is moving left or right.",
+        "commonMistake": "Zero acceleration does not imply zero velocity. Also, negative acceleration does not always mean the object is slowing down.",
+        "recall": {
+          "question": "Where are kinetic energy and potential energy equal?",
+          "answer": "At x = ±A/√2, because U/E = x²/A² = 1/2."
+        }
       },
       {
         "title": "Real oscillators and resonance",
@@ -35,7 +49,14 @@
         ],
         "formula": "Tphysical = 2π√(I/(mgd)); A(t) = A₀e^(−t/τ)",
         "meaning": "d is the pivot-to-centre-of-mass distance. τ here describes the amplitude envelope, not an energy-decay time.",
-        "condition": "Small-angle physical-pendulum motion. The exponential envelope is the usual linear underdamped model."
+        "condition": "Small-angle physical-pendulum motion. The exponential envelope is the usual linear underdamped model.",
+        "intuition": "A swing illustrates the difference between free and driven motion. After one push it oscillates freely and loses energy. Repeated well-timed pushes replace that energy. Near resonance each push can do positive work at the right part of the cycle, producing a much larger steady response than badly timed pushes.",
+        "miniExample": "If an amplitude envelope is A(t) = A₀e^(−t/τ), after time τ the amplitude is 0.368A₀. Energy is proportional to amplitude squared, so its fraction is e^(−2), about 0.135. Amplitude and energy therefore have different decay time scales.",
+        "commonMistake": "The resonant displacement peak is near the natural frequency for weak damping; it is not exactly at that frequency for every damping strength.",
+        "recall": {
+          "question": "What does a high quality factor mean physically?",
+          "answer": "Only a small fraction of stored energy is lost per cycle, so oscillations persist and the resonance peak is narrow."
+        }
       }
     ],
     "example": {
@@ -56,11 +77,48 @@
       "Ideal spring and constant mass. A simple pendulum has T ≈ 2π√(ℓ/g) only for small angles.",
       "Small-angle physical-pendulum motion. The exponential envelope is the usual linear underdamped model."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A spring oscillator has m = 2.0 kg, ω = 4.0 rad/s and A = 0.10 m. Find total energy and maximum speed.",
       "solution": "E = ½mω²A² = 0.16 J; vₘₐₓ = Aω = 0.40 m/s."
-    }
+    },
+    "terms": [
+      {
+        "term": "Equilibrium",
+        "definition": "A position at which the net force is zero. Stable equilibrium has a restoring tendency after a small displacement.",
+        "example": "A mass at rest at the spring's equilibrium experiences no net force."
+      },
+      {
+        "term": "Amplitude A",
+        "definition": "The largest magnitude of displacement from equilibrium; measured in metres for linear motion.",
+        "example": "An amplitude of 0.05 m means turning points at x = ±0.05 m."
+      },
+      {
+        "term": "Period T and frequency f",
+        "definition": "Period is the time for one cycle in seconds; frequency is cycles per second in hertz. They satisfy f = 1/T.",
+        "example": "A 0.20 s cycle corresponds to 5 Hz."
+      },
+      {
+        "term": "Angular frequency ω and phase",
+        "definition": "Angular frequency is phase change per second in rad/s; phase specifies a location within the oscillation cycle.",
+        "example": "ω = 2πf; a phase difference π means opposite stages of a cycle."
+      },
+      {
+        "term": "Damping",
+        "definition": "A mechanism that removes oscillation energy, usually converting it into heat or transferring it elsewhere.",
+        "example": "Air resistance reduces the swing's amplitude."
+      },
+      {
+        "term": "Resonance and quality factor Q",
+        "definition": "Resonance is a strong driven response near a natural frequency; Q measures energy storage relative to loss.",
+        "example": "High Q means slow energy loss and a narrow resonance peak."
+      }
+    ],
+    "summary": [
+      "No. T = 2π√(m/k) depends on mass and stiffness, not amplitude, within the linear model.",
+      "At x = ±A/√2, because U/E = x²/A² = 1/2.",
+      "Only a small fraction of stored energy is lost per cycle, so oscillations persist and the resonance peak is narrow."
+    ]
   },
   {
     "id": 2,
@@ -78,7 +136,14 @@
         ],
         "formula": "v = fλ = ω/k; k = 2π/λ",
         "meaning": "Wavelength λ is the distance between points in the same phase; k is wave number in rad/m.",
-        "condition": "Sinusoidal travelling waves. Particle velocity and wave propagation speed are different quantities."
+        "condition": "Sinusoidal travelling waves. Particle velocity and wave propagation speed are different quantities.",
+        "intuition": "Watch a floating marker as a ripple passes. The pattern travels across the water while the marker mainly oscillates near its position. A mechanical wave is a moving disturbance of a medium; an electromagnetic wave is an oscillation of fields and needs no material medium. Track the pattern separately from the motion of local particles.",
+        "miniExample": "If neighboring crests are 0.80 m apart and four crests pass a fixed point each second, λ = 0.80 m and f = 4.0 Hz. Thus v = 3.2 m/s. The time between successive crests is T = 0.25 s.",
+        "commonMistake": "Wave speed, particle velocity and frequency are different quantities. A particle on a string can have zero velocity at an instant while the wave keeps propagating.",
+        "recall": {
+          "question": "When a source oscillates faster in a nondispersive medium, what happens to wavelength?",
+          "answer": "The medium fixes wave speed, so λ = v/f decreases when f increases."
+        }
       },
       {
         "title": "What determines speed and intensity?",
@@ -88,7 +153,14 @@
         ],
         "formula": "vstring = √(F/μ); I = P/area; Ipoint = P/(4πr²)",
         "meaning": "F in N; μ in kg/m; intensity in W/m². Doubling distance gives one quarter of the intensity.",
-        "condition": "Uniform ideal string; isotropic point source without absorption or reflections."
+        "condition": "Uniform ideal string; isotropic point source without absorption or reflections.",
+        "intuition": "For a stretched string, tension provides the restoring action and mass per length provides inertia. Greater tension transmits a disturbance faster; a heavier string responds more slowly. Intensity describes how concentrated the energy flow is, so the same source power becomes less intense when spread over a larger area.",
+        "miniExample": "Double the distance from a small isotropic source in a lossless medium. The spherical area becomes four times larger, so intensity becomes one quarter. Doubling the amplitude of a sinusoidal wave instead gives four times the intensity when frequency and medium stay fixed.",
+        "commonMistake": "The inverse-square law describes spherical spreading, not every wave geometry. A guided wave or a plane wave need not follow it.",
+        "recall": {
+          "question": "What happens to string-wave speed if tension is multiplied by four?",
+          "answer": "It doubles, since v is proportional to the square root of tension."
+        }
       },
       {
         "title": "Reflection, Doppler and electromagnetic waves",
@@ -98,7 +170,14 @@
         ],
         "formula": "E/B = c; S = (E × B)/μ₀; preflector = 2I/c",
         "meaning": "S is energy flow per unit area per unit time. Radiation pressure is measured in Pa.",
-        "condition": "Plane electromagnetic wave in vacuum. The pressure expression assumes normal incidence on a perfect reflector."
+        "condition": "Plane electromagnetic wave in vacuum. The pressure expression assumes normal incidence on a perfect reflector.",
+        "intuition": "A reflecting boundary constrains the motion. A fixed string end must remain at zero displacement, so the reflected displacement pulse is inverted; a free end permits motion and reflects without inversion. In the Doppler effect, relative source or observer motion changes how often wavefronts arrive. It does not automatically change the medium's wave speed.",
+        "miniExample": "In vacuum an electromagnetic wave with E = 30 V/m has B = E/c = 1.0 × 10⁻⁷ T. Electric field, magnetic field and propagation direction are mutually perpendicular. Their cross product gives the direction of energy flow.",
+        "commonMistake": "For reflection questions specify the quantity: pressure and displacement do not have the same reflection phase at an acoustic boundary.",
+        "recall": {
+          "question": "Why does a perfect reflector feel twice the radiation pressure of a perfect absorber at normal incidence?",
+          "answer": "Absorption removes forward photon momentum; reflection also reverses it, doubling momentum transfer for the same incident intensity."
+        }
       }
     ],
     "example": {
@@ -121,11 +200,48 @@
       "Uniform ideal string; isotropic point source without absorption or reflections.",
       "Plane electromagnetic wave in vacuum. The pressure expression assumes normal incidence on a perfect reflector."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A 50 Hz wave has wavelength 2.0 m. Find its speed. For an isotropic source, what happens to intensity when distance doubles?",
       "solution": "v = fλ = 100 m/s. Intensity becomes one quarter as large because I ∝ 1/r²."
-    }
+    },
+    "terms": [
+      {
+        "term": "Wavelength λ",
+        "definition": "The distance between nearest points repeating the same wave phase, such as successive crests.",
+        "example": "A wavelength is a spatial length, not the time between crests."
+      },
+      {
+        "term": "Wave speed v",
+        "definition": "The speed at which a phase feature propagates through the medium; v = fλ for a periodic wave.",
+        "example": "It differs from the instantaneous motion of a string particle."
+      },
+      {
+        "term": "Wave number k",
+        "definition": "Spatial phase change per unit distance, k = 2π/λ, measured in rad/m.",
+        "example": "Shorter wavelength means larger k."
+      },
+      {
+        "term": "Transverse and longitudinal",
+        "definition": "Transverse displacement is perpendicular to propagation; longitudinal displacement is parallel.",
+        "example": "A stretched string is transverse; ordinary sound in air is longitudinal."
+      },
+      {
+        "term": "Intensity I",
+        "definition": "Average power transmitted per unit area perpendicular to energy flow; measured in W/m².",
+        "example": "A wider spread of the same power gives lower intensity."
+      },
+      {
+        "term": "Poynting vector S",
+        "definition": "The electromagnetic energy-flow vector, with magnitude in W/m².",
+        "example": "Its direction is E × B in vacuum."
+      }
+    ],
+    "summary": [
+      "The medium fixes wave speed, so λ = v/f decreases when f increases.",
+      "It doubles, since v is proportional to the square root of tension.",
+      "Absorption removes forward photon momentum; reflection also reverses it, doubling momentum transfer for the same incident intensity."
+    ]
   },
   {
     "id": 3,
@@ -143,7 +259,14 @@
         ],
         "formula": "Vᵣₘₛ = Vpeak/√2; Iᵣₘₛ = Ipeak/√2; Xᴸ = ωL; Xᶜ = 1/(ωC)",
         "meaning": "R, Xᴸ and Xᶜ are in Ω; L in H; C in F; ω = 2πf.",
-        "condition": "Peak-to-RMS factors assume a sinusoid, not an arbitrary waveform."
+        "condition": "Peak-to-RMS factors assume a sinusoid, not an arbitrary waveform.",
+        "intuition": "Alternating current changes direction repeatedly. Its signed average over a complete symmetric cycle can be zero while it still heats a resistor. Heating depends on current squared, so the root-mean-square value measures an AC current by the equivalent steady DC heating effect.",
+        "miniExample": "A sinusoidal supply of 120 V RMS has peak voltage 120√2 ≈ 170 V. A 60 Ω resistor draws 2.0 A RMS and dissipates 240 W. Using 170 V as though it were RMS would overestimate power.",
+        "commonMistake": "The √2 conversion is specific to a sinusoid. RMS is not the ordinary average and is not necessarily peak divided by √2 for a different waveform.",
+        "recall": {
+          "question": "Why does a capacitor oppose low-frequency AC more strongly?",
+          "answer": "Its reactance is 1/(ωC); slower changes give a larger reactance."
+        }
       },
       {
         "title": "Combining a series RLC circuit",
@@ -153,7 +276,14 @@
         ],
         "formula": "Z = √(R² + (ωL − 1/(ωC))²); Iᵣₘₛ = Vᵣₘₛ/Z",
         "meaning": "Phase satisfies tanφ = (Xᴸ − Xᶜ)/R, with φ defined as voltage phase minus current phase.",
-        "condition": "Sinusoidal steady state in an ideal series RLC circuit."
+        "condition": "Sinusoidal steady state in an ideal series RLC circuit.",
+        "intuition": "A series circuit carries the same instantaneous current through every component, but its voltage drops do not all peak together. Resistor voltage is in phase with current, inductor voltage leads current, and capacitor voltage lags. Phasors combine these phase-shifted quantities; ordinary addition of their magnitudes gives the wrong total.",
+        "miniExample": "For R = 30 Ω, Xᴸ = 50 Ω and Xᶜ = 10 Ω, net reactance is 40 Ω and impedance is √(30² + 40²) = 50 Ω. With 100 V RMS, current is 2.0 A RMS. Since Xᴸ > Xᶜ, current lags source voltage.",
+        "commonMistake": "Reactance and resistance both have units Ω, but reactance stores and returns energy rather than dissipating it like an ideal resistor.",
+        "recall": {
+          "question": "If Xᴸ = Xᶜ, must both component voltages vanish?",
+          "answer": "No. Their nonzero voltage phasors cancel in the total because they are opposite in phase."
+        }
       },
       {
         "title": "Resonance and useful power",
@@ -163,7 +293,14 @@
         ],
         "formula": "ω₀ = 1/√(LC); P = VᵣₘₛIᵣₘₛ cosφ = Iᵣₘₛ²R; cosφ = R/Z",
         "meaning": "P in W; VᵣₘₛIᵣₘₛ in VA. An ideal LC circuit exchanges electric and magnetic energy.",
-        "condition": "Series resonance with nonzero resistance; neglect parasitic losses in L and C."
+        "condition": "Series resonance with nonzero resistance; neglect parasitic losses in L and C.",
+        "intuition": "At series resonance the magnetic and electric energy storage effects balance over the cycle. The net reactance vanishes, leaving impedance R. This gives the largest current for a fixed sinusoidal source and fixed R in the ideal series model. Average power still depends on the resistive part of the circuit.",
+        "miniExample": "For V = 100 V RMS, I = 2 A RMS and cosφ = 0.60, real power is 120 W. The product VI = 200 VA is apparent power, not 200 W of useful dissipation. The remainder describes reactive exchange, not an extra source of energy.",
+        "commonMistake": "Use RMS with P = VI cosφ. If using peak values, include the factor 1/2. A parallel resonant circuit has different current behavior from a series circuit.",
+        "recall": {
+          "question": "What is the power factor at ideal series resonance?",
+          "answer": "One, because net reactance is zero and the source voltage and current are in phase."
+        }
       }
     ],
     "example": {
@@ -186,11 +323,43 @@
       "Sinusoidal steady state in an ideal series RLC circuit.",
       "Series resonance with nonzero resistance; neglect parasitic losses in L and C."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "At series resonance, a 120 V RMS source drives R = 20 Ω. Find RMS current and average real power.",
       "solution": "Z = R = 20 Ω; I = 120/20 = 6 A; P = I²R = 720 W."
-    }
+    },
+    "terms": [
+      {
+        "term": "Root-mean-square (RMS)",
+        "definition": "The square root of the time average of a squared quantity. It gives the equivalent DC heating value for a resistor.",
+        "example": "For a sinusoid, RMS equals peak divided by √2."
+      },
+      {
+        "term": "Reactance X",
+        "definition": "Opposition associated with AC energy storage, measured in ohms; Xᴸ = ωL and Xᶜ = 1/(ωC).",
+        "example": "Inductors oppose higher frequencies more strongly; capacitors oppose lower frequencies more strongly."
+      },
+      {
+        "term": "Impedance Z",
+        "definition": "The combined effect of resistance and net reactance on sinusoidal current.",
+        "example": "In a series RLC circuit, Z = √(R² + (Xᴸ − Xᶜ)²)."
+      },
+      {
+        "term": "Phasor",
+        "definition": "A complex-amplitude representation of a sinusoid used to combine magnitude and phase.",
+        "example": "Voltage drops with different phases must be added as phasors."
+      },
+      {
+        "term": "Power factor cosφ",
+        "definition": "The ratio of real average power to apparent power for sinusoidal AC.",
+        "example": "A power factor of 0.60 means 60% of the numerical VA product is real watts."
+      }
+    ],
+    "summary": [
+      "Its reactance is 1/(ωC); slower changes give a larger reactance.",
+      "No. Their nonzero voltage phasors cancel in the total because they are opposite in phase.",
+      "One, because net reactance is zero and the source voltage and current are in phase."
+    ]
   },
   {
     "id": 4,
@@ -208,7 +377,14 @@
         ],
         "formula": "θreflected = θincident; n₁ sinθ₁ = n₂ sinθ₂",
         "meaning": "Angles are measured from the normal, not the surface. Wavelength in a medium is λvacuum/n.",
-        "condition": "Transparent media and geometrical optics. Dispersion means refractive index depends on wavelength."
+        "condition": "Transparent media and geometrical optics. Dispersion means refractive index depends on wavelength.",
+        "intuition": "Draw the normal, a line perpendicular to the surface, before labeling an angle. Reflection stays in the original medium; refraction crosses into another medium. A higher refractive index means lower phase speed. At a stationary boundary the frequency stays fixed, while wavelength changes with speed.",
+        "miniExample": "From air into glass with n = 1.50 at 30° incidence, sinθ₂ = sin30°/1.50 = 1/3, so θ₂ ≈ 19.5°. The ray bends toward the normal. The angle to the surface would be 70.5°, which is a different angle.",
+        "commonMistake": "Snell's law uses angles measured from the normal, not the surface. The refractive index is a ratio of speeds, not the speed itself.",
+        "recall": {
+          "question": "When light enters glass, which remains unchanged: speed, wavelength or frequency?",
+          "answer": "Frequency remains unchanged for a stationary boundary; speed and wavelength decrease."
+        }
       },
       {
         "title": "Critical angles and ray paths",
@@ -218,7 +394,14 @@
         ],
         "formula": "sinθc = n₂/n₁ for n₁ > n₂",
         "meaning": "At θc the refracted ray runs along the interface. Above it there is no transmitted propagating ray in the lower-index medium in this ideal model.",
-        "condition": "An ideal plane interface; distinguish the critical angle from Brewster’s angle."
+        "condition": "An ideal plane interface; distinguish the critical angle from Brewster’s angle.",
+        "intuition": "Total internal reflection is possible only when the incident side has the larger refractive index. As incidence increases, the transmitted ray approaches the surface. At the critical angle its angle to the normal is 90°. Beyond that, no propagating transmitted ray exists in the simple ray picture.",
+        "miniExample": "For glass n₁ = 1.50 and air n₂ = 1.00, θc = arcsin(1/1.50) ≈ 41.8°. A 50° internal incidence gives total internal reflection, whereas 30° allows transmission. Light entering glass from air has no such critical angle.",
+        "commonMistake": "A reflected ray exists below the critical angle too; total internal reflection means the transmitted propagating ray has disappeared, not that reflection begins for the first time.",
+        "recall": {
+          "question": "Why can an optical fibre guide light around a gentle curve?",
+          "answer": "Rays can repeatedly undergo total internal reflection at the higher-index core and lower-index cladding boundary."
+        }
       },
       {
         "title": "Images: sign before substitution",
@@ -228,7 +411,14 @@
         ],
         "formula": "1/f = 1/dₒ + 1/dᵢ; M = −dᵢ/dₒ; hᵢ = Mhₒ",
         "meaning": "Keep all distances in the same units. Optical power D = 1/f requires f in metres for dioptres.",
-        "condition": "Thin lenses and paraxial mirrors. A real object inside a converging lens’s focus produces a virtual enlarged image."
+        "condition": "Thin lenses and paraxial mirrors. A real object inside a converging lens’s focus produces a virtual enlarged image.",
+        "intuition": "A real image forms where outgoing rays actually meet and can be projected onto a screen. A virtual image is located where backward extensions of diverging rays meet. Use one distance sign convention consistently; the sign of image distance and magnification then tells you where and how the image forms.",
+        "miniExample": "For a converging thin lens with f = +10 cm and object distance dₒ = +30 cm, 1/dᵢ = 1/10 − 1/30 = 1/15, so dᵢ = +15 cm. Magnification is −15/30 = −0.50: the image is real, inverted and half the object's height.",
+        "commonMistake": "An inverted image has negative magnification; negative magnification is not a negative physical size. Do not mix a mirror sign convention with a different lens convention midway.",
+        "recall": {
+          "question": "What happens for a converging lens with the object inside its focal length?",
+          "answer": "The image is virtual, upright and enlarged in the ideal thin-lens model."
+        }
       }
     ],
     "example": {
@@ -251,11 +441,48 @@
       "An ideal plane interface; distinguish the critical angle from Brewster’s angle.",
       "Thin lenses and paraxial mirrors. A real object inside a converging lens’s focus produces a virtual enlarged image."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A converging lens has f = 10 cm and dₒ = 30 cm. Find dᵢ, M and image type.",
       "solution": "1/dᵢ = 1/10 − 1/30 = 1/15; dᵢ = 15 cm; M = −0.50. The image is real, inverted and diminished."
-    }
+    },
+    "terms": [
+      {
+        "term": "Refractive index n",
+        "definition": "The ratio c/v of vacuum light speed to phase speed in a medium.",
+        "example": "n = 1.5 corresponds to v = c/1.5."
+      },
+      {
+        "term": "Normal",
+        "definition": "A line perpendicular to an interface at the incidence point.",
+        "example": "Reflection and refraction angles are measured from it."
+      },
+      {
+        "term": "Critical angle",
+        "definition": "The incidence angle in the higher-index medium at which the refracted ray grazes the interface.",
+        "example": "It exists only for n₁ > n₂."
+      },
+      {
+        "term": "Real and virtual image",
+        "definition": "A real image is where rays actually converge; a virtual image is where their backward extensions meet.",
+        "example": "A screen can directly intercept a real image."
+      },
+      {
+        "term": "Focal length f",
+        "definition": "The signed distance from an ideal thin optical element to its paraxial focus.",
+        "example": "A converging thin lens has positive f in the stated convention."
+      },
+      {
+        "term": "Magnification M",
+        "definition": "The signed ratio of image height to object height.",
+        "example": "M = −0.5 means inverted and half as tall."
+      }
+    ],
+    "summary": [
+      "Frequency remains unchanged for a stationary boundary; speed and wavelength decrease.",
+      "Rays can repeatedly undergo total internal reflection at the higher-index core and lower-index cladding boundary.",
+      "The image is virtual, upright and enlarged in the ideal thin-lens model."
+    ]
   },
   {
     "id": 5,
@@ -273,7 +500,14 @@
         ],
         "formula": "Bright: Δ = mλ; dark: Δ = (m + ½)λ",
         "meaning": "m is an integer. Phase difference Δφ = 2πΔ/λ for propagation in the same medium.",
-        "condition": "Coherent waves with the same polarization; complete darkness also requires equal contributing amplitudes."
+        "condition": "Coherent waves with the same polarization; complete darkness also requires equal contributing amplitudes.",
+        "intuition": "Superposition adds displacements or electric fields first, then intensity is obtained from the resulting amplitude. Coherent sources maintain a stable phase relation, so bright and dark locations remain visible. A crest meeting a trough can cancel when the amplitudes match; different amplitudes give a nonzero minimum.",
+        "miniExample": "A path difference of 1.5λ corresponds to phase difference 3π, equivalent to π modulo 2π, and gives a minimum for equal in-phase sources. A path difference of 2λ gives phase difference 4π and reinforcement.",
+        "commonMistake": "The simple path rules assume the sources begin in phase and no additional reflection phase shift is present. Thin films often need an extra half-cycle phase reversal.",
+        "recall": {
+          "question": "Why does doubling each source's intensity not by itself remove interference?",
+          "answer": "The relative phase still determines reinforcement and cancellation; brightness scales, but the coherent pattern remains."
+        }
       },
       {
         "title": "Young’s slits and diffraction",
@@ -283,7 +517,14 @@
         ],
         "formula": "Δy = λL/d; single-slit central width ≈ 2Lλ/a",
         "meaning": "d is separation between two slits; a is the width of one slit. Do not interchange them.",
-        "condition": "Distant screen and small angles for the screen-distance formulas; Fraunhofer diffraction is the far-field case."
+        "condition": "Distant screen and small angles for the screen-distance formulas; Fraunhofer diffraction is the far-field case.",
+        "intuition": "Two narrow slits create many regularly spaced interference fringes. A single slit also has width: different parts of that opening interfere, creating a broad diffraction envelope. The two effects coexist, so double-slit fringes can sit inside a much wider intensity envelope.",
+        "miniExample": "With λ = 500 nm, screen distance L = 2.0 m and slit separation d = 0.50 mm, fringe spacing is 2.0 mm. Use 500 × 10⁻⁹ m and 0.50 × 10⁻³ m before substitution. Increasing slit separation makes fringes closer together.",
+        "commonMistake": "Slit separation d controls interference spacing; slit width a controls the single-slit envelope. They are not interchangeable.",
+        "recall": {
+          "question": "If the single slit is made narrower, what happens to its central maximum?",
+          "answer": "It becomes wider because its first minima satisfy a sinθ = ±λ."
+        }
       },
       {
         "title": "Resolution, gratings and rings",
@@ -293,7 +534,14 @@
         ],
         "formula": "θmin ≈ 1.22λ/D; reflected dark Newton rings: rₘ² = mλR",
         "meaning": "θmin is in radians; D is circular aperture diameter. Newton’s-ring formula here assumes an air film with the central reflected dark spot counted as m = 0.",
-        "condition": "Diffraction-limited imaging; Newton-ring conventions must be stated before numbering rings."
+        "condition": "Diffraction-limited imaging; Newton-ring conventions must be stated before numbering rings.",
+        "intuition": "Diffraction limits how close two point sources can be before their images overlap too much to distinguish. A larger aperture makes each diffraction spot narrower. A grating uses many evenly spaced slits to produce sharp maxima, while Newton's rings use changing film thickness to vary optical path difference.",
+        "miniExample": "For a circular aperture D = 2.0 mm and λ = 500 nm, the Rayleigh angle is 1.22λ/D ≈ 3.05 × 10⁻⁴ rad. Doubling D halves this angular limit. This is an angle; a linear separation also needs the object distance.",
+        "commonMistake": "The factor 1.22 belongs to a circular aperture under the Rayleigh criterion. Do not insert it into every slit or grating equation.",
+        "recall": {
+          "question": "Why are adjacent Newton-ring radii not equally spaced?",
+          "answer": "The squared radius, rather than radius itself, is proportional to interference order for a fixed wavelength and lens curvature."
+        }
       }
     ],
     "example": {
@@ -316,11 +564,43 @@
       "Distant screen and small angles for the screen-distance formulas; Fraunhofer diffraction is the far-field case.",
       "Diffraction-limited imaging; Newton-ring conventions must be stated before numbering rings."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "In a two-slit experiment λ = 500 nm, L = 2.0 m and d = 0.50 mm. Find adjacent-fringe spacing.",
       "solution": "Δy = λL/d = 0.0020 m = 2.0 mm."
-    }
+    },
+    "terms": [
+      {
+        "term": "Coherence",
+        "definition": "A stable relative phase relationship, with matching frequency for a stationary two-source pattern.",
+        "example": "Independent lamps usually lack stable mutual coherence."
+      },
+      {
+        "term": "Optical path difference",
+        "definition": "The difference in optical path lengths, accounting for refractive index.",
+        "example": "A physical thickness d in index n contributes optical length nd."
+      },
+      {
+        "term": "Interference",
+        "definition": "Reinforcement and cancellation caused by adding wave amplitudes.",
+        "example": "Equal opposite fields can cancel even though each input has nonzero intensity."
+      },
+      {
+        "term": "Diffraction",
+        "definition": "Spreading and redistribution of a wave due to an aperture or obstacle, explained by superposition across a wavefront.",
+        "example": "A narrower slit produces a broader central pattern."
+      },
+      {
+        "term": "Resolution",
+        "definition": "The ability to distinguish nearby objects as separate.",
+        "example": "A large telescope aperture reduces the diffraction-limited angular separation."
+      }
+    ],
+    "summary": [
+      "The relative phase still determines reinforcement and cancellation; brightness scales, but the coherent pattern remains.",
+      "It becomes wider because its first minima satisfy a sinθ = ±λ.",
+      "The squared radius, rather than radius itself, is proportional to interference order for a fixed wavelength and lens curvature."
+    ]
   },
   {
     "id": 6,
@@ -338,7 +618,14 @@
         ],
         "formula": "Unpolarized → first ideal polarizer: I = I₀/2",
         "meaning": "A transmission axis refers to the electric-field direction. A second aligned polarizer does not halve already polarized light again.",
-        "condition": "Ideal polarizers; neglect reflection and absorption other than the blocked polarization."
+        "condition": "Ideal polarizers; neglect reflection and absorption other than the blocked polarization.",
+        "intuition": "Light's electric field is transverse to its propagation direction. Polarization specifies how this field direction behaves with time. A linear polarizer selects the field component along its transmission axis. Unpolarized light contains randomly varying transverse directions, so the first ideal polarizer transmits half the average intensity.",
+        "miniExample": "If unpolarized light of 80 W/m² reaches one ideal polarizer, the transmitted intensity is 40 W/m². Rotating this first polarizer alone does not change that average because the original light has no preferred transverse direction.",
+        "commonMistake": "The direction of polarization is not the direction in which the beam travels. The factor 1/2 is for unpolarized input, not for every polarizer.",
+        "recall": {
+          "question": "Does a polarizer parallel to already linearly polarized light halve its intensity?",
+          "answer": "No. An ideal aligned polarizer transmits all of that polarized input."
+        }
       },
       {
         "title": "Analyzers and Malus’s law",
@@ -348,7 +635,14 @@
         ],
         "formula": "Iout = Iin cos²θ",
         "meaning": "θ is the relative angle between the incoming polarization and the next axis, not always the angle measured from the original axis.",
-        "condition": "Linearly polarized incident light. Apply I₀/2 only at the first polarizer for unpolarized input."
+        "condition": "Linearly polarized incident light. Apply I₀/2 only at the first polarizer for unpolarized input.",
+        "intuition": "An analyzer projects the incoming electric-field amplitude onto a new axis. The amplitude is multiplied by cosθ; intensity is proportional to amplitude squared, producing cos²θ. For several polarizers, apply the rule one stage at a time with the angle between successive transmission directions.",
+        "miniExample": "Start with 80 W/m² unpolarized light. The first polarizer gives 40. A second at 45° gives 20. A third at 90° to the first is 45° from the second and gives 10 W/m². Removing the middle polarizer leaves crossed axes and zero ideal transmission.",
+        "commonMistake": "Use the relative angle between the incoming polarization and the current analyzer. Do not repeatedly compare every analyzer with the original first axis.",
+        "recall": {
+          "question": "Why can adding a middle polarizer increase transmission through crossed end polarizers?",
+          "answer": "It changes the transmitted polarization in steps, so each subsequent projection can be nonzero."
+        }
       },
       {
         "title": "Reflection, birefringence and the sky",
@@ -358,7 +652,14 @@
         ],
         "formula": "tanθB = n₂/n₁; Rayleigh scattering intensity ∝ 1/λ⁴",
         "meaning": "Brewster’s angle is measured in the incident medium. Rayleigh’s law assumes scatterers small compared with wavelength.",
-        "condition": "Ideal dielectric interface; the atmosphere’s actual appearance also depends on particles, path length and absorption."
+        "condition": "Ideal dielectric interface; the atmosphere’s actual appearance also depends on particles, path length and absorption.",
+        "intuition": "At Brewster's angle the reflected beam is completely linearly polarized for an ideal dielectric interface. In anisotropic crystals, different polarization modes can experience different refractive indices. Scattering is another way to produce partial polarization: it redirects field components differently for different viewing directions.",
+        "miniExample": "For incidence from air into glass with n = 1.50, θB = arctan(1.50) ≈ 56.3°. This differs from the glass-to-air critical angle. For Rayleigh scattering, halving wavelength multiplies scattered intensity by 16 if other conditions remain the same.",
+        "commonMistake": "Brewster's angle concerns polarization of reflection. The critical angle concerns disappearance of a transmitted propagating ray; these are different effects.",
+        "recall": {
+          "question": "Why can polarized sunglasses reduce glare from a horizontal road?",
+          "answer": "Reflected glare is often strongly polarized parallel to the surface; the glasses preferentially block that horizontal component."
+        }
       }
     ],
     "example": {
@@ -381,11 +682,43 @@
       "Linearly polarized incident light. Apply I₀/2 only at the first polarizer for unpolarized input.",
       "Ideal dielectric interface; the atmosphere’s actual appearance also depends on particles, path length and absorption."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "Unpolarized light passes through polarizers at 0°, 45° and 90°. Find the final intensity as a fraction of the original.",
       "solution": "The first polarizer gives 1/2; each following relative 45° angle gives another factor 1/2. Final intensity is I₀/8."
-    }
+    },
+    "terms": [
+      {
+        "term": "Polarization",
+        "definition": "The behavior of the transverse electric-field direction of light.",
+        "example": "Linear polarization has a fixed field axis."
+      },
+      {
+        "term": "Transmission axis",
+        "definition": "The direction of electric field passed by an ideal linear polarizer.",
+        "example": "The perpendicular field component is removed."
+      },
+      {
+        "term": "Analyzer",
+        "definition": "A polarizer used to test or select the polarization of already incident light.",
+        "example": "Rotating it changes transmission by cos²θ for linearly polarized input."
+      },
+      {
+        "term": "Brewster angle",
+        "definition": "The dielectric incidence angle where the reflected beam is fully linearly polarized in the ideal model.",
+        "example": "tanθB = n₂/n₁."
+      },
+      {
+        "term": "Birefringence",
+        "definition": "Different propagation indices for different polarization modes in an anisotropic material.",
+        "example": "A crystal can split a beam into ordinary and extraordinary rays."
+      }
+    ],
+    "summary": [
+      "No. An ideal aligned polarizer transmits all of that polarized input.",
+      "It changes the transmitted polarization in steps, so each subsequent projection can be nonzero.",
+      "Reflected glare is often strongly polarized parallel to the surface; the glasses preferentially block that horizontal component."
+    ]
   },
   {
     "id": 7,
@@ -403,7 +736,14 @@
         ],
         "formula": "Pemitted = εσAT⁴; λpeakT = b",
         "meaning": "σ ≈ 5.67 × 10⁻⁸ W/(m²·K⁴); b ≈ 2.90 × 10⁻³ m·K. Use absolute temperature in kelvins.",
-        "condition": "Emitted power is not net heat loss. For the simple grey-body model, net radiation is εσA(T⁴ − Tsurroundings⁴)."
+        "condition": "Emitted power is not net heat loss. For the simple grey-body model, net radiation is εσA(T⁴ − Tsurroundings⁴).",
+        "intuition": "Every object above absolute zero emits thermal electromagnetic radiation. Temperature changes both total emitted power and the position of the spectrum's peak. Emissivity compares a real surface with an ideal blackbody; it need not equal one. For net heat loss, incoming radiation from surroundings must also be included.",
+        "miniExample": "If a surface's absolute temperature doubles at fixed area and emissivity, emitted power rises by 2⁴ = 16. Its peak wavelength halves. A change from 20°C to 40°C is not a doubling of absolute temperature; convert to kelvin first.",
+        "commonMistake": "Use kelvin in both T⁴ and Wien's law. Emitted power εσAT⁴ differs from net exchange εσA(T⁴ − Tsurroundings⁴) in the simple gray-body enclosure model.",
+        "recall": {
+          "question": "Does a blackbody mean an object that cannot emit radiation?",
+          "answer": "No. It is an ideal absorber and, at a given temperature, an ideal thermal emitter."
+        }
       },
       {
         "title": "Photons and electron emission",
@@ -413,7 +753,14 @@
         ],
         "formula": "Eγ = hf = hc/λ; pγ = h/λ; Kmax = hf − W",
         "meaning": "h ≈ 6.626 × 10⁻³⁴ J·s; 1 eV ≈ 1.602 × 10⁻¹⁹ J. hc ≈ 1240 eV·nm.",
-        "condition": "Ordinary single-photon photoelectric model. Threshold f₀ = W/h; stopping potential satisfies eVₛ = Kmax."
+        "condition": "Ordinary single-photon photoelectric model. Threshold f₀ = W/h; stopping potential satisfies eVₛ = Kmax.",
+        "intuition": "A photon is a quantum of electromagnetic energy. Increasing frequency increases energy per photon; increasing intensity at fixed frequency increases photon arrival rate. In the photoelectric effect, one absorbed photon must first provide the work function; the remainder can become the emitted electron's kinetic energy.",
+        "miniExample": "A metal with W = 2.0 eV illuminated by 3.0 eV photons has Kmax = 1.0 eV. Its stopping-potential magnitude is 1.0 V because an electron loses 1.0 eV of kinetic energy across 1.0 V. Doubling intensity does not raise this maximum energy in the usual single-photon model.",
+        "commonMistake": "Below threshold, ordinary single-photon photoemission cannot be rescued simply by waiting longer or increasing intensity. Multiphoton effects require a different high-intensity model.",
+        "recall": {
+          "question": "Which photon has more energy, red or blue visible light?",
+          "answer": "Blue light has higher frequency and shorter wavelength, so each blue photon has more energy."
+        }
       },
       {
         "title": "Scattering from an electron",
@@ -423,7 +770,14 @@
         ],
         "formula": "λ′ − λ = [h/(mₑc)](1 − cosθ)",
         "meaning": "The electron Compton wavelength h/(mₑc) ≈ 2.426 pm. θ is the photon’s scattering angle.",
-        "condition": "Free electron initially at rest; a bound electron may require additional approximations."
+        "condition": "Free electron initially at rest; a bound electron may require additional approximations.",
+        "intuition": "Compton scattering treats light as carrying both energy and momentum. A photon collides with an electron and changes direction; the electron recoils. For an initially stationary free electron, the photon transfers energy to the electron, so its outgoing wavelength is longer or equal.",
+        "miniExample": "At scattering angle 90°, the shift equals h/(mₑc) ≈ 2.43 pm. At 180° it is twice this value, about 4.86 pm. At 0° the shift is zero. These shifts depend on angle, not on the incident wavelength in this ideal model.",
+        "commonMistake": "The Compton wavelength shift is Δλ, not the final wavelength. Add the shift to the incident wavelength before calculating the outgoing photon energy.",
+        "recall": {
+          "question": "Why is a longer scattered wavelength consistent with electron recoil?",
+          "answer": "Photon energy hc/λ decreases as wavelength increases; the lost photon energy supplies recoil kinetic energy."
+        }
       }
     ],
     "example": {
@@ -446,11 +800,43 @@
       "Ordinary single-photon photoelectric model. Threshold f₀ = W/h; stopping potential satisfies eVₛ = Kmax.",
       "Free electron initially at rest; a bound electron may require additional approximations."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A metal has work function 2.0 eV. It receives 5.0 eV photons. Find maximum electron kinetic energy and stopping potential.",
       "solution": "Kmax = 5.0 − 2.0 = 3.0 eV; eVₛ = Kmax, so the stopping-potential magnitude is 3.0 V."
-    }
+    },
+    "terms": [
+      {
+        "term": "Blackbody and emissivity ε",
+        "definition": "A blackbody is an ideal absorber and thermal emitter; emissivity compares real emission with that ideal at the same temperature.",
+        "example": "ε is dimensionless and lies between zero and one in the simple gray-body model."
+      },
+      {
+        "term": "Photon",
+        "definition": "An electromagnetic quantum with energy hf and momentum h/λ in vacuum.",
+        "example": "Higher photon energy means higher frequency, not necessarily higher beam intensity."
+      },
+      {
+        "term": "Work function W",
+        "definition": "The minimum energy needed to remove an electron from a material's surface.",
+        "example": "It sets the single-photon photoelectric threshold hf₀ = W."
+      },
+      {
+        "term": "Stopping potential",
+        "definition": "The retarding voltage magnitude that just stops the fastest photoelectrons.",
+        "example": "eVstop = Kmax."
+      },
+      {
+        "term": "Compton shift",
+        "definition": "The increase in a scattered photon's wavelength in scattering by an initially stationary free electron.",
+        "example": "The largest shift occurs for backward scattering."
+      }
+    ],
+    "summary": [
+      "No. It is an ideal absorber and, at a given temperature, an ideal thermal emitter.",
+      "Blue light has higher frequency and shorter wavelength, so each blue photon has more energy.",
+      "Photon energy hc/λ decreases as wavelength increases; the lost photon energy supplies recoil kinetic energy."
+    ]
   },
   {
     "id": 8,
@@ -468,7 +854,14 @@
         ],
         "formula": "Eₙ = −13.6 eV/n²; rₙ = a₀n²; LBohr = nℏ",
         "meaning": "a₀ ≈ 5.29 × 10⁻¹¹ m; ℏ = h/(2π). n = 1, 2, 3, ….",
-        "condition": "Bohr-model radii apply to hydrogen; actual quantum states are not classical electron paths."
+        "condition": "Bohr-model radii apply to hydrogen; actual quantum states are not classical electron paths.",
+        "intuition": "The Bohr model combines Coulomb attraction with an imposed angular-momentum quantization rule. Only selected circular orbits are allowed. The negative energy means the electron is bound: zero energy is a free electron at rest infinitely far away. Higher n gives a larger radius and an energy closer to zero.",
+        "miniExample": "For n = 2 in hydrogen, E₂ = −13.6/4 = −3.40 eV and r₂ = 4a₀. Ionizing this excited atom requires 3.40 eV, whereas ionizing the ground state requires 13.6 eV.",
+        "commonMistake": "Bohr orbits are a useful model for hydrogen-like systems, not literal trajectories in modern quantum mechanics or a reliable full model of many-electron atoms.",
+        "recall": {
+          "question": "Why is −3.40 eV a higher energy than −13.6 eV?",
+          "answer": "It is less negative and closer to the free-particle reference at zero."
+        }
       },
       {
         "title": "Spectral lines and transitions",
@@ -478,7 +871,14 @@
         ],
         "formula": "Eγ = |Eᵢ − E𝒇|; 1/λ = Rᴴ(1/n𝒇² − 1/nᵢ²) for emission",
         "meaning": "Rᴴ ≈ 1.097 × 10⁷ m⁻¹. Convert electronvolts to joules before using f = E/h with SI h.",
-        "condition": "Hydrogen emission with nᵢ > n𝒇; the bound-state formulas neglect small corrections."
+        "condition": "Hydrogen emission with nᵢ > n𝒇; the bound-state formulas neglect small corrections.",
+        "intuition": "An atom absorbs a photon only when a permitted transition can accept its energy. Emission moves the atom to a lower energy and releases the energy difference as a photon. A spectrum has separate lines because bound states are discrete rather than continuously adjustable.",
+        "miniExample": "For hydrogen n = 3 → 2, the emitted energy is 13.6(1/4 − 1/9) = 1.89 eV, giving wavelength about 656 nm. Using the final state's energy alone would miss that the photon carries a difference between two levels.",
+        "commonMistake": "For emission, subtract final atomic energy from initial atomic energy to get positive photon energy. Selection rules determine which level differences produce allowed lines.",
+        "recall": {
+          "question": "What is the difference between excitation and ionization?",
+          "answer": "Excitation raises an electron to another bound state; ionization removes it to the continuum."
+        }
       },
       {
         "title": "Quantum numbers beyond classical orbits",
@@ -489,7 +889,14 @@
         ],
         "formula": "L = ℏ√[ℓ(ℓ + 1)]; Lz = mℓℏ",
         "meaning": "ℓ = 0, 1, 2, 3 correspond to s, p, d, f. A spatial orbital can hold two electrons of opposite spin projection.",
-        "condition": "Do not mix Bohr’s classical-orbit quantization with modern orbital angular momentum."
+        "condition": "Do not mix Bohr’s classical-orbit quantization with modern orbital angular momentum.",
+        "intuition": "Modern quantum numbers label states instead of paths. The principal number n sets the shell; orbital number ℓ sets orbital angular momentum; magnetic number mℓ labels its projection; spin projection adds another two-valued label for an electron. Knowing a projection does not mean the angular-momentum vector has a classical fixed direction.",
+        "miniExample": "For ℓ = 1, allowed mℓ values are −1, 0 and +1. The magnitude is √2ℏ, while the measured z projection can be −ℏ, 0 or +ℏ. Magnitude and projection are therefore distinct quantities.",
+        "commonMistake": "Do not replace ℓ by n in the modern angular-momentum formula. The Bohr rule L = nℏ belongs to a different, older model.",
+        "recall": {
+          "question": "For a given n, which orbital quantum numbers are allowed?",
+          "answer": "ℓ = 0, 1, …, n − 1; for each ℓ, mℓ runs from −ℓ to +ℓ."
+        }
       }
     ],
     "example": {
@@ -512,11 +919,43 @@
       "Hydrogen emission with nᵢ > n𝒇; the bound-state formulas neglect small corrections.",
       "Do not mix Bohr’s classical-orbit quantization with modern orbital angular momentum."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "Hydrogen absorbs 10.2 eV while initially in n = 1. Find its final principal quantum number.",
       "solution": "Efinal = −13.6 + 10.2 = −3.4 eV. Since Eₙ = −13.6/n² eV, n² = 4 and n = 2."
-    }
+    },
+    "terms": [
+      {
+        "term": "Stationary state",
+        "definition": "An energy eigenstate whose probability density is time independent for a time-independent Hamiltonian.",
+        "example": "Stationary does not mean the electron follows a motionless classical path."
+      },
+      {
+        "term": "Ground and excited state",
+        "definition": "The ground state is the lowest allowed energy; excited bound states have higher energies below the ionization threshold.",
+        "example": "Hydrogen n = 1 is its ground state."
+      },
+      {
+        "term": "Ionization energy",
+        "definition": "The energy required to remove a bound electron to the chosen free-state threshold.",
+        "example": "Hydrogen's ground-state ionization energy is 13.6 eV."
+      },
+      {
+        "term": "Quantum number",
+        "definition": "A discrete label identifying a permitted state or measurable angular-momentum value.",
+        "example": "n, ℓ, mℓ and mₛ label single-electron atomic states."
+      },
+      {
+        "term": "Selection rule",
+        "definition": "A condition restricting transitions for a specified interaction.",
+        "example": "For common electric-dipole orbital transitions, Δℓ = ±1."
+      }
+    ],
+    "summary": [
+      "It is less negative and closer to the free-particle reference at zero.",
+      "Excitation raises an electron to another bound state; ionization removes it to the continuum.",
+      "ℓ = 0, 1, …, n − 1; for each ℓ, mℓ runs from −ℓ to +ℓ."
+    ]
   },
   {
     "id": 9,
@@ -534,7 +973,14 @@
         ],
         "formula": "λ = h/p; λnonrel = h/√(2mK); ΔxΔpₓ ≥ ℏ/2",
         "meaning": "Δx and Δpₓ are standard-deviation uncertainties for the same coordinate. Use K in joules with SI constants.",
-        "condition": "Nonrelativistic wavelength-energy formula requires K ≪ mc²."
+        "condition": "Nonrelativistic wavelength-energy formula requires K ≪ mc².",
+        "intuition": "A matter wave is associated with a particle's momentum. It is not a claim that an electron is a tiny water wave. Quantum uncertainty describes the spread of possible outcomes in a state. A state sharply localized in position requires a broader range of momenta, even with perfect measuring instruments.",
+        "miniExample": "For an electron accelerated from rest through 100 V, nonrelativistic kinetic energy is 100 eV and λ ≈ 0.123 nm. If Δx = 1.0 nm, Δpₓ must be at least ℏ/(2Δx) ≈ 5.27 × 10⁻²⁶ kg m/s.",
+        "commonMistake": "Δp is momentum uncertainty, not momentum itself. Use λ = h/p for momentum and the uncertainty inequality for spreads; these equations answer different questions.",
+        "recall": {
+          "question": "Does a small de Broglie wavelength imply a small momentum?",
+          "answer": "No. Wavelength and momentum are inversely related."
+        }
       },
       {
         "title": "What a wavefunction tells you",
@@ -544,7 +990,14 @@
         ],
         "formula": "Probability in a region = ∫region |ψ|² dV; ∫all space |ψ|² dV = 1",
         "meaning": "The integration element is dx in 1D and dV in 3D. ψ may change sign without making probability negative.",
-        "condition": "Ordinary square-integrable bound or localized states; ideal plane waves require generalized normalization."
+        "condition": "Ordinary square-integrable bound or localized states; ideal plane waves require generalized normalization.",
+        "intuition": "The wavefunction is a probability amplitude, which can be complex. Its squared magnitude is a probability density. Density at one point is not a finite probability: multiply by a small length in one dimension, or integrate over a region, to find probability. Normalization ensures all possible locations together have probability one.",
+        "miniExample": "For a normalized one-dimensional state, if the squared magnitude of ψ is approximately 2.0 × 10⁶ m⁻¹ over a 10 nm interval, the probability in that interval is approximately 0.020. The units cancel: m⁻¹ times m gives a dimensionless probability.",
+        "commonMistake": "Two wavefunctions can have the same density at an instant but different phases and later behavior. The Schrödinger equation evolves the amplitude, not merely a classical position distribution.",
+        "recall": {
+          "question": "What does a node of the wavefunction mean for position probability density?",
+          "answer": "At a node ψ = 0, so the squared magnitude of ψ = 0 there."
+        }
       },
       {
         "title": "Confinement and barriers",
@@ -554,7 +1007,14 @@
         ],
         "formula": "Eₙ,well = n²h²/(8mL²), n ≥ 1; Eₙ,osc = (n + ½)ℏω, n ≥ 0",
         "meaning": "The first excited state of the well is n = 2; for the quantum oscillator it is n = 1.",
-        "condition": "Ideal 1D infinite well and ideal harmonic oscillator; finite wells have different levels."
+        "condition": "Ideal 1D infinite well and ideal harmonic oscillator; finite wells have different levels.",
+        "intuition": "Confinement permits only wave patterns that satisfy boundary conditions. In an infinite square well, the wavefunction vanishes at both walls; an integer number of half wavelengths fits inside. A finite barrier allows a decaying wavefunction inside the classically forbidden region and can permit transmission through it.",
+        "miniExample": "For an infinite well, E₂/E₁ = 4 and E₃/E₁ = 9. Halving the well width multiplies every energy by four. In a harmonic oscillator, adjacent levels instead have equal separation ℏω and the ground energy is ½ℏω.",
+        "commonMistake": "Tunnelling does not mean the particle borrows energy or violates energy conservation. The transmitted particle has the energy allowed by the complete stationary scattering problem.",
+        "recall": {
+          "question": "Why can the infinite-well ground energy not be zero?",
+          "answer": "A zero-energy constant wavefunction cannot satisfy both zero-wall boundary conditions and nonzero normalization; confinement also requires momentum spread."
+        }
       }
     ],
     "example": {
@@ -577,11 +1037,43 @@
       "Ordinary square-integrable bound or localized states; ideal plane waves require generalized normalization.",
       "Ideal 1D infinite well and ideal harmonic oscillator; finite wells have different levels."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "An infinite well has E₁ = 0.376 eV. Find E₂ and the new E₁ if the width doubles.",
       "solution": "E₂ = 4E₁ = 1.504 eV. Since Eₙ ∝ 1/L², doubling width gives E₁′ = 0.0940 eV."
-    }
+    },
+    "terms": [
+      {
+        "term": "de Broglie wavelength",
+        "definition": "The wavelength associated with particle momentum, λ = h/p.",
+        "example": "Increasing momentum shortens the wavelength."
+      },
+      {
+        "term": "Wavefunction ψ",
+        "definition": "A possibly complex probability amplitude describing a quantum state in position representation.",
+        "example": "Its squared magnitude gives position probability density."
+      },
+      {
+        "term": "Probability density",
+        "definition": "Probability per unit spatial measure; integrate it over a region to get probability.",
+        "example": "In one dimension the squared magnitude of ψ has units m⁻¹."
+      },
+      {
+        "term": "Uncertainty",
+        "definition": "The statistical spread of outcomes for a quantity in a quantum state.",
+        "example": "ΔxΔpₓ ≥ ℏ/2 concerns intrinsic state spreads."
+      },
+      {
+        "term": "Tunnelling",
+        "definition": "Nonzero transmission through a finite classically forbidden potential barrier.",
+        "example": "The wavefunction decays inside the barrier without requiring energy violation."
+      }
+    ],
+    "summary": [
+      "No. Wavelength and momentum are inversely related.",
+      "At a node ψ = 0, so the squared magnitude of ψ = 0 there.",
+      "A zero-energy constant wavefunction cannot satisfy both zero-wall boundary conditions and nonzero normalization; confinement also requires momentum spread."
+    ]
   },
   {
     "id": 10,
@@ -599,7 +1091,14 @@
         ],
         "formula": "mₛ = +½ or −½; one spatial orbital → at most 2 electrons",
         "meaning": "Spatial orbital labels n, ℓ and mℓ do not include spin. A complete electron state includes all four quantum numbers.",
-        "condition": "Spin is intrinsic angular momentum, not a literal classical sphere spinning."
+        "condition": "Spin is intrinsic angular momentum, not a literal classical sphere spinning.",
+        "intuition": "Spin is intrinsic angular momentum, not a miniature ball physically rotating. Identical electrons are fermions and obey the Pauli exclusion principle. Two may occupy the same spatial orbital only if their spin projections differ, so their complete states are not identical.",
+        "miniExample": "For a p subshell, ℓ = 1 gives three spatial orbitals with mℓ = −1, 0, +1. Each can hold two opposite spin projections, for a total of six electrons. Exclusion does not say all six electrons must have different energies.",
+        "commonMistake": "An orbital is a spatial quantum state, not a circular orbit. The exclusion rule applies to the complete set of quantum numbers, not energy alone.",
+        "recall": {
+          "question": "Can two electrons have the same n, ℓ and mℓ?",
+          "answer": "Yes, if their spin projections differ; they cannot have all four quantum numbers equal."
+        }
       },
       {
         "title": "Building atoms and bonds",
@@ -609,7 +1108,14 @@
         ],
         "formula": "Subshell capacity = 2(2ℓ + 1)",
         "meaning": "s holds 2 electrons, p holds 6, d holds 10. A shell contains n² spatial orbitals.",
-        "condition": "Simple ground-state filling rules are a starting approximation; real configurations can have exceptions."
+        "condition": "Simple ground-state filling rules are a starting approximation; real configurations can have exceptions.",
+        "intuition": "Ground-state atoms fill available low-energy states while respecting exclusion and electron interactions. Outer, or valence, electrons are most involved in ordinary chemical bonds. A covalent bond involves shared electron density; an ionic description emphasizes electron transfer and electrostatic attraction.",
+        "miniExample": "An s subshell has ℓ = 0, hence one orbital and capacity two. A d subshell has ℓ = 2, hence five orbitals and capacity ten. For actual many-electron configurations, orbital energy depends on more than n alone.",
+        "commonMistake": "Counting capacity does not determine exact filling order in every atom. Interactions, shielding and near-degenerate levels can change simple patterns.",
+        "recall": {
+          "question": "Why are closed inner shells usually less involved in bonding?",
+          "answer": "Their electrons are tightly bound and less available to redistribute between neighboring atoms than valence electrons."
+        }
       },
       {
         "title": "Molecules have extra energy scales",
@@ -619,7 +1125,14 @@
         ],
         "formula": "μ = m₁m₂/(m₁ + m₂); Eᵥ = (v + ½)ℏω; Eⱼ = ℏ²J(J + 1)/(2I)",
         "meaning": "μ is reduced mass and I is rotational moment of inertia. v and J label different types of excitation.",
-        "condition": "Small vibrations near equilibrium and an approximately rigid molecular bond."
+        "condition": "Small vibrations near equilibrium and an approximately rigid molecular bond.",
+        "intuition": "A molecule can change electronic state, stretch its bonds or rotate. These motions have different characteristic energy gaps, so spectra carry several kinds of information. Near a stable bond length, a smooth molecular potential can be approximated by a parabola, connecting molecular vibration to the harmonic oscillator.",
+        "miniExample": "For two equal atomic masses m, reduced mass is m/2. If one isotope makes the reduced mass larger while effective bond stiffness stays similar, vibrational frequency ω = √(k/μ) decreases. This explains isotope shifts without changing the electronic charge structure.",
+        "commonMistake": "A molecule's reduced mass describes relative internal motion; it is not its total mass. The harmonic and rigid-rotor approximations become less accurate at large excitation.",
+        "recall": {
+          "question": "Which typical molecular energy gaps are smaller: rotational or electronic?",
+          "answer": "Rotational gaps are usually much smaller; electronic transitions generally require much higher-energy photons."
+        }
       }
     ],
     "example": {
@@ -642,11 +1155,43 @@
       "Simple ground-state filling rules are a starting approximation; real configurations can have exceptions.",
       "Small vibrations near equilibrium and an approximately rigid molecular bond."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A p subshell has ℓ = 1. List its mℓ values and maximum electron count.",
       "solution": "mℓ = −1, 0, +1 gives three spatial orbitals. Each allows two opposite spin projections, so the subshell can hold six electrons."
-    }
+    },
+    "terms": [
+      {
+        "term": "Spin",
+        "definition": "Intrinsic quantum angular momentum.",
+        "example": "Electron spin quantum number is 1/2."
+      },
+      {
+        "term": "Fermion and boson",
+        "definition": "Fermions have half-integer spin; bosons have integer spin.",
+        "example": "Electrons are fermions; photons are bosons."
+      },
+      {
+        "term": "Pauli exclusion principle",
+        "definition": "Identical fermions cannot occupy the same complete single-particle state.",
+        "example": "Two electrons in one spatial orbital require opposite spin projections."
+      },
+      {
+        "term": "Valence electron",
+        "definition": "An outer electron available to participate strongly in ordinary bonding.",
+        "example": "Valence configuration helps determine chemical behavior."
+      },
+      {
+        "term": "Reduced mass μ",
+        "definition": "The effective mass m₁m₂/(m₁ + m₂) for the relative motion of two particles.",
+        "example": "For equal masses m, μ = m/2."
+      }
+    ],
+    "summary": [
+      "Yes, if their spin projections differ; they cannot have all four quantum numbers equal.",
+      "Their electrons are tightly bound and less available to redistribute between neighboring atoms than valence electrons.",
+      "Rotational gaps are usually much smaller; electronic transitions generally require much higher-energy photons."
+    ]
   },
   {
     "id": 11,
@@ -664,7 +1209,14 @@
         ],
         "formula": "Emax = eU; λmin = hc/(eU)",
         "meaning": "An electron accelerated through 1 kV gains 1 keV. Conveniently, hc ≈ 1.240 keV·nm.",
-        "condition": "Conventional X-ray tube; cutoff neglects small corrections and assumes the full accelerating energy is available."
+        "condition": "Conventional X-ray tube; cutoff neglects small corrections and assumes the full accelerating energy is available.",
+        "intuition": "An X-ray tube accelerates electrons through a voltage and stops them in a target. Their deceleration produces a continuous radiation spectrum. A single photon cannot acquire more than the electron's available kinetic energy, giving a short-wavelength cutoff. Most input energy becomes heat.",
+        "miniExample": "For a tube at 40 kV, the largest photon energy is 40 keV. Using hc ≈ 1240 eV nm gives λmin = 1240/40000 = 0.0310 nm. Increasing current at fixed voltage mainly increases photon production, not the cutoff energy.",
+        "commonMistake": "Use the accelerating voltage for the cutoff. Characteristic peaks depend on the target's atomic levels, so they are not the same as the continuum cutoff.",
+        "recall": {
+          "question": "What happens to the cutoff wavelength when tube voltage doubles?",
+          "answer": "It halves because λmin = hc/(eU)."
+        }
       },
       {
         "title": "Why sharp characteristic lines appear",
@@ -674,7 +1226,14 @@
         ],
         "formula": "For a selected series: √f ≈ C(Z − screening constant)",
         "meaning": "Moseley’s law expresses the approximate atomic-number trend. A K-shell vacancy must first be created.",
-        "condition": "Characteristic frequencies depend on atomic structure; they are not freely set by tube voltage once excitation is possible."
+        "condition": "Characteristic frequencies depend on atomic structure; they are not freely set by tube voltage once excitation is possible.",
+        "intuition": "A collision can remove an inner-shell electron, leaving a vacancy. An electron from a higher shell fills it and emits a photon whose energy is the shell-energy difference. The target therefore produces sharp lines characteristic of its element, superimposed on the deceleration continuum.",
+        "miniExample": "Kα corresponds to an L-to-K transition, while Kβ corresponds to an M-to-K transition. Since the M shell is less tightly bound than the L shell, the drop to the K shell is larger for Kβ and its wavelength is shorter.",
+        "commonMistake": "The incident electron must first have enough energy to create the inner vacancy. Merely raising current below that threshold does not create the corresponding characteristic series.",
+        "recall": {
+          "question": "Why can characteristic X-rays identify the target element?",
+          "answer": "Its nuclear charge and screening determine a distinct set of inner-shell binding-energy differences."
+        }
       },
       {
         "title": "Transmission through matter and crystals",
@@ -684,7 +1243,14 @@
         ],
         "formula": "I = I₀e^(−μx); nλ = 2d sinθ",
         "meaning": "μ is a linear attenuation coefficient with reciprocal-length units; d is plane spacing.",
-        "condition": "Monoenergetic narrow beam for simple attenuation; elastic coherent crystal scattering for Bragg’s law."
+        "condition": "Monoenergetic narrow beam for simple attenuation; elastic coherent crystal scattering for Bragg’s law.",
+        "intuition": "Attenuation describes how a primary beam is depleted by absorption and scattering out of its direction. A crystal's regularly spaced planes can instead scatter coherently, reinforcing only at angles satisfying the path-difference condition. These are different mechanisms even though both involve X-rays in matter.",
+        "miniExample": "If μ = 2.0 cm⁻¹ and thickness x = 0.50 cm, transmitted primary intensity is e⁻¹ ≈ 0.368 of the input. In Bragg diffraction with λ = 0.10 nm, d = 0.20 nm and order one, sinθ = 0.25, giving θ ≈ 14.5°.",
+        "commonMistake": "In Bragg's law θ is the angle to the crystal planes; the angle between incident and diffracted beams is 2θ. Keep μ and x in reciprocal units.",
+        "recall": {
+          "question": "Does an attenuated beam necessarily mean all missing photons were absorbed?",
+          "answer": "No. Some may have scattered out of the measured primary beam."
+        }
       }
     ],
     "example": {
@@ -707,11 +1273,43 @@
       "Characteristic frequencies depend on atomic structure; they are not freely set by tube voltage once excitation is possible.",
       "Monoenergetic narrow beam for simple attenuation; elastic coherent crystal scattering for Bragg’s law."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "An X-ray tube operates at 20 kV. Find maximum photon energy and cutoff wavelength, using hc = 1.240 keV·nm.",
       "solution": "Emax = 20 keV; λmin = 1.240/20 = 0.0620 nm."
-    }
+    },
+    "terms": [
+      {
+        "term": "Bremsstrahlung",
+        "definition": "Electromagnetic radiation emitted when charged particles accelerate or decelerate, here electrons in a target.",
+        "example": "It creates the continuous component of an X-ray tube spectrum."
+      },
+      {
+        "term": "Characteristic X-ray",
+        "definition": "A photon emitted in an electronic transition involving inner shells.",
+        "example": "Its energy is characteristic of the target element."
+      },
+      {
+        "term": "Cutoff wavelength λmin",
+        "definition": "The shortest possible tube wavelength given the available electron kinetic energy.",
+        "example": "λmin = hc/(eU)."
+      },
+      {
+        "term": "Attenuation coefficient μ",
+        "definition": "The primary beam's exponential loss coefficient, with units inverse length.",
+        "example": "Larger μ means less transmission through the same thickness."
+      },
+      {
+        "term": "Bragg diffraction",
+        "definition": "Coherent reinforcement from periodic crystal planes when nλ = 2d sinθ.",
+        "example": "θ is measured to the planes, not to their normal."
+      }
+    ],
+    "summary": [
+      "It halves because λmin = hc/(eU).",
+      "Its nuclear charge and screening determine a distinct set of inner-shell binding-energy differences.",
+      "No. Some may have scattered out of the measured primary beam."
+    ]
   },
   {
     "id": 12,
@@ -729,7 +1327,14 @@
         ],
         "formula": "Intrinsic equilibrium: n = p",
         "meaning": "n and p here are carrier concentrations, not refractive index or momentum.",
-        "condition": "A simple bulk semiconductor picture; defects and surfaces can introduce additional states."
+        "condition": "A simple bulk semiconductor picture; defects and surfaces can introduce additional states.",
+        "intuition": "In a solid, many closely spaced electron states form energy bands separated by forbidden gaps. A full band cannot respond like a set of freely mobile carriers; current requires available states and mobile excitations. In an intrinsic semiconductor, thermal excitation creates an electron in the conduction band and a hole in the valence band.",
+        "miniExample": "Each excitation across the gap creates one electron–hole pair, so an undoped semiconductor in equilibrium has equal electron and hole densities. This equality concerns carrier numbers; their mobilities and individual current contributions need not be equal.",
+        "commonMistake": "A hole is a missing electron state that behaves as a positive mobile carrier, not a proton traveling through the crystal.",
+        "recall": {
+          "question": "Why can heating increase intrinsic semiconductor conductivity?",
+          "answer": "More carriers are thermally generated across the band gap, often outweighing reduced mobility."
+        }
       },
       {
         "title": "Doping and the p–n junction",
@@ -739,7 +1344,14 @@
         ],
         "formula": "Majority carriers: n-type → electrons; p-type → holes",
         "meaning": "Doping moves the Fermi level toward the conduction band in n-type material and toward the valence band in p-type material.",
-        "condition": "Ordinary nondegenerate doping and junction operation below reverse breakdown."
+        "condition": "Ordinary nondegenerate doping and junction operation below reverse breakdown.",
+        "intuition": "Doping adds impurity levels that make one type of mobile carrier much more numerous. At a p–n contact, carriers diffuse and recombine near the interface, leaving fixed ionized dopants. The resulting depletion region and built-in field oppose further diffusion until equilibrium is reached.",
+        "miniExample": "An n-type sample has electrons as majority carriers but still contains minority holes. It is normally electrically neutral overall because fixed donor ions balance the added mobile negative charge. Forward bias reduces the junction barrier; reverse bias increases it.",
+        "commonMistake": "The letters p and n describe majority carriers, not a net positive or negative charge of the entire material. A depletion region lacks many mobile carriers, not all electric charge.",
+        "recall": {
+          "question": "Does an unbiased junction have a built-in field?",
+          "answer": "Yes. Fixed ionized dopants in the depletion region create a field that balances diffusion at equilibrium."
+        }
       },
       {
         "title": "From a junction to a circuit",
@@ -749,7 +1361,14 @@
         ],
         "formula": "Iᶜ ≈ βIᴮ; Iᴱ = Iᶜ + Iᴮ",
         "meaning": "β is dimensionless current gain. Keep μA and mA conversions consistent.",
-        "condition": "Forward-active BJT operation. A smoothing capacitor reduces ripple but is not by itself an ideal voltage regulator."
+        "condition": "Forward-active BJT operation. A smoothing capacitor reduces ripple but is not by itself an ideal voltage regulator.",
+        "intuition": "A diode's strong directional asymmetry can rectify alternating voltage. A transistor uses one electrical signal to control a larger current supplied by a power source. For a bipolar transistor, the approximate current gain relates collector and base currents only in the appropriate active operating region.",
+        "miniExample": "If β ≈ 100 and base current is 20 μA in forward-active operation, collector current is about 2.0 mA and emitter current about 2.02 mA. This estimate can fail if the external circuit forces saturation or the transistor is cut off.",
+        "commonMistake": "A transistor does not create energy. Its gain depends on device and operating conditions; β is not an exact universal constant.",
+        "recall": {
+          "question": "Why can Iᶜ = βIᴮ fail for a transistor used as a fully on switch?",
+          "answer": "In saturation, the collector current is largely limited by the supply and load rather than the active-region gain rule."
+        }
       }
     ],
     "example": {
@@ -772,11 +1391,43 @@
       "Ordinary nondegenerate doping and junction operation below reverse breakdown.",
       "Forward-active BJT operation. A smoothing capacitor reduces ripple but is not by itself an ideal voltage regulator."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "An active BJT has β = 80 and base current 25 μA. Find collector and emitter currents.",
       "solution": "Iᶜ ≈ 80 × 25 μA = 2.00 mA; Iᴱ = Iᶜ + Iᴮ ≈ 2.025 mA. The gain approximation assumes active-region operation."
-    }
+    },
+    "terms": [
+      {
+        "term": "Band gap",
+        "definition": "An energy interval with no allowed bulk electron states between relevant bands in the simple band picture.",
+        "example": "Thermal excitation across it can generate electron–hole pairs."
+      },
+      {
+        "term": "Electron and hole",
+        "definition": "An electron is a negative mobile carrier; a hole is a missing valence-band electron state acting as a positive carrier.",
+        "example": "Both can contribute to semiconductor current."
+      },
+      {
+        "term": "Intrinsic and doped semiconductor",
+        "definition": "Intrinsic material has no intentional electrically active doping; doped material has impurities that control carrier populations.",
+        "example": "Donors favor n-type behavior and acceptors favor p-type behavior."
+      },
+      {
+        "term": "Depletion region",
+        "definition": "A junction region with few mobile carriers and fixed ionized dopants.",
+        "example": "Its space charge creates a built-in electric field."
+      },
+      {
+        "term": "Forward and reverse bias",
+        "definition": "Forward bias reduces the p–n barrier; reverse bias increases it.",
+        "example": "Forward bias connects the p side toward positive potential relative to the n side."
+      }
+    ],
+    "summary": [
+      "More carriers are thermally generated across the band gap, often outweighing reduced mobility.",
+      "Yes. Fixed ionized dopants in the depletion region create a field that balances diffusion at equilibrium.",
+      "In saturation, the collector current is largely limited by the supply and load rather than the active-region gain rule."
+    ]
   },
   {
     "id": 13,
@@ -794,7 +1445,14 @@
         ],
         "formula": "A = Z + N; N = A − Z",
         "meaning": "A and Z are dimensionless counts. Nucleons are protons and neutrons.",
-        "condition": "For isotope notation, the top number is A and the bottom number is Z."
+        "condition": "For isotope notation, the top number is A and the bottom number is Z.",
+        "intuition": "Rutherford scattering showed that most atomic volume is not filled with concentrated positive charge. Most alpha particles pass with modest deflection, but a small fraction encounter a compact positive nucleus closely enough to scatter strongly. The electron cloud sets atomic size; the nucleus contains almost all its mass.",
+        "miniExample": "Carbon-14 has Z = 6 and A = 14, so it contains six protons and eight neutrons. A neutral atom also has six electrons; an ion has a different electron count while its nuclear Z stays the same.",
+        "commonMistake": "Mass number is a count, not a mass measured in kilograms. Changing the number of electrons changes the ion, not the isotope.",
+        "recall": {
+          "question": "What distinguishes isotopes of the same element?",
+          "answer": "They share the proton number Z but have different neutron numbers and therefore different A."
+        }
       },
       {
         "title": "Size, density and the nuclear force",
@@ -804,7 +1462,14 @@
         ],
         "formula": "R ≈ r₀A^(1/3); r₀ ≈ 1.2 fm; 1 fm = 10⁻¹⁵ m",
         "meaning": "The radius formula is an empirical scale estimate, not a precise boundary for every nucleus.",
-        "condition": "Approximate nuclear-size scaling; nuclear shapes and detailed structure can vary."
+        "condition": "Approximate nuclear-size scaling; nuclear shapes and detailed structure can vary.",
+        "intuition": "The radius law says nuclear volume grows roughly with nucleon count. Since mass also grows roughly with nucleon count, average nuclear density stays approximately constant. The attractive nuclear interaction acts over a very short distance; Coulomb repulsion between protons acts over much longer distances.",
+        "miniExample": "A nucleus with A = 64 has radius about r₀ × 4 = 4.8 fm. Multiplying A by eight doubles radius and multiplies volume by eight. It does not multiply density by eight.",
+        "commonMistake": "The radius formula gives an approximate scale, not an exact hard boundary. Short range refers to distance dependence, not a force that is always attractive at every separation.",
+        "recall": {
+          "question": "Why are neutrons useful for binding a nucleus?",
+          "answer": "They participate in the nuclear interaction without adding proton–proton Coulomb repulsion."
+        }
       },
       {
         "title": "Models emphasize different features",
@@ -814,7 +1479,14 @@
         ],
         "formula": "1 eV = 1.602 × 10⁻¹⁹ J; 1 MeV = 10⁶ eV",
         "meaning": "Energy units and length units differ by large powers of ten: keep fm, nm, eV and MeV separate.",
-        "condition": "Magic numbers indicate shell closures, not a universal guarantee that an isotope is stable against every decay."
+        "condition": "Magic numbers indicate shell closures, not a universal guarantee that an isotope is stable against every decay.",
+        "intuition": "Different models answer different questions. A liquid-drop model describes average binding trends through volume, surface and Coulomb contributions. A shell model describes discrete nucleon states and unusually stable filled shells. Using both is reasonable because no simple introductory model captures every nuclear property.",
+        "miniExample": "A magic proton or neutron number indicates a closed shell in the shell-model description. Fission tendencies are more naturally discussed through competition between surface energy and Coulomb repulsion in a collective deformation picture.",
+        "commonMistake": "Atomic electron shells and nuclear nucleon shells are distinct systems with very different scales. A good model must match the question being asked.",
+        "recall": {
+          "question": "Why does one nucleus need more than one model?",
+          "answer": "Average collective properties and detailed single-particle level structure require different approximations."
+        }
       }
     ],
     "example": {
@@ -837,11 +1509,43 @@
       "Approximate nuclear-size scaling; nuclear shapes and detailed structure can vary.",
       "Magic numbers indicate shell closures, not a universal guarantee that an isotope is stable against every decay."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A nucleus has A = 40 and Z = 20. Find neutron count. Are either counts standard magic numbers?",
       "solution": "N = A − Z = 20. Both proton count and neutron count are 20, so the nucleus is doubly magic."
-    }
+    },
+    "terms": [
+      {
+        "term": "Nucleon",
+        "definition": "A proton or neutron in nuclear physics.",
+        "example": "Both contribute to nuclear mass number A."
+      },
+      {
+        "term": "Atomic number Z",
+        "definition": "The number of protons in a nucleus, identifying its element.",
+        "example": "Z = 6 identifies carbon regardless of ionization."
+      },
+      {
+        "term": "Mass number A",
+        "definition": "The integer total number of protons and neutrons.",
+        "example": "A = Z + N."
+      },
+      {
+        "term": "Isotope",
+        "definition": "A member of the same element with a particular neutron count.",
+        "example": "Carbon-12 and carbon-14 have the same Z and different N."
+      },
+      {
+        "term": "Nuclear shell and magic number",
+        "definition": "A set of nucleon levels and a filled-shell count associated with enhanced stability.",
+        "example": "These concern nucleons, not atomic electron shells."
+      }
+    ],
+    "summary": [
+      "They share the proton number Z but have different neutron numbers and therefore different A.",
+      "They participate in the nuclear interaction without adding proton–proton Coulomb repulsion.",
+      "Average collective properties and detailed single-particle level structure require different approximations."
+    ]
   },
   {
     "id": 14,
@@ -859,7 +1563,14 @@
         ],
         "formula": "N(t) = N₀e^(−λt); activity 𝒜 = λN",
         "meaning": "λ has units s⁻¹ if time is in seconds. Activity is in Bq; 1 Ci = 3.7 × 10¹⁰ Bq.",
-        "condition": "A single radioactive species with constant decay probability and no replenishment in the simple model."
+        "condition": "A single radioactive species with constant decay probability and no replenishment in the simple model.",
+        "intuition": "An individual unstable nucleus has a constant decay probability per unit time in the simple model, but we cannot predict its precise decay moment. In a large population, these random independent events give a smooth exponential trend. Activity counts decays per second, not nuclei or emitted energy.",
+        "miniExample": "For λ = 0.020 s⁻¹ and N = 1.0 × 10⁶, activity is 2.0 × 10⁴ Bq. After some nuclei decay, N is smaller and so is activity even though λ for the isotope remains unchanged.",
+        "commonMistake": "A becquerel is one decay per second. It is not the same as absorbed dose in gray or equivalent dose in sievert.",
+        "recall": {
+          "question": "Does a nucleus become more likely to decay just because it has survived a long time?",
+          "answer": "Not in the constant-probability exponential model; its conditional probability per unit time remains the same."
+        }
       },
       {
         "title": "Half-life and lifetime",
@@ -869,7 +1580,14 @@
         ],
         "formula": "T½ = ln2/λ; τ = 1/λ; N/N₀ = (½)^(t/T½)",
         "meaning": "Use the same time units for t and T½. N = (mass/molar mass)Nᴬ.",
-        "condition": "Do not subtract a fixed amount each half-life; the process removes a fixed fraction."
+        "condition": "Do not subtract a fixed amount each half-life; the process removes a fixed fraction.",
+        "intuition": "Each half-life removes half the nuclei still present, not half the original sample every time. The mean lifetime is a different time scale: after one mean lifetime the surviving fraction is e⁻¹. Logarithms let you solve for elapsed time when the fraction is not a neat power of one half.",
+        "miniExample": "After three half-lives, N/N₀ = 1/8 = 12.5%. If N/N₀ = 0.30, t = ln(1/0.30)/λ. Use natural logarithms with the exponential expression and keep the time unit consistent with λ.",
+        "commonMistake": "After two half-lives the sample has not disappeared: one quarter remains. A half-life does not specify the lifetime of each individual nucleus.",
+        "recall": {
+          "question": "Which is longer, mean lifetime or half-life?",
+          "answer": "Mean lifetime τ = 1/λ is longer; T½ = (ln2)τ ≈ 0.693τ."
+        }
       },
       {
         "title": "What changes in a decay?",
@@ -879,7 +1597,14 @@
         ],
         "formula": "β⁻: n → p + e⁻ + ν̄ₑ; γ decay: A and Z unchanged",
         "meaning": "A is mass number, not activity 𝒜. Electron and antineutrino are distinct emitted particles.",
-        "condition": "Decay equations require the appropriate energy balance; not every nominal transformation is energetically allowed."
+        "condition": "Decay equations require the appropriate energy balance; not every nominal transformation is energetically allowed.",
+        "intuition": "In alpha decay the nucleus emits two protons and two neutrons together, reducing A by four and Z by two. In beta-minus decay a neutron converts to a proton, so A stays fixed and Z rises by one. Gamma emission lowers excitation energy without changing nuclear composition.",
+        "miniExample": "If an A = 238, Z = 92 nucleus emits one alpha particle, its daughter has A = 234 and Z = 90. If that daughter later undergoes beta-minus decay, A remains 234 and Z becomes 91. Track each event separately.",
+        "commonMistake": "An electron emitted in beta decay is produced in the weak transformation; it is not simply an old orbital electron expelled from the atom. Neutrinos are needed for conservation laws.",
+        "recall": {
+          "question": "Why is gamma decay often seen after alpha or beta decay?",
+          "answer": "The daughter can be left in an excited nuclear state and then emit a photon as it loses excitation energy."
+        }
       }
     ],
     "example": {
@@ -902,11 +1627,43 @@
       "Do not subtract a fixed amount each half-life; the process removes a fixed fraction.",
       "Decay equations require the appropriate energy balance; not every nominal transformation is energetically allowed."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A nucleus with A = 238 and Z = 92 emits an alpha particle. Find daughter A and Z.",
       "solution": "Alpha emission removes two protons and two neutrons: A′ = 234 and Z′ = 90."
-    }
+    },
+    "terms": [
+      {
+        "term": "Decay constant λ",
+        "definition": "The constant decay probability rate for an unstable nucleus in the exponential model.",
+        "example": "Its unit is inverse time, such as s⁻¹."
+      },
+      {
+        "term": "Activity 𝒜",
+        "definition": "The expected decay rate λN of a sample.",
+        "example": "1 Bq equals one decay per second."
+      },
+      {
+        "term": "Half-life T½",
+        "definition": "The time for the expected undecayed population to fall to half its starting value.",
+        "example": "T½ = ln2/λ."
+      },
+      {
+        "term": "Mean lifetime τ",
+        "definition": "The average survival time in the exponential model.",
+        "example": "τ = 1/λ, larger than the half-life."
+      },
+      {
+        "term": "Daughter nucleus",
+        "definition": "The nucleus produced by a nuclear decay.",
+        "example": "It can itself be unstable and part of a decay chain."
+      }
+    ],
+    "summary": [
+      "Not in the constant-probability exponential model; its conditional probability per unit time remains the same.",
+      "Mean lifetime τ = 1/λ is longer; T½ = (ln2)τ ≈ 0.693τ.",
+      "The daughter can be left in an excited nuclear state and then emit a photon as it loses excitation energy."
+    ]
   },
   {
     "id": 15,
@@ -924,7 +1681,14 @@
         ],
         "formula": "B = Δmc²; Q = (Σminitial − Σmfinal)c²; 1 u·c² ≈ 931.5 MeV",
         "meaning": "Binding energy B is positive for a bound nucleus. A reaction with positive Q leaves less total product rest mass.",
-        "condition": "Include all reactants and products, including emitted particles, in the mass balance."
+        "condition": "Include all reactants and products, including emitted particles, in the mass balance.",
+        "intuition": "A bound nucleus has less rest mass than its separated constituent nucleons. The mass difference corresponds to energy released during formation and energy required to separate it. Reaction Q compares complete initial and final rest energies; positive Q means energy can appear as kinetic energy or radiation.",
+        "miniExample": "If a reaction's total mass decrease is 0.0100 u, Q ≈ 0.0100 × 931.5 = 9.32 MeV. Keep either atomic masses or nuclear masses consistently, accounting for electrons when they do not cancel.",
+        "commonMistake": "Binding energy is positive for a bound system even though its energy relative to separated constituents is negative. Total binding energy and binding energy per nucleon are different comparisons.",
+        "recall": {
+          "question": "Can an energy-releasing reaction still require an activation process?",
+          "answer": "Yes. Positive Q does not remove barriers or guarantee that a reaction proceeds rapidly."
+        }
       },
       {
         "title": "Heavy nuclei and fission",
@@ -934,7 +1698,14 @@
         ],
         "formula": "Released energy ≈ increase in total nuclear binding energy",
         "meaning": "A chain reaction depends on the effective number of successor fissions, not just on one fission producing neutrons.",
-        "condition": "Energy release does not by itself imply a self-sustaining chain reaction."
+        "condition": "Energy release does not by itself imply a self-sustaining chain reaction.",
+        "intuition": "Very heavy nuclei can release energy by splitting into fragments that are more tightly bound per nucleon. Some fissions release neutrons that can trigger later fissions. Whether the sequence dies away, stays steady or grows depends on how many neutrons from one generation cause the next generation's events.",
+        "miniExample": "With effective multiplication factor keff = 1, each generation replaces itself on average. Below one the chain decreases; above one it increases. Neutron leakage, absorption without fission, geometry and moderation can all affect this balance.",
+        "commonMistake": "A chain reaction does not require every released neutron to cause fission. Also, critical means a self-sustaining neutron population, not necessarily an uncontrolled explosion.",
+        "recall": {
+          "question": "Why can a small sample fail to sustain a chain reaction even if fission releases several neutrons?",
+          "answer": "Too many neutrons can escape or be absorbed without causing another fission, leaving keff below one."
+        }
       },
       {
         "title": "Light nuclei and fusion",
@@ -944,7 +1715,14 @@
         ],
         "formula": "²H + ³H → ⁴He + n + 17.6 MeV",
         "meaning": "Deuterium has one proton and one neutron; tritium has one proton and two neutrons.",
-        "condition": "The stated Q-value refers to this particular fusion reaction, not to every fusion process."
+        "condition": "The stated Q-value refers to this particular fusion reaction, not to every fusion process.",
+        "intuition": "Light positively charged nuclei repel electrically, so bringing them close enough for the nuclear force is difficult. High temperature increases collision energies, while quantum tunnelling permits some reactions below the classical barrier height. Fusion of suitable light nuclei releases energy when the products are more tightly bound.",
+        "miniExample": "For D–T fusion, initial nucleon count is 2 + 3 = 5 and charge number is 1 + 1 = 2. The products helium-4 and a neutron give 4 + 1 = 5 nucleons and charge 2 + 0 = 2. About 17.6 MeV is shared mainly as product kinetic energy.",
+        "commonMistake": "Temperature is a distribution of particle energies, not a single energy shared by every particle. Not every hot collision fuses, and not every fusion reaction has positive Q.",
+        "recall": {
+          "question": "How can both fission and fusion release energy?",
+          "answer": "Suitable heavy nuclei split and suitable light nuclei combine toward more strongly bound products, increasing total binding energy."
+        }
       }
     ],
     "example": {
@@ -967,10 +1745,42 @@
       "Energy release does not by itself imply a self-sustaining chain reaction.",
       "The stated Q-value refers to this particular fusion reaction, not to every fusion process."
     ],
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 40,
     "exercise": {
       "prompt": "A reaction has product rest mass 0.0100 u less than reactant rest mass. Find Q using 1 u·c² = 931.5 MeV.",
       "solution": "Q = +0.0100 × 931.5 = +9.315 MeV. The positive sign means energy release."
-    }
+    },
+    "terms": [
+      {
+        "term": "Mass defect Δm",
+        "definition": "The sum of separated constituent masses minus the bound system's rest mass.",
+        "example": "Multiplying by c² gives binding energy."
+      },
+      {
+        "term": "Binding energy B",
+        "definition": "Energy required to separate a bound nucleus into its free nucleons.",
+        "example": "B/A helps compare average binding per nucleon."
+      },
+      {
+        "term": "Reaction Q-value",
+        "definition": "Initial total rest energy minus final total rest energy.",
+        "example": "Positive Q supplies kinetic energy and radiation; negative Q requires energy input."
+      },
+      {
+        "term": "Fission and fusion",
+        "definition": "Fission splits a nucleus into fragments; fusion combines nuclei.",
+        "example": "Suitable heavy-nucleus fission and light-nucleus fusion can both release energy."
+      },
+      {
+        "term": "Criticality keff",
+        "definition": "The effective generation-to-generation neutron multiplication in a chain reaction.",
+        "example": "keff = 1 is steady, below one decreases, above one increases."
+      }
+    ],
+    "summary": [
+      "Yes. Positive Q does not remove barriers or guarantee that a reaction proceeds rapidly.",
+      "Too many neutrons can escape or be absorbed without causing another fission, leaving keff below one.",
+      "Suitable heavy nuclei split and suitable light nuclei combine toward more strongly bound products, increasing total binding energy."
+    ]
   }
 ]
