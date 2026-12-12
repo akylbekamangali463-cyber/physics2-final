@@ -27,7 +27,7 @@ test('guest answers persist across reloads without progress API calls',async()=>
   const window={PHYSICS_ACCOUNT:{id:'guest',isGuest:true},addEventListener(){},scrollTo(){}};
   const context=createContext({window,document:{getElementById:element,querySelectorAll:()=>[],addEventListener(){},activeElement:{tagName:'BODY'}},localStorage:{getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)},location:{hash:'#home'},addEventListener(){},setTimeout,clearTimeout,fetch:async()=>{requests++;throw Error('Guest must not sync')},AbortSignal});
   const source=readFileSync(new URL('../web/js/app.js',import.meta.url),'utf8').replace('__QUESTION_BANK__',readFileSync(new URL('../data/questions.json',import.meta.url),'utf8'));
-  runInContext(readFileSync(new URL('../web/js/final-review.js',import.meta.url),'utf8'),context);runInContext(source,context);return context;
+  runInContext(readFileSync(new URL('../web/js/practice.js',import.meta.url),'utf8').replace('__PRACTICE_BANK__',readFileSync(new URL('../data/practice.json',import.meta.url),'utf8')),context);runInContext(readFileSync(new URL('../web/js/final-review.js',import.meta.url),'utf8'),context);runInContext(source,context);return context;
  }
  const first=boot();await new Promise(resolve=>setImmediate(resolve));
  runInContext("start(lectures[0].questions,'Guest test','lecture');choose(0)",first);
@@ -37,8 +37,14 @@ test('guest answers persist across reloads without progress API calls',async()=>
  assert.equal(runInContext('session.answers.length',second),1);
  runInContext('flushCloudProgress()',second);
  assert.equal(requests,0);
+ runInContext("location.hash='#document/solutions/35';route()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Tungsten filament/);
+ assert.doesNotMatch(runInContext("document.getElementById('app').innerHTML",second),/<iframe/);
+ assert.equal(runInContext('window.PHYSICS_PRACTICES.flatMap(g=>g.tasks).length',second),89);
+ runInContext("location.hash='#document/solutions/31';route()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/De Broglie wavelength/);
  runInContext("location.hash='#materials';route()",second);
- assert.match(runInContext("document.getElementById('app').innerHTML",second),/Worked solutions/);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Practice problems &amp; solutions/);
  assert.match(runInContext("document.getElementById('app').innerHTML",second),/document\/solutions\/39/);
  runInContext("location.hash='#document/final/14';route()",second);
  assert.match(runInContext("document.getElementById('app').innerHTML",second),/Compton scattering/);

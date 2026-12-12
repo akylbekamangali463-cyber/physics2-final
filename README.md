@@ -53,3 +53,7 @@ The `#materials` section includes 42-page practice solutions and 14-page annotat
 ## Interactive final ticket
 
 `web/js/final-review.js` provides ten transcribed exam questions with answer checking, formulas, worked explanations and common mistakes. The native reader replaces the final PDF embed at `#document/final`; the annotated PDF remains an optional reference. Final-ticket answers are saved locally, separately from lecture progress, for both guests and signed-in users.
+
+## Native worked practices
+
+`data/practice.json` holds 89 problems and reference activities from all ten practices, with English conditions, normalized formulas and Russian worked steps. `web/js/practice.js` renders these as readable cards with solution reveals, search, topic navigation and browser-local review marks. Old `#document/solutions/PAGE` links select the corresponding practice. Source ambiguities and incomplete puzzle references are explicitly retained. PDFs remain optional references.
