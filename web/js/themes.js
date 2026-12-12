@@ -1,8 +1,8 @@
 
 ;(()=>{
- const allowed=['gold','classic','ocean','violet'];const select=document.getElementById('theme-select');
- function apply(value){const t=allowed.includes(value)?value:'gold';document.body.dataset.theme=t;select.value=t;try{localStorage.setItem('physics2-theme',t)}catch{}}
- apply(document.body.dataset.theme||'gold');select.addEventListener('change',()=>apply(select.value));
+ const allowed=['gold','paper','slate'];const legacy={classic:'paper',ocean:'slate',violet:'slate'};const select=document.getElementById('theme-select');
+ function apply(value){const mapped=legacy[value]||value,t=allowed.includes(mapped)?mapped:'paper';document.body.dataset.theme=t;select.value=t;try{localStorage.setItem('physics2-theme',t)}catch{}}
+ apply(document.body.dataset.theme||'paper');select.addEventListener('change',()=>apply(select.value));
  const main=document.getElementById('app');const seen=new WeakSet();const timers=new WeakMap();
  main.addEventListener('click',e=>{const cover=e.target.closest('button.card-art');if(!cover)return;if(document.body.classList.contains('motion-off')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const card=cover.closest('.lecture-card');clearTimeout(timers.get(card));card.classList.remove('cover-burst');requestAnimationFrame(()=>{card.classList.add('cover-burst');timers.set(card,setTimeout(()=>card.classList.remove('cover-burst'),1200))})});
  const visible='IntersectionObserver'in window?new IntersectionObserver(items=>{items.forEach(i=>i.target.classList.toggle('cover-paused',!i.isIntersecting))},{rootMargin:'100px'}):null;

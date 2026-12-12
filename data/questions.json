@@ -9,22 +9,26 @@
         "question": "What condition defines simple harmonic motion?",
         "answer": "The restoring force is proportional to −x",
         "distractors": [
-          "The force is constant",
-          "The force is proportional to velocity",
-          "The acceleration is always zero"
+          "The restoring force is proportional to x²",
+          "The force is proportional to −v",
+          "The restoring force has constant magnitude"
         ],
-        "explanation": "F = −kx gives acceleration opposite and proportional to displacement."
+        "explanation": "F = −kx gives acceleration opposite and proportional to displacement.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "1-2",
-        "question": "In x = A cos(ωt + φ), what is A?",
-        "answer": "Maximum displacement from equilibrium",
+        "question": "An oscillator obeys x(t) = 0.080 cos(5πt + π/6) m. Which pair gives its amplitude and frequency?",
+        "answer": "0.080 m and 2.5 Hz",
         "distractors": [
-          "Distance travelled per cycle",
-          "Angular frequency",
-          "Initial velocity"
+          "0.080 m and 5π Hz",
+          "0.040 m and 2.5 Hz",
+          "0.080 m and 0.40 Hz"
         ],
-        "explanation": "Amplitude is the largest magnitude of displacement, measured in metres."
+        "explanation": "The cosine coefficient is A = 0.080 m. Angular frequency is ω = 5π rad/s, so f = ω/(2π) = 2.5 Hz. Period is 0.40 s.",
+        "id": "1-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "1-3",
@@ -35,7 +39,9 @@
           "T = 1/ω²",
           "T = 2πω"
         ],
-        "explanation": "One cycle advances the phase by 2π radians, so ωT = 2π."
+        "explanation": "One cycle advances the phase by 2π radians, so ωT = 2π.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-4",
@@ -46,7 +52,9 @@
           "k/m",
           "2π√(m/k)"
         ],
-        "explanation": "Combining ma = −kx with a = −ω²x gives ω² = k/m."
+        "explanation": "Combining ma = −kx with a = −ω²x gives ω² = k/m.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-5",
@@ -57,7 +65,9 @@
           "a = −ωv",
           "a = Aω"
         ],
-        "explanation": "Acceleration always points toward equilibrium and grows with displacement."
+        "explanation": "Acceleration always points toward equilibrium and grows with displacement.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-6",
@@ -68,18 +78,22 @@
           "At maximum potential energy",
           "At maximum displacement"
         ],
-        "explanation": "At equilibrium the potential energy is minimum and kinetic energy is maximum."
+        "explanation": "At equilibrium the potential energy is minimum and kinetic energy is maximum.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "1-7",
-        "question": "Where does an oscillator have zero speed?",
-        "answer": "At the turning points",
+        "question": "At displacement x = A/2 in an ideal spring oscillator, what fraction of the total energy is potential energy?",
+        "answer": "1/4",
         "distractors": [
-          "At equilibrium only",
-          "At every quarter wavelength in space",
-          "At every instant"
+          "1/2",
+          "3/4",
+          "1"
         ],
-        "explanation": "At a turning point the displacement reverses direction, so instantaneous velocity is zero."
+        "explanation": "U = ½kx² and E = ½kA², so U/E = (x/A)² = 1/4. The remaining 3/4 is kinetic energy.",
+        "id": "1-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "1-8",
@@ -90,7 +104,9 @@
           "A/ω",
           "ω/A"
         ],
-        "explanation": "Differentiating x = A cos(ωt + φ) gives v = −Aω sin(ωt + φ)."
+        "explanation": "Differentiating x = A cos(ωt + φ) gives v = −Aω sin(ωt + φ).",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-9",
@@ -101,7 +117,9 @@
           "mA²/2",
           "kA²"
         ],
-        "explanation": "At a turning point all energy is spring potential energy, kA²/2."
+        "explanation": "At a turning point all energy is spring potential energy, kA²/2.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-10",
@@ -112,7 +130,9 @@
           "It halves",
           "It remains constant"
         ],
-        "explanation": "Total energy is proportional to A², so replacing A by 2A multiplies energy by four."
+        "explanation": "Total energy is proportional to A², so replacing A by 2A multiplies energy by four.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-11",
@@ -123,7 +143,9 @@
           "It becomes four times larger",
           "It is unchanged"
         ],
-        "explanation": "T = 2π√(m/k), so a fourfold mass gives a twofold period."
+        "explanation": "T = 2π√(m/k), so a fourfold mass gives a twofold period.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-12",
@@ -134,7 +156,9 @@
           "2π√(m/g)",
           "√(ℓ/g)/2π"
         ],
-        "explanation": "The small-angle restoring torque produces angular frequency √(g/ℓ)."
+        "explanation": "The small-angle restoring torque produces angular frequency √(g/ℓ).",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-13",
@@ -145,7 +169,9 @@
           "Only in a vacuum",
           "At every angular amplitude"
         ],
-        "explanation": "For small angles in radians, sin θ ≈ θ, making the restoring torque linear."
+        "explanation": "For small angles in radians, sin θ ≈ θ, making the restoring torque linear.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-14",
@@ -156,7 +182,9 @@
           "Its mass",
           "Its spring constant"
         ],
-        "explanation": "Initial displacement and velocity determine the initial phase."
+        "explanation": "Initial displacement and velocity determine the initial phase.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-15",
@@ -167,29 +195,35 @@
           "π radians",
           "2π radians"
         ],
-        "explanation": "Displacement and velocity follow cosine and negative sine, a quarter-cycle apart."
+        "explanation": "Displacement and velocity follow cosine and negative sine, a quarter-cycle apart.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-16",
         "question": "What is the effect of damping on an unforced oscillator?",
         "answer": "Mechanical energy decreases with time",
         "distractors": [
-          "Mechanical energy increases forever",
-          "Its amplitude must stay constant",
-          "Its restoring force vanishes"
+          "Mechanical energy stays constant while kinetic and potential energy exchange",
+          "The natural frequency necessarily increases with time",
+          "Amplitude grows because the restoring force supplies net energy"
         ],
-        "explanation": "Dissipative forces convert mechanical energy into other forms, usually heat."
+        "explanation": "Dissipative forces convert mechanical energy into other forms, usually heat.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "1-17",
-        "question": "For A(t) = A₀e^(−t/τ), what is the amplitude after time τ?",
-        "answer": "A₀/e",
+        "question": "A 0.50 kg mass oscillates with angular frequency 20 rad/s and amplitude 0.050 m. What is its total energy?",
+        "answer": "0.250 J",
         "distractors": [
-          "A₀/2",
-          "Zero",
-          "eA₀"
+          "0.0250 J",
+          "0.500 J",
+          "5.00 J"
         ],
-        "explanation": "Substitute t = τ into the exponential envelope."
+        "explanation": "E = ½mω²A² = ½ × 0.50 × 20² × 0.050² = 0.250 J. Both angular frequency and amplitude must be squared.",
+        "id": "1-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "1-18",
@@ -200,7 +234,9 @@
           "Motion only at zero frequency",
           "A response independent of frequency"
         ],
-        "explanation": "Near resonance, repeated driving transfers energy efficiently into the oscillation."
+        "explanation": "Near resonance, repeated driving transfers energy efficiently into the oscillation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "1-19",
@@ -211,18 +247,22 @@
           "No restoring force",
           "A smaller natural frequency in all systems"
         ],
-        "explanation": "High-Q oscillators lose a smaller fraction of their stored energy each cycle."
+        "explanation": "High-Q oscillators lose a smaller fraction of their stored energy each cycle.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "1-20",
-        "question": "Equal-amplitude perpendicular oscillations have the same frequency and phase difference π/2. What path results?",
-        "answer": "A circle",
+        "question": "A physical pendulum's moment of inertia becomes four times larger while its mass and pivot-to-centre distance stay fixed. What happens to its small-oscillation period?",
+        "answer": "It doubles",
         "distractors": [
-          "A straight line",
-          "A parabola",
-          "A hyperbola"
+          "It increases fourfold",
+          "It halves",
+          "It stays unchanged"
         ],
-        "explanation": "For x = A cos ωt and y = A sin ωt, x² + y² = A²."
+        "explanation": "T = 2π√(I/(mgd)). With m and d fixed, T is proportional to √I, so multiplying I by 4 multiplies T by 2.",
+        "id": "1-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -240,7 +280,9 @@
           "Only electric charge",
           "Only rest mass"
         ],
-        "explanation": "Medium particles generally oscillate locally while energy propagates."
+        "explanation": "Medium particles generally oscillate locally while energy propagates.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-2",
@@ -251,7 +293,9 @@
           "An X-ray",
           "A radio wave in vacuum"
         ],
-        "explanation": "Sound is mechanical and needs interacting particles to propagate."
+        "explanation": "Sound is mechanical and needs interacting particles to propagate.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-3",
@@ -262,7 +306,9 @@
           "Only in circles",
           "Without any displacement"
         ],
-        "explanation": "Transverse describes displacement perpendicular to the direction of travel."
+        "explanation": "Transverse describes displacement perpendicular to the direction of travel.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-4",
@@ -273,7 +319,9 @@
           "Only vertically",
           "Only along circular paths"
         ],
-        "explanation": "Compressions and rarefactions arise from back-and-forth motion along the propagation direction."
+        "explanation": "Compressions and rarefactions arise from back-and-forth motion along the propagation direction.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-5",
@@ -284,7 +332,9 @@
           "v = λ/f",
           "v = f + λ"
         ],
-        "explanation": "A crest travels one wavelength during one period: v = λ/T = fλ."
+        "explanation": "A crest travels one wavelength during one period: v = λ/T = fλ.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-6",
@@ -295,18 +345,22 @@
           "52 m/s",
           "0.04 m/s"
         ],
-        "explanation": "Use v = fλ = 50 × 2 = 100 m/s."
+        "explanation": "Use v = fλ = 50 × 2 = 100 m/s.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "2-7",
-        "question": "What is the wave number k?",
-        "answer": "2π/λ",
+        "question": "A sinusoidal wave has wavelength 0.50 m. What is its wave number?",
+        "answer": "4π rad/m",
         "distractors": [
-          "2πλ",
-          "λ/2π",
-          "1/f"
+          "π rad/m",
+          "2π rad/m",
+          "0.50π rad/m"
         ],
-        "explanation": "The phase changes by 2π radians over a distance of one wavelength."
+        "explanation": "k = 2π/λ = 2π/0.50 = 4π rad/m. Wave number is not frequency; its units are inverse length.",
+        "id": "2-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "2-8",
@@ -317,7 +371,9 @@
           "y = A cos(ωt) only",
           "y = A cos(kx) only"
         ],
-        "explanation": "Constant phase kx − ωt = constant moves toward increasing x as time increases."
+        "explanation": "Constant phase kx − ωt = constant moves toward increasing x as time increases.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-9",
@@ -328,7 +384,9 @@
           "Fμ",
           "F/μ²"
         ],
-        "explanation": "F is tension and μ is mass per unit length; v = √(F/μ)."
+        "explanation": "F is tension and μ is mass per unit length; v = √(F/μ).",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-10",
@@ -339,18 +397,22 @@
           "It halves",
           "It is unchanged"
         ],
-        "explanation": "Speed is proportional to √F."
+        "explanation": "Speed is proportional to √F.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "2-11",
-        "question": "How does average power in a sinusoidal string wave depend on amplitude?",
-        "answer": "It is proportional to A²",
+        "question": "For the same string and frequency, a sinusoidal wave's amplitude triples. How does its average power change?",
+        "answer": "It becomes nine times larger",
         "distractors": [
-          "It is proportional to A",
-          "It is inversely proportional to A",
-          "It does not depend on A"
+          "It becomes three times larger",
+          "It becomes six times larger",
+          "It stays unchanged"
         ],
-        "explanation": "For fixed μ, v and ω, average power is μvω²A²/2."
+        "explanation": "At fixed string properties and frequency, average power is proportional to A². Tripling A therefore multiplies power by 3² = 9.",
+        "id": "2-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "2-12",
@@ -361,18 +423,22 @@
           "Force per unit length",
           "Frequency per unit area"
         ],
-        "explanation": "Intensity measures the rate of energy transfer through unit area, in W/m²."
+        "explanation": "Intensity measures the rate of energy transfer through unit area, in W/m².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "2-13",
-        "question": "For an isotropic point source without absorption, how does intensity depend on distance r?",
-        "answer": "I ∝ 1/r²",
+        "question": "A point source emits isotropically without absorption. An observer moves from 2 m to 6 m away. What is the new intensity relative to the old one?",
+        "answer": "1/9",
         "distractors": [
-          "I ∝ r²",
-          "I ∝ 1/r",
-          "I is independent of r"
+          "1/3",
+          "1/6",
+          "1/36"
         ],
-        "explanation": "The same power spreads over sphere area 4πr²."
+        "explanation": "Intensity is proportional to 1/r². I₂/I₁ = (r₁/r₂)² = (2/6)² = 1/9.",
+        "id": "2-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "2-14",
@@ -383,7 +449,9 @@
           "It disappears without reflection",
           "It doubles its speed"
         ],
-        "explanation": "The fixed boundary requires zero displacement, producing a phase reversal."
+        "explanation": "The fixed boundary requires zero displacement, producing a phase reversal.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-15",
@@ -394,7 +462,9 @@
           "With zero wavelength",
           "As an electromagnetic wave"
         ],
-        "explanation": "A free end can move, so the reflected displacement pulse retains its orientation."
+        "explanation": "A free end can move, so the reflected displacement pulse retains its orientation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-16",
@@ -405,7 +475,9 @@
           "It becomes zero",
           "It always stays equal to the emitted frequency"
         ],
-        "explanation": "Approaching motion reduces the spacing between arriving wavefronts."
+        "explanation": "Approaching motion reduces the spacing between arriving wavefronts.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-17",
@@ -416,7 +488,9 @@
           "E parallel to B, both perpendicular to travel",
           "E parallel to travel, B perpendicular"
         ],
-        "explanation": "Electromagnetic waves are transverse; the propagation direction follows E × B."
+        "explanation": "Electromagnetic waves are transverse; the propagation direction follows E × B.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-18",
@@ -427,7 +501,9 @@
           "c²",
           "1"
         ],
-        "explanation": "The electric- and magnetic-field magnitudes satisfy E = cB."
+        "explanation": "The electric- and magnetic-field magnitudes satisfy E = cB.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "2-19",
@@ -438,18 +514,22 @@
           "Magnetic monopole density",
           "Mechanical displacement"
         ],
-        "explanation": "S = E × B/μ₀ gives the energy-flow direction and power per area in vacuum."
+        "explanation": "S = E × B/μ₀ gives the energy-flow direction and power per area in vacuum.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "2-20",
-        "question": "For normally incident light of intensity I, what pressure acts on a perfect reflector?",
-        "answer": "2I/c",
+        "question": "Light of intensity 300 W/m² strikes a perfect reflector normally. Using c = 3.0 × 10⁸ m/s, what radiation pressure results?",
+        "answer": "2.0 × 10⁻⁶ Pa",
         "distractors": [
-          "I/c",
-          "Ic",
-          "I/(2c)"
+          "1.0 × 10⁻⁶ Pa",
+          "9.0 × 10¹⁰ Pa",
+          "2.0 × 10⁻⁸ Pa"
         ],
-        "explanation": "Reflection reverses photon momentum, doubling the transfer compared with complete absorption."
+        "explanation": "For normal incidence on a perfect reflector, pressure is 2I/c = 600/(3.0 × 10⁸) = 2.0 × 10⁻⁶ Pa. An ideal absorber would give I/c.",
+        "id": "2-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -467,7 +547,9 @@
           "180°",
           "45°"
         ],
-        "explanation": "Ohm's law v = iR makes current and voltage rise and fall together."
+        "explanation": "Ohm's law v = iR makes current and voltage rise and fall together.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-2",
@@ -478,7 +560,9 @@
           "Iᵣₘₛ = √2 Iₘₐₓ",
           "Iᵣₘₛ = 2Iₘₐₓ"
         ],
-        "explanation": "The mean of sin² over a full cycle is 1/2; take the square root."
+        "explanation": "The mean of sin² over a full cycle is 1/2; take the square root.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-3",
@@ -489,7 +573,9 @@
           "141.4 V",
           "100 V"
         ],
-        "explanation": "Vᵣₘₛ = 100/√2 ≈ 70.7 V."
+        "explanation": "Vᵣₘₛ = 100/√2 ≈ 70.7 V.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-4",
@@ -500,7 +586,9 @@
           "Its RMS value",
           "Half its RMS value"
         ],
-        "explanation": "Positive and negative halves cancel; this differs from RMS current."
+        "explanation": "Positive and negative halves cancel; this differs from RMS current.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-5",
@@ -511,7 +599,9 @@
           "Is in phase",
           "Lags by 180°"
         ],
-        "explanation": "With v = L di/dt, sinusoidal voltage leads the resulting current by a quarter-cycle."
+        "explanation": "With v = L di/dt, sinusoidal voltage leads the resulting current by a quarter-cycle.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-6",
@@ -522,7 +612,9 @@
           "Is in phase",
           "Leads by 180°"
         ],
-        "explanation": "The relation i = C dv/dt makes current lead capacitor voltage by a quarter-cycle."
+        "explanation": "The relation i = C dv/dt makes current lead capacitor voltage by a quarter-cycle.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-7",
@@ -533,7 +625,9 @@
           "Xᴸ = ω/L",
           "Xᴸ = L/ω"
         ],
-        "explanation": "Inductive reactance rises linearly with angular frequency and inductance."
+        "explanation": "Inductive reactance rises linearly with angular frequency and inductance.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-8",
@@ -544,7 +638,9 @@
           "Xᶜ = C/ω",
           "Xᶜ = ω/C"
         ],
-        "explanation": "A capacitor opposes low-frequency current more strongly than high-frequency current."
+        "explanation": "A capacitor opposes low-frequency current more strongly than high-frequency current.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-9",
@@ -555,7 +651,9 @@
           "It becomes four times larger",
           "It stays constant"
         ],
-        "explanation": "Xᴸ = 2πfL is proportional to frequency."
+        "explanation": "Xᴸ = 2πfL is proportional to frequency.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-10",
@@ -566,7 +664,9 @@
           "It becomes four times larger",
           "It stays constant"
         ],
-        "explanation": "Xᶜ = 1/(2πfC) is inversely proportional to frequency."
+        "explanation": "Xᶜ = 1/(2πfC) is inversely proportional to frequency.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-11",
@@ -577,18 +677,22 @@
           "√[R² + (Xᴸ + Xᶜ)²]",
           "R² + Xᴸ − Xᶜ"
         ],
-        "explanation": "Resistive and net reactive voltage components are perpendicular in the phasor diagram."
+        "explanation": "Resistive and net reactive voltage components are perpendicular in the phasor diagram.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "3-12",
-        "question": "What is the SI unit of impedance?",
-        "answer": "Ohm",
+        "question": "An ideal inductor has L = 0.20 H and is driven at 50 Hz. What is its reactance?",
+        "answer": "62.8 Ω",
         "distractors": [
-          "Henry",
-          "Farad",
-          "Watt"
+          "10.0 Ω",
+          "15.9 Ω",
+          "31.4 Ω"
         ],
-        "explanation": "Impedance relates voltage to current and has unit V/A = Ω."
+        "explanation": "Xᴸ = ωL = 2πfL = 2π × 50 × 0.20 = 62.8 Ω. Use angular frequency, not f alone.",
+        "id": "3-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "3-13",
@@ -599,7 +703,9 @@
           "Xᴸ = 0 and Xᶜ = 0",
           "Xᴸ = R + Xᶜ"
         ],
-        "explanation": "Inductive and capacitive reactances cancel, leaving impedance R."
+        "explanation": "Inductive and capacitive reactances cancel, leaving impedance R.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-14",
@@ -610,18 +716,22 @@
           "L/C",
           "R/L"
         ],
-        "explanation": "Set ωL = 1/(ωC), giving ω²LC = 1."
+        "explanation": "Set ωL = 1/(ωC), giving ω²LC = 1.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "3-15",
-        "question": "At series resonance with R > 0, what is the impedance magnitude?",
-        "answer": "R",
+        "question": "A series RLC circuit is at resonance, with R = 30 Ω and source Vᵣₘₛ = 120 V. What is Iᵣₘₛ?",
+        "answer": "4.0 A",
         "distractors": [
-          "Zero",
-          "Xᴸ + Xᶜ",
-          "Infinite"
+          "2.0 A",
+          "2.83 A",
+          "5.66 A"
         ],
-        "explanation": "The net reactance vanishes, but the resistance remains."
+        "explanation": "At series resonance Xᴸ = Xᶜ, so Z = R = 30 Ω. The RMS current is 120/30 = 4.0 A; no additional √2 conversion is needed.",
+        "id": "3-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "3-16",
@@ -632,7 +742,9 @@
           "Minimum",
           "Independent of R"
         ],
-        "explanation": "Iᵣₘₛ = Vᵣₘₛ/Z is largest when Z reaches its minimum R."
+        "explanation": "Iᵣₘₛ = Vᵣₘₛ/Z is largest when Z reaches its minimum R.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-17",
@@ -643,7 +755,9 @@
           "VₘₐₓIₘₐₓ",
           "Vᵣₘₛ/Iᵣₘₛ"
         ],
-        "explanation": "Only the in-phase component of current contributes to net energy consumption."
+        "explanation": "Only the in-phase component of current contributes to net energy consumption.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "3-18",
@@ -654,29 +768,35 @@
           "Iᵣₘₛ²L",
           "Its peak stored energy"
         ],
-        "explanation": "An ideal inductor stores and returns energy without net dissipation."
+        "explanation": "An ideal inductor stores and returns energy without net dissipation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "3-19",
-        "question": "A series circuit has R = 3 Ω and net reactance 4 Ω. What is Z?",
-        "answer": "5 Ω",
+        "question": "A series circuit has R = 30 Ω and net reactance Xᴸ − Xᶜ = 40 Ω. What is the impedance magnitude?",
+        "answer": "50 Ω",
         "distractors": [
-          "7 Ω",
-          "1 Ω",
-          "25 Ω"
+          "70 Ω",
+          "10 Ω",
+          "35 Ω"
         ],
-        "explanation": "Z = √(3² + 4²) = 5 Ω."
+        "explanation": "Z = √(R² + (Xᴸ − Xᶜ)²) = √(30² + 40²) = 50 Ω. Resistance and reactance are perpendicular phasor components.",
+        "id": "3-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
-        "id": "3-20",
-        "question": "What does the power factor equal in a series RLC circuit?",
-        "answer": "cos φ = R/Z",
+        "question": "A series AC circuit has R = 30 Ω and Z = 50 Ω. With Vᵣₘₛ = 100 V, what average real power is consumed?",
+        "answer": "120 W",
         "distractors": [
-          "cos φ = Z/R",
-          "cos φ = Xᴸ/Xᶜ",
-          "cos φ = RZ"
+          "200 W",
+          "60 W",
+          "333 W"
         ],
-        "explanation": "The resistive voltage component is IR, while source voltage magnitude is IZ."
+        "explanation": "Iᵣₘₛ = V/Z = 2 A and cosφ = R/Z = 0.60. P = VI cosφ = 100 × 2 × 0.60 = 120 W, also I²R.",
+        "id": "3-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -694,7 +814,9 @@
           "Only for X-rays",
           "Only inside glass"
         ],
-        "explanation": "Diffraction is relatively small when the wavelength is much smaller than the geometric dimensions."
+        "explanation": "Diffraction is relatively small when the wavelength is much smaller than the geometric dimensions.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-2",
@@ -705,7 +827,9 @@
           "From the reflected ray only",
           "From the optical axis in every situation"
         ],
-        "explanation": "Both incidence and reflection angles are measured relative to the local normal."
+        "explanation": "Both incidence and reflection angles are measured relative to the local normal.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-3",
@@ -716,7 +840,9 @@
           "θᵣ = θᵢ/2",
           "θᵣ + θᵢ = 90°"
         ],
-        "explanation": "The reflected ray makes the same angle with the normal as the incident ray."
+        "explanation": "The reflected ray makes the same angle with the normal as the incident ray.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-4",
@@ -727,7 +853,9 @@
           "cv",
           "c + v"
         ],
-        "explanation": "n compares vacuum light speed c with phase speed v in the medium."
+        "explanation": "n compares vacuum light speed c with phase speed v in the medium.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-5",
@@ -738,7 +866,9 @@
           "n₁θ₂ = n₂θ₁ for all angles",
           "n₁ + n₂ = sin θ₁"
         ],
-        "explanation": "Snell's law relates incidence and refraction angles measured from the normal."
+        "explanation": "Snell's law relates incidence and refraction angles measured from the normal.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-6",
@@ -749,7 +879,9 @@
           "Always through 90°",
           "Without any change in direction"
         ],
-        "explanation": "Increasing n reduces sin θ according to Snell's law."
+        "explanation": "Increasing n reduces sin θ according to Snell's law.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-7",
@@ -760,18 +892,22 @@
           "Wavelength",
           "Direction in every case"
         ],
-        "explanation": "The oscillation frequency is set by the source; speed and wavelength can change."
+        "explanation": "The oscillation frequency is set by the source; speed and wavelength can change.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "4-8",
-        "question": "Light travels in glass with n = 1.5. What is its speed?",
-        "answer": "2.0 × 10⁸ m/s",
+        "question": "Light passes from air into glass with refractive index 1.5. Which statement is correct?",
+        "answer": "Its frequency stays fixed and its wavelength decreases",
         "distractors": [
-          "4.5 × 10⁸ m/s",
-          "3.0 × 10⁸ m/s",
-          "1.5 × 10⁸ m/s"
+          "Its wavelength stays fixed and its frequency decreases",
+          "Its frequency and wavelength both decrease",
+          "Its frequency increases while its speed stays fixed"
         ],
-        "explanation": "v = c/n ≈ 3.0 × 10⁸/1.5."
+        "explanation": "At a stationary interface, frequency is continuous. Since speed decreases to c/n and λ = v/f, wavelength decreases by the same factor as speed.",
+        "id": "4-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "4-9",
@@ -782,7 +918,9 @@
           "Normal incidence into glass",
           "Any reflection from metal"
         ],
-        "explanation": "A refracted propagating ray is impossible above the critical angle when n₁ > n₂."
+        "explanation": "A refracted propagating ray is impossible above the critical angle when n₁ > n₂.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-10",
@@ -793,18 +931,22 @@
           "tan θᶜ = n₁/n₂",
           "cos θᶜ = n₂/n₁"
         ],
-        "explanation": "At the critical angle the refracted ray is at 90° to the normal."
+        "explanation": "At the critical angle the refracted ray is at 90° to the normal.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "4-11",
-        "question": "What principle guides light along a step-index optical fibre?",
-        "answer": "Total internal reflection",
+        "question": "Light travels from glass of index 1.50 into air of index 1.00. What is the critical angle?",
+        "answer": "About 41.8°",
         "distractors": [
-          "Radioactive decay",
-          "Photoelectric emission",
-          "Nuclear resonance"
+          "About 56.3°",
+          "About 30.0°",
+          "About 48.2°"
         ],
-        "explanation": "A higher-index core and lower-index cladding can confine suitable rays by total internal reflection."
+        "explanation": "sinθc = n₂/n₁ = 1/1.5, giving θc ≈ 41.8°. The angle 56.3° is the air-to-glass Brewster angle, not this critical angle.",
+        "id": "4-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "4-12",
@@ -815,7 +957,9 @@
           "Light loses all energy in glass",
           "All colours always travel equally fast in matter"
         ],
-        "explanation": "Different wavelengths can refract through different angles, separating colours."
+        "explanation": "Different wavelengths can refract through different angles, separating colours.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-13",
@@ -826,29 +970,35 @@
           "Only particles can produce light",
           "Wave speed is independent of medium"
         ],
-        "explanation": "The next wavefront is the envelope of secondary wavelets."
+        "explanation": "The next wavefront is the envelope of secondary wavelets.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "4-14",
-        "question": "What does Fermat's principle describe?",
-        "answer": "The optical travel time is stationary along the actual path",
+        "question": "A diverging thin lens has f = −24 cm and a real object at dₒ = 12 cm. Which image is predicted?",
+        "answer": "dᵢ = −8 cm; upright and diminished",
         "distractors": [
-          "The geometric distance is always greatest",
-          "All rays have identical wavelengths",
-          "Only straight paths are possible"
+          "dᵢ = +8 cm; inverted and diminished",
+          "dᵢ = −24 cm; upright and enlarged",
+          "dᵢ = +24 cm; inverted and enlarged"
         ],
-        "explanation": "Stationary travel time leads to the laws of reflection and refraction."
+        "explanation": "1/dᵢ = 1/f − 1/dₒ = −1/24 − 1/12 = −1/8. Thus dᵢ = −8 cm and M = +2/3: virtual, upright and diminished.",
+        "id": "4-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
-        "id": "4-15",
-        "question": "What is the focal length of a paraxial concave spherical mirror of radius R?",
-        "answer": "R/2",
+        "question": "A concave spherical mirror has radius of curvature 60 cm. For paraxial rays, what is its focal length?",
+        "answer": "30 cm",
         "distractors": [
-          "R",
-          "2R",
-          "R/4"
+          "60 cm",
+          "120 cm",
+          "15 cm"
         ],
-        "explanation": "Parallel paraxial rays meet halfway between the mirror vertex and its centre of curvature."
+        "explanation": "For a spherical mirror in the paraxial approximation, f = R/2 = 30 cm. A concave mirror has positive focal length in the real-is-positive convention.",
+        "id": "4-24",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "4-16",
@@ -859,7 +1009,9 @@
           "Real, upright and equal-sized",
           "Virtual, inverted and enlarged"
         ],
-        "explanation": "Reflected rays diverge; their backward extensions meet behind the convex mirror."
+        "explanation": "Reflected rays diverge; their backward extensions meet behind the convex mirror.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-17",
@@ -870,7 +1022,9 @@
           "Real, inverted and enlarged",
           "Virtual, inverted and reduced"
         ],
-        "explanation": "The emerging rays diverge and appear to originate from an enlarged image on the object side."
+        "explanation": "The emerging rays diverge and appear to originate from an enlarged image on the object side.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-18",
@@ -881,7 +1035,9 @@
           "Real, upright and reduced",
           "Virtual, inverted and enlarged"
         ],
-        "explanation": "A diverging lens makes rays spread; their backward extensions form a reduced virtual image."
+        "explanation": "A diverging lens makes rays spread; their backward extensions form a reduced virtual image.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-19",
@@ -892,7 +1048,9 @@
           "30 cm",
           "−15 cm"
         ],
-        "explanation": "Using 1/f = 1/p + 1/q gives 1/q = 1/10 − 1/30 = 1/15 cm⁻¹."
+        "explanation": "Using 1/f = 1/p + 1/q gives 1/q = 1/10 − 1/30 = 1/15 cm⁻¹.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "4-20",
@@ -903,7 +1061,9 @@
           "M = p + q",
           "M = fq"
         ],
-        "explanation": "The distance ratio gives image scale; the minus sign indicates inversion for a real image."
+        "explanation": "The distance ratio gives image scale; the minus sign indicates inversion for a real image.",
+        "skill": "core concept",
+        "priority": "core"
       }
     ]
   },
@@ -921,7 +1081,9 @@
           "Different frequencies in every case",
           "Zero amplitude in both waves"
         ],
-        "explanation": "In-phase contributions reinforce each other."
+        "explanation": "In-phase contributions reinforce each other.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-2",
@@ -932,7 +1094,9 @@
           "Δ = 2mλ only",
           "Δ = 0"
         ],
-        "explanation": "An odd half-wavelength path difference produces a phase difference of an odd multiple of π."
+        "explanation": "An odd half-wavelength path difference produces a phase difference of an odd multiple of π.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-3",
@@ -943,18 +1107,22 @@
           "Opposite propagation directions only",
           "Absence of frequency"
         ],
-        "explanation": "A stable phase relation keeps interference fringes from washing out over time."
+        "explanation": "A stable phase relation keeps interference fringes from washing out over time.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "5-4",
-        "question": "Why can two slits illuminated by one monochromatic source act coherently?",
-        "answer": "Both are driven by the same incident wave",
+        "question": "In a two-slit experiment, one slit is covered while the other remains open. What happens?",
+        "answer": "The two-slit interference fringes disappear; single-slit diffraction can remain",
         "distractors": [
-          "Each slit creates a different random frequency",
-          "The slits absorb all light",
-          "The screen sets their phases independently"
+          "All light on the screen disappears",
+          "The fringe spacing doubles with the same interference pattern",
+          "The two-slit fringes remain unchanged"
         ],
-        "explanation": "Splitting the same wave produces a stable relative phase between the slit outputs."
+        "explanation": "Two-slit interference needs two coherent contributions. One open slit still transmits light and produces its own diffraction pattern.",
+        "id": "5-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "5-5",
@@ -965,7 +1133,9 @@
           "a sin θ = 0 only",
           "d cos θ = mλ"
         ],
-        "explanation": "The path difference between slit waves must be an integer number of wavelengths."
+        "explanation": "The path difference between slit waves must be an integer number of wavelengths.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-6",
@@ -976,7 +1146,9 @@
           "Δy = λd/L",
           "Δy = L/(λd)"
         ],
-        "explanation": "Adjacent bright orders differ by one wavelength in path difference."
+        "explanation": "Adjacent bright orders differ by one wavelength in path difference.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-7",
@@ -987,7 +1159,9 @@
           "It increases fourfold",
           "It stays constant"
         ],
-        "explanation": "Fringe spacing is inversely proportional to slit separation d."
+        "explanation": "Fringe spacing is inversely proportional to slit separation d.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-8",
@@ -998,18 +1172,22 @@
           "It remains constant",
           "Every fringe disappears"
         ],
-        "explanation": "Δy = λL/d grows linearly with wavelength."
+        "explanation": "Δy = λL/d grows linearly with wavelength.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "5-9",
-        "question": "For λ = 500 nm, L = 2 m and d = 0.5 mm, what is fringe spacing?",
-        "answer": "2 mm",
+        "question": "In Young's experiment λ = 600 nm, L = 2.0 m and slit separation d = 0.30 mm. What is the fringe spacing?",
+        "answer": "4.0 mm",
         "distractors": [
-          "0.2 mm",
-          "20 mm",
-          "0.02 mm"
+          "0.40 mm",
+          "2.0 mm",
+          "40 mm"
         ],
-        "explanation": "Convert to SI: Δy = (500 × 10⁻⁹)(2)/(0.5 × 10⁻³) = 0.002 m."
+        "explanation": "Δy = λL/d = (600 × 10⁻⁹ × 2)/(0.30 × 10⁻³) = 0.004 m = 4.0 mm. Convert both nm and mm to metres.",
+        "id": "5-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "5-10",
@@ -1020,18 +1198,22 @@
           "Only absorption of photons",
           "Conversion of light into sound"
         ],
-        "explanation": "Different parts of a wavefront interfere and produce spreading and intensity patterns."
+        "explanation": "Different parts of a wavefront interfere and produce spreading and intensity patterns.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-11",
         "question": "When does diffraction become especially noticeable?",
         "answer": "When aperture size is comparable to wavelength",
         "distractors": [
-          "Only when aperture size is infinite",
-          "Only in a vacuum",
-          "Only for longitudinal waves"
+          "When the aperture is much wider than the wavelength",
+          "Only when the source moves toward the aperture",
+          "Only when two separate light sources are present"
         ],
-        "explanation": "Wave effects become strong when the geometric scale is not much larger than λ."
+        "explanation": "Wave effects become strong when the geometric scale is not much larger than λ.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-12",
@@ -1042,7 +1224,9 @@
           "a sin θ = (m + 1/2)λ for every minimum",
           "a cos θ = mλ"
         ],
-        "explanation": "Contributions across a slit cancel pairwise at nonzero integer multiples of λ in total path difference."
+        "explanation": "Contributions across a slit cancel pairwise at nonzero integer multiples of λ in total path difference.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-13",
@@ -1053,7 +1237,9 @@
           "Its width is unchanged",
           "Its centre necessarily shifts sideways"
         ],
-        "explanation": "The first minima satisfy sin θ = ±λ/a, so reducing a increases their angular separation."
+        "explanation": "The first minima satisfy sin θ = ±λ/a, so reducing a increases their angular separation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-14",
@@ -1064,7 +1250,9 @@
           "Approximately La/λ",
           "Approximately λa/L"
         ],
-        "explanation": "The first minima lie at y ≈ ±Lλ/a; the width is their separation."
+        "explanation": "The first minima lie at y ≈ ±Lλ/a; the width is their separation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-15",
@@ -1075,18 +1263,22 @@
           "No interference between slit regions",
           "An aperture with zero width"
         ],
-        "explanation": "Plane-wave and far-field approximations simplify the path differences."
+        "explanation": "Plane-wave and far-field approximations simplify the path differences.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "5-16",
-        "question": "At the centre of a single-slit diffraction pattern, how do contributions combine?",
-        "answer": "They arrive in phase",
+        "question": "The slit width in a far-field single-slit experiment is halved while λ and screen distance stay fixed. What happens to the central maximum's width?",
+        "answer": "It doubles",
         "distractors": [
-          "They cancel completely",
-          "They have random frequencies",
-          "They are all π out of phase"
+          "It halves",
+          "It stays unchanged",
+          "It becomes four times larger"
         ],
-        "explanation": "At θ = 0 all parts of the slit have equal path length to the central direction."
+        "explanation": "The small-angle central width is approximately 2Lλ/a. Halving a doubles the width. This is a diffraction effect, not a change in two-slit separation.",
+        "id": "5-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "5-17",
@@ -1097,7 +1289,9 @@
           "The images have identical brightness",
           "Their wavelengths must be different"
         ],
-        "explanation": "This criterion compares the separation of diffraction patterns with their widths."
+        "explanation": "This criterion compares the separation of diffraction patterns with their widths.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "5-18",
@@ -1108,18 +1302,22 @@
           "λD",
           "2πD/λ"
         ],
-        "explanation": "The first dark ring of the Airy pattern sets θₘᵢₙ ≈ 1.22λ/D in radians."
+        "explanation": "The first dark ring of the Airy pattern sets θₘᵢₙ ≈ 1.22λ/D in radians.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "5-19",
-        "question": "How can a telescope improve its diffraction-limited angular resolution?",
-        "answer": "Increase the aperture diameter",
+        "question": "A telescope's aperture diameter doubles at fixed wavelength. How does its diffraction-limited minimum resolvable angle change?",
+        "answer": "It halves",
         "distractors": [
-          "Decrease the aperture diameter",
-          "Increase wavelength",
-          "Increase focal length without changing aperture or wavelength"
+          "It doubles",
+          "It becomes four times smaller",
+          "It stays unchanged"
         ],
-        "explanation": "A larger D reduces the smallest resolvable angle 1.22λ/D."
+        "explanation": "Rayleigh's circular-aperture limit is θmin ≈ 1.22λ/D. Doubling D halves θmin; a smaller angle means better angular resolution.",
+        "id": "5-24",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "5-20",
@@ -1130,7 +1328,9 @@
           "d cos θ = λ/2",
           "d = mλ cos θ"
         ],
-        "explanation": "Adjacent slits reinforce when their path difference is an integer wavelength."
+        "explanation": "Adjacent slits reinforce when their path difference is an integer wavelength.",
+        "skill": "core concept",
+        "priority": "core"
       }
     ]
   },
@@ -1148,7 +1348,9 @@
           "The direction of energy loss",
           "The wavelength direction"
         ],
-        "explanation": "Polarization is conventionally specified by the electric field, transverse to propagation."
+        "explanation": "Polarization is conventionally specified by the electric field, transverse to propagation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-2",
@@ -1159,18 +1361,22 @@
           "Light has no electric field",
           "Light cannot propagate in vacuum"
         ],
-        "explanation": "Only transverse oscillations have independent orientations perpendicular to propagation."
+        "explanation": "Only transverse oscillations have independent orientations perpendicular to propagation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-3",
         "question": "What characterizes unpolarized light?",
         "answer": "Its transverse electric-field direction varies randomly",
         "distractors": [
-          "Its electric field is always zero",
-          "Its electric field is parallel to propagation",
-          "Its frequency must be zero"
+          "The field direction stays fixed along one transverse axis",
+          "The two transverse components always have a fixed phase difference",
+          "It consists only of a single fixed circular polarization"
         ],
-        "explanation": "Many randomly oriented transverse oscillations produce unpolarized light."
+        "explanation": "Many randomly oriented transverse oscillations produce unpolarized light.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-4",
@@ -1181,7 +1387,9 @@
           "I₀/4",
           "Zero"
         ],
-        "explanation": "Averaging cos² θ over random input polarization directions gives 1/2."
+        "explanation": "Averaging cos² θ over random input polarization directions gives 1/2.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-5",
@@ -1192,18 +1400,22 @@
           "I = Iᵢ cos θ",
           "I = Iᵢ tan² θ"
         ],
-        "explanation": "Only the electric-field component along the analyzer axis passes; intensity is proportional to its square."
+        "explanation": "Only the electric-field component along the analyzer axis passes; intensity is proportional to its square.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "6-6",
-        "question": "Polarized intensity Iᵢ passes through an analyzer at 60°. What emerges?",
-        "answer": "Iᵢ/4",
+        "question": "An analyzer angle changes from 30° to 60° for the same linearly polarized incident beam. What is I₆₀/I₃₀?",
+        "answer": "1/3",
         "distractors": [
-          "Iᵢ/2",
-          "3Iᵢ/4",
-          "Zero"
+          "1/2",
+          "1/4",
+          "3"
         ],
-        "explanation": "cos 60° = 1/2, so cos² 60° = 1/4."
+        "explanation": "Malus's law gives I₆₀/I₃₀ = cos²60°/cos²30° = (1/4)/(3/4) = 1/3.",
+        "id": "6-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "6-7",
@@ -1214,7 +1426,9 @@
           "Half the incident light is transmitted",
           "The transmitted intensity doubles"
         ],
-        "explanation": "The second axis is at 90° to the first, so Malus's law gives zero."
+        "explanation": "The second axis is at 90° to the first, so Malus's law gives zero.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-8",
@@ -1225,18 +1439,22 @@
           "Only at 45°",
           "Only at Brewster's angle"
         ],
-        "explanation": "At θ = 0°, cos² θ = 1."
+        "explanation": "At θ = 0°, cos² θ = 1.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "6-9",
-        "question": "Unpolarized light passes through two aligned ideal polarizers. What fraction remains?",
+        "question": "Unpolarized light passes through two ideal polarizers with parallel axes. What fraction of the original intensity emerges?",
         "answer": "1/2",
         "distractors": [
-          "1",
           "1/4",
+          "1",
           "0"
         ],
-        "explanation": "The first transmits half; the aligned second transmits all of that polarized light."
+        "explanation": "The first polarizer transmits half of unpolarized intensity. The second sees polarized light aligned with its axis and transmits it without a further factor of 1/2.",
+        "id": "6-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "6-10",
@@ -1247,7 +1465,9 @@
           "1/8",
           "3/4"
         ],
-        "explanation": "The first transmits I₀/2; the second multiplies this by cos² 45° = 1/2."
+        "explanation": "The first transmits I₀/2; the second multiplies this by cos² 45° = 1/2.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-11",
@@ -1258,7 +1478,9 @@
           "tan θᴮ = n₁/n₂",
           "cos θᴮ = n₂/n₁"
         ],
-        "explanation": "At Brewster incidence, reflection and refraction geometry combined with Snell's law give this tangent ratio."
+        "explanation": "At Brewster incidence, reflection and refraction geometry combined with Snell's law give this tangent ratio.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-12",
@@ -1269,7 +1491,9 @@
           "45°",
           "180°"
         ],
-        "explanation": "The reflected and transmitted directions are perpendicular at the polarizing angle."
+        "explanation": "The reflected and transmitted directions are perpendicular at the polarizing angle.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-13",
@@ -1280,7 +1504,9 @@
           "Only parallel to the plane of incidence",
           "It must remain unpolarized"
         ],
-        "explanation": "The reflected component with electric field in the incidence plane vanishes for ideal dielectric reflection."
+        "explanation": "The reflected component with electric field in the incidence plane vanishes for ideal dielectric reflection.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-14",
@@ -1291,7 +1517,9 @@
           "About 41.8°",
           "About 90°"
         ],
-        "explanation": "θᴮ = arctan(1.5) ≈ 56.3°."
+        "explanation": "θᴮ = arctan(1.5) ≈ 56.3°.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-15",
@@ -1302,29 +1530,35 @@
           "Complete absorption of all light",
           "Two different source frequencies"
         ],
-        "explanation": "In a birefringent medium, different polarization modes can propagate with different phase speeds."
+        "explanation": "In a birefringent medium, different polarization modes can propagate with different phase speeds.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "6-16",
-        "question": "What are the polarization directions of ordinary and extraordinary rays in the standard double-refraction arrangement?",
-        "answer": "Mutually perpendicular",
+        "question": "Unpolarized light passes through ideal polarizers at 0°, 45° and 90°. What fraction of the original intensity emerges?",
+        "answer": "1/8",
         "distractors": [
-          "Always parallel",
-          "Both longitudinal",
-          "Random and inseparable"
+          "0",
+          "1/4",
+          "1/2"
         ],
-        "explanation": "The crystal separates the incident light into orthogonally polarized modes."
+        "explanation": "The first gives I₀/2. Each following relative angle is 45°, contributing cos²45° = 1/2. Final intensity is I₀/2 × 1/2 × 1/2 = I₀/8.",
+        "id": "6-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
-        "id": "6-17",
-        "question": "Which material in the lecture is a standard example of double refraction?",
-        "answer": "Calcite",
+        "question": "Light is incident from air on glass of refractive index 1.50. What is Brewster's angle?",
+        "answer": "About 56.3°",
         "distractors": [
-          "Vacuum",
-          "Ordinary air",
-          "An ideal isotropic liquid"
+          "About 41.8°",
+          "About 33.7°",
+          "About 90°"
         ],
-        "explanation": "Calcite is optically anisotropic and can produce distinct ordinary and extraordinary rays."
+        "explanation": "tanθB = n₂/n₁ = 1.50, so θB = arctan(1.50) ≈ 56.3°. It is measured from the normal in the incident medium.",
+        "id": "6-24",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "6-18",
@@ -1335,7 +1569,9 @@
           "I ∝ λ",
           "I ∝ 1/λ"
         ],
-        "explanation": "Small scatterers reradiate shorter wavelengths much more efficiently."
+        "explanation": "Small scatterers reradiate shorter wavelengths much more efficiently.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-19",
@@ -1346,7 +1582,9 @@
           "Red light cannot enter the atmosphere",
           "The atmosphere totally reflects blue light"
         ],
-        "explanation": "Rayleigh scattering sends blue sunlight into many viewing directions more effectively than red."
+        "explanation": "Rayleigh scattering sends blue sunlight into many viewing directions more effectively than red.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "6-20",
@@ -1357,7 +1595,9 @@
           "The Sun emits only red light at sunset",
           "Blue photons turn into red photons in every collision"
         ],
-        "explanation": "After a long path through air, direct sunlight is relatively depleted in shorter wavelengths."
+        "explanation": "After a long path through air, direct sunlight is relatively depleted in shorter wavelengths.",
+        "skill": "core concept",
+        "priority": "core"
       }
     ]
   },
@@ -1375,18 +1615,22 @@
           "An object that reflects all radiation",
           "An object that emits only visible light"
         ],
-        "explanation": "A perfect absorber is also an ideal thermal emitter at its temperature."
+        "explanation": "A perfect absorber is also an ideal thermal emitter at its temperature.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "7-2",
-        "question": "What is the emissivity of an ideal blackbody?",
-        "answer": "1",
+        "question": "A surface at 300 K is heated to 600 K, with area and emissivity fixed. How does its emitted thermal power change?",
+        "answer": "It increases by a factor of 16",
         "distractors": [
-          "0",
-          "1/2",
-          "Infinity"
+          "It doubles",
+          "It increases by a factor of 4",
+          "It increases by a factor of 8"
         ],
-        "explanation": "Emissivity is the emission relative to a blackbody and reaches unity for an ideal blackbody."
+        "explanation": "Emitted power is εσAT⁴, so the ratio is (600/300)⁴ = 16. This asks emitted power, not net heat loss to changing surroundings.",
+        "id": "7-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "7-3",
@@ -1397,7 +1641,9 @@
           "P = σT/A",
           "P = εσA/T⁴"
         ],
-        "explanation": "Thermal emission grows with area, emissivity and the fourth power of absolute temperature."
+        "explanation": "Thermal emission grows with area, emissivity and the fourth power of absolute temperature.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-4",
@@ -1408,7 +1654,9 @@
           "It increases fourfold",
           "It halves"
         ],
-        "explanation": "The temperature dependence is T⁴, giving 2⁴ = 16."
+        "explanation": "The temperature dependence is T⁴, giving 2⁴ = 16.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-5",
@@ -1419,18 +1667,22 @@
           "λₘₐₓT² = b",
           "λₘₐₓ = bT"
         ],
-        "explanation": "The wavelength of maximum spectral emission is inversely proportional to temperature."
+        "explanation": "The wavelength of maximum spectral emission is inversely proportional to temperature.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "7-6",
-        "question": "A blackbody becomes hotter. What happens to its wavelength-spectrum peak?",
-        "answer": "It shifts to shorter wavelength",
+        "question": "A blackbody's temperature doubles. What happens to the wavelength at the peak of its wavelength spectrum?",
+        "answer": "It halves",
         "distractors": [
-          "It shifts to longer wavelength",
-          "It stays fixed",
-          "It moves to zero frequency immediately"
+          "It doubles",
+          "It becomes four times smaller",
+          "It stays unchanged"
         ],
-        "explanation": "λₘₐₓ = b/T decreases when T increases."
+        "explanation": "Wien's displacement law is λpeakT = constant, so doubling T halves λpeak. The wavelength-spectrum and frequency-spectrum peak positions should not be mixed.",
+        "id": "7-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "7-7",
@@ -1441,7 +1693,9 @@
           "It assumes photons have rest mass",
           "It predicts a finite correct total power"
         ],
-        "explanation": "Its high-frequency growth leads to the ultraviolet catastrophe."
+        "explanation": "Its high-frequency growth leads to the ultraviolet catastrophe.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-8",
@@ -1452,7 +1706,9 @@
           "The speed of light depends on photon energy in vacuum",
           "Atoms absorb only sound"
         ],
-        "explanation": "Quantized exchanges E = hf yield the observed blackbody spectrum."
+        "explanation": "Quantized exchanges E = hf yield the observed blackbody spectrum.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-9",
@@ -1463,7 +1719,9 @@
           "E = f/h",
           "E = hc f²"
         ],
-        "explanation": "Photon energy is proportional to frequency, with proportionality constant h."
+        "explanation": "Photon energy is proportional to frequency, with proportionality constant h.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-10",
@@ -1474,7 +1732,9 @@
           "p = λ/h",
           "p = hcλ"
         ],
-        "explanation": "Using E = hc/λ and p = E/c gives h/λ."
+        "explanation": "Using E = hc/λ and p = E/c gives h/λ.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-11",
@@ -1485,7 +1745,9 @@
           "Light emission by accelerating protons only",
           "Reflection with no energy exchange"
         ],
-        "explanation": "A photon can transfer enough energy to release an electron from a material."
+        "explanation": "A photon can transfer enough energy to release an electron from a material.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-12",
@@ -1496,7 +1758,9 @@
           "The electric current through the metal",
           "The speed of the emitted electron"
         ],
-        "explanation": "An electron must overcome this energy requirement before emerging."
+        "explanation": "An electron must overcome this energy requirement before emerging.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-13",
@@ -1507,7 +1771,9 @@
           "Kₘₐₓ = W − hf",
           "Kₘₐₓ = hW/f"
         ],
-        "explanation": "Photon energy supplies the work function and any remaining energy becomes kinetic energy."
+        "explanation": "Photon energy supplies the work function and any remaining energy becomes kinetic energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-14",
@@ -1518,7 +1784,9 @@
           "f₀ = Wh",
           "f₀ = cW"
         ],
-        "explanation": "At threshold the emitted electron can have zero kinetic energy, so hf₀ = W."
+        "explanation": "At threshold the emitted electron can have zero kinetic energy, so hf₀ = W.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-15",
@@ -1529,7 +1797,9 @@
           "It lowers the work function to zero",
           "It increases individual photon energy"
         ],
-        "explanation": "Intensity changes photon flux, while each photon still lacks the required energy."
+        "explanation": "Intensity changes photon flux, while each photon still lacks the required energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-16",
@@ -1540,18 +1810,22 @@
           "Threshold frequency",
           "Planck's constant"
         ],
-        "explanation": "More photons per unit time can release more electrons; individual photon energy stays fixed."
+        "explanation": "More photons per unit time can release more electrons; individual photon energy stays fixed.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "7-17",
-        "question": "A photon has 5 eV energy and the work function is 2 eV. What is Kₘₐₓ?",
-        "answer": "3 eV",
+        "question": "A metal has work function 2.0 eV and is illuminated by 5.0 eV photons. What is the stopping-potential magnitude?",
+        "answer": "3.0 V",
         "distractors": [
-          "7 eV",
-          "2.5 eV",
-          "10 eV"
+          "2.0 V",
+          "5.0 V",
+          "7.0 V"
         ],
-        "explanation": "Subtract the work function: 5 − 2 = 3 eV."
+        "explanation": "Kmax = Eγ − W = 3.0 eV. Since eVₛ = Kmax, the stopping-potential magnitude is 3.0 V.",
+        "id": "7-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "7-18",
@@ -1562,7 +1836,9 @@
           "eVₛ = W always",
           "Vₛ = hf without unit conversion"
         ],
-        "explanation": "The retarding electric potential removes kinetic energy eVₛ from an electron."
+        "explanation": "The retarding electric potential removes kinetic energy eVₛ from an electron.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "7-19",
@@ -1573,18 +1849,22 @@
           "Δλ = mₑc/h",
           "Δλ = h(1 + cos θ)/(mₑc)"
         ],
-        "explanation": "Conservation of photon–electron energy and momentum gives the angular wavelength shift."
+        "explanation": "Conservation of photon–electron energy and momentum gives the angular wavelength shift.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "7-20",
-        "question": "At what photon scattering angle is the Compton shift largest?",
-        "answer": "180°",
+        "question": "In Compton scattering from a free electron initially at rest, compare the wavelength shifts at 90° and 180°.",
+        "answer": "The shift at 180° is twice the shift at 90°",
         "distractors": [
-          "0°",
-          "45°",
-          "90°"
+          "The shifts are equal",
+          "The shift at 90° is twice the shift at 180°",
+          "The shift at 180° is zero"
         ],
-        "explanation": "The factor 1 − cos θ reaches its maximum value of 2 for backscattering."
+        "explanation": "Δλ = λC(1 − cosθ). At 90°, Δλ = λC; at 180°, Δλ = 2λC.",
+        "id": "7-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -1602,7 +1882,9 @@
           "Every orbit has the same energy",
           "Electrons have no charge"
         ],
-        "explanation": "Stationary states were introduced to account for atomic stability and line spectra."
+        "explanation": "Stationary states were introduced to account for atomic stability and line spectra.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-2",
@@ -1613,7 +1895,9 @@
           "L = ℏ/n",
           "L = 0 for every orbit"
         ],
-        "explanation": "Bohr imposed integer multiples of the reduced Planck constant."
+        "explanation": "Bohr imposed integer multiples of the reduced Planck constant.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-3",
@@ -1624,18 +1908,22 @@
           "ℏ = h²",
           "ℏ = h/π²"
         ],
-        "explanation": "The reduced Planck constant converts cycle frequency relations into angular-frequency relations."
+        "explanation": "The reduced Planck constant converts cycle frequency relations into angular-frequency relations.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "8-4",
-        "question": "For hydrogen in the Bohr model, how do orbit radii scale?",
-        "answer": "rₙ = a₀n²",
+        "question": "For hydrogen in the Bohr model, what is r₃/r₂?",
+        "answer": "9/4",
         "distractors": [
-          "rₙ = a₀/n²",
-          "rₙ = a₀n",
-          "rₙ = a₀/n"
+          "3/2",
+          "4/9",
+          "3"
         ],
-        "explanation": "Combining the Coulomb centripetal force with L = nℏ gives r ∝ n²."
+        "explanation": "The radius scales as n², so r₃/r₂ = 3²/2² = 9/4. This is a Bohr-model radius relation.",
+        "id": "8-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "8-5",
@@ -1646,7 +1934,9 @@
           "5.29 × 10⁻¹⁵ m",
           "5.29 × 10⁻² m"
         ],
-        "explanation": "The first hydrogen Bohr orbit has radius about 0.0529 nm."
+        "explanation": "The first hydrogen Bohr orbit has radius about 0.0529 nm.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-6",
@@ -1657,7 +1947,9 @@
           "Eₙ = 13.6n eV",
           "Eₙ = −13.6 eV/n"
         ],
-        "explanation": "The negative sign denotes a state bound relative to a separated electron and proton."
+        "explanation": "The negative sign denotes a state bound relative to a separated electron and proton.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-7",
@@ -1668,18 +1960,22 @@
           "+13.6 eV",
           "−3.4 eV"
         ],
-        "explanation": "The ground state has principal quantum number n = 1."
+        "explanation": "The ground state has principal quantum number n = 1.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "8-8",
-        "question": "What is hydrogen's energy at n = 2?",
-        "answer": "−3.4 eV",
+        "question": "Hydrogen makes a transition from n = 4 to n = 2. What is the emitted photon energy?",
+        "answer": "2.55 eV",
         "distractors": [
-          "−27.2 eV",
-          "−6.8 eV",
-          "+3.4 eV"
+          "−2.55 eV",
+          "3.40 eV",
+          "0.85 eV"
         ],
-        "explanation": "E₂ = −13.6/2² = −3.4 eV."
+        "explanation": "E₄ = −13.6/16 = −0.85 eV and E₂ = −13.6/4 = −3.40 eV. Emitted energy is Eᵢ − E𝒇 = 2.55 eV, a positive quantity.",
+        "id": "8-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "8-9",
@@ -1690,7 +1986,9 @@
           "10.2 eV",
           "27.2 eV"
         ],
-        "explanation": "Ionization raises the energy from −13.6 eV to the continuum threshold at zero."
+        "explanation": "Ionization raises the energy from −13.6 eV to the continuum threshold at zero.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-10",
@@ -1701,7 +1999,9 @@
           "The nucleus always splits",
           "The photon energy remains in a free photon unchanged"
         ],
-        "explanation": "Absorption supplies an energy equal to the difference between allowed levels."
+        "explanation": "Absorption supplies an energy equal to the difference between allowed levels.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-11",
@@ -1712,7 +2012,9 @@
           "Eᵢ + E𝒇",
           "The electron's total rest energy in every case"
         ],
-        "explanation": "The emitted photon carries the positive energy lost by the atom."
+        "explanation": "The emitted photon carries the positive energy lost by the atom.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-12",
@@ -1723,7 +2025,9 @@
           "3.4 eV",
           "17.0 eV"
         ],
-        "explanation": "Subtract E₁ = −13.6 eV from E₂ = −3.4 eV."
+        "explanation": "Subtract E₁ = −13.6 eV from E₂ = −3.4 eV.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-13",
@@ -1734,7 +2038,9 @@
           "They move farther apart without bound",
           "They all become positive bound levels"
         ],
-        "explanation": "The dependence −13.6/n² makes adjacent gaps shrink toward the ionization limit."
+        "explanation": "The dependence −13.6/n² makes adjacent gaps shrink toward the ionization limit.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-14",
@@ -1745,18 +2051,22 @@
           "Planck's constant becomes zero physically",
           "All atoms become classical at n = 1"
         ],
-        "explanation": "Classical behaviour emerges as a limiting description of quantum systems."
+        "explanation": "Classical behaviour emerges as a limiting description of quantum systems.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "8-15",
-        "question": "What orbital quantum numbers ℓ are permitted for a given n?",
-        "answer": "0, 1, …, n − 1",
+        "question": "A hydrogen atom in its ground state absorbs a 10.2 eV photon. Which final principal quantum number is reached?",
+        "answer": "n = 2",
         "distractors": [
-          "1, 2, …, n only",
-          "−n, …, +n",
-          "Only ℓ = n"
+          "n = 3",
+          "n = 4",
+          "The electron is ionized"
         ],
-        "explanation": "The orbital angular-momentum index is a nonnegative integer smaller than n."
+        "explanation": "Efinal = −13.6 + 10.2 = −3.4 eV. Since −13.6/n² = −3.4, n² = 4 and n = 2. Ionization from the ground state needs at least 13.6 eV.",
+        "id": "8-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "8-16",
@@ -1767,7 +2077,9 @@
           "nℏ for every state",
           "mℏ for every state"
         ],
-        "explanation": "The eigenvalue of L² is ℓ(ℓ + 1)ℏ²."
+        "explanation": "The eigenvalue of L² is ℓ(ℓ + 1)ℏ².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-17",
@@ -1778,7 +2090,9 @@
           "2ℓ",
           "ℓ²"
         ],
-        "explanation": "mℓ takes every integer value from −ℓ to +ℓ, inclusive."
+        "explanation": "mℓ takes every integer value from −ℓ to +ℓ, inclusive.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-18",
@@ -1789,7 +2103,9 @@
           "Δℓ = ±2 only",
           "Any Δℓ without restriction"
         ],
-        "explanation": "Electric-dipole transitions connect orbital angular momenta differing by one unit."
+        "explanation": "Electric-dipole transitions connect orbital angular momenta differing by one unit.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "8-19",
@@ -1800,18 +2116,22 @@
           "−1, 0 and +1",
           "Only +1"
         ],
-        "explanation": "An electron has intrinsic spin s = 1/2 and two projections on a chosen axis."
+        "explanation": "An electron has intrinsic spin s = 1/2 and two projections on a chosen axis.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "8-20",
-        "question": "What is the Zeeman effect?",
-        "answer": "Splitting of atomic energy levels in a magnetic field",
+        "question": "For principal quantum number n = 4, how many spatial orbitals are possible, before counting spin?",
+        "answer": "16",
         "distractors": [
-          "Ionization caused solely by gravity",
-          "Splitting a nucleus into fragments",
-          "Elimination of electron spin"
+          "4",
+          "8",
+          "32"
         ],
-        "explanation": "Magnetic interactions shift states with different magnetic moments by different amounts."
+        "explanation": "A shell has n² spatial orbitals: 4² = 16. Counting two spin states per orbital gives a maximum of 32 electrons, not 32 spatial orbitals.",
+        "id": "8-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -1829,7 +2149,9 @@
           "λ = p/h",
           "λ = mc/h"
         ],
-        "explanation": "The de Broglie relation associates wavelength with momentum."
+        "explanation": "The de Broglie relation associates wavelength with momentum.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-2",
@@ -1840,18 +2162,22 @@
           "It becomes four times larger",
           "It remains constant"
         ],
-        "explanation": "Wavelength and momentum are inversely proportional."
+        "explanation": "Wavelength and momentum are inversely proportional.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "9-3",
-        "question": "For a nonrelativistic particle, which wavelength expression is valid?",
-        "answer": "λ = h/(mv)",
+        "question": "A nonrelativistic electron's kinetic energy rises from 200 eV to 800 eV. How does its de Broglie wavelength change?",
+        "answer": "It halves",
         "distractors": [
-          "λ = hmv",
-          "λ = mv/h",
-          "λ = hc/v"
+          "It becomes one quarter as large",
+          "It doubles",
+          "It stays unchanged"
         ],
-        "explanation": "At speeds much smaller than c, momentum is approximately mv."
+        "explanation": "λ = h/√(2mK), so λ is proportional to K^(−1/2). A fourfold energy increase halves wavelength.",
+        "id": "9-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "9-4",
@@ -1862,18 +2188,22 @@
           "Δx/Δpₓ ≥ ℏ/2",
           "ΔxΔpₓ ≥ h²"
         ],
-        "explanation": "Position and momentum spreads in the same direction cannot both be arbitrarily small."
+        "explanation": "Position and momentum spreads in the same direction cannot both be arbitrarily small.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "9-5",
-        "question": "If Δx is reduced, what happens to the minimum allowed Δpₓ?",
-        "answer": "It increases",
+        "question": "An electron's position uncertainty is 0.50 nm. Using ℏ = 1.055 × 10⁻³⁴ J·s, what is the minimum momentum uncertainty?",
+        "answer": "1.055 × 10⁻²⁵ kg·m/s",
         "distractors": [
-          "It decreases",
-          "It becomes exactly zero",
-          "It must stay fixed"
+          "2.11 × 10⁻²⁵ kg·m/s",
+          "1.055 × 10⁻⁴³ kg·m/s",
+          "5.28 × 10⁻²⁶ kg·m/s"
         ],
-        "explanation": "The product bound requires a larger minimum momentum spread as position is localized."
+        "explanation": "Δpmin = ℏ/(2Δx) = 1.055 × 10⁻³⁴/(2 × 0.50 × 10⁻⁹) = 1.055 × 10⁻²⁵ kg·m/s.",
+        "id": "9-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "9-6",
@@ -1884,7 +2214,9 @@
           "Yes, by using brighter light",
           "Yes, by measuring faster"
         ],
-        "explanation": "The uncertainty bound follows from quantum structure rather than ordinary instrument imperfections."
+        "explanation": "The uncertainty bound follows from quantum structure rather than ordinary instrument imperfections.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-7",
@@ -1895,7 +2227,9 @@
           "Only radioactive half-lives",
           "The speed of light in every medium"
         ],
-        "explanation": "It is the dynamical equation for the nonrelativistic quantum state."
+        "explanation": "It is the dynamical equation for the nonrelativistic quantum state.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-8",
@@ -1906,7 +2240,9 @@
           "A classical trajectory",
           "Total energy directly"
         ],
-        "explanation": "The Born interpretation gives probability density from the squared wavefunction magnitude."
+        "explanation": "The Born interpretation gives probability density from the squared wavefunction magnitude.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-9",
@@ -1917,7 +2253,9 @@
           "Energy equals 1 joule",
           "Probability density is negative somewhere"
         ],
-        "explanation": "Integrating probability density over all space gives unity."
+        "explanation": "Integrating probability density over all space gives unity.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-10",
@@ -1928,29 +2266,35 @@
           "Wave amplitude",
           "An arbitrary spatial coordinate"
         ],
-        "explanation": "The Hamiltonian acting on an energy eigenstate returns the same state multiplied by its energy."
+        "explanation": "The Hamiltonian acting on an energy eigenstate returns the same state multiplied by its energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-11",
         "question": "Why are bound-state energies often discrete?",
         "answer": "Boundary conditions restrict acceptable wavefunctions",
         "distractors": [
-          "Energy can have no units",
-          "Time must be discrete",
-          "Gravity always fixes one energy"
+          "Any wavelength fits the boundary conditions equally well",
+          "Discrete energies result solely from imperfect measuring instruments",
+          "Every bound state must have the same kinetic energy"
         ],
-        "explanation": "Only particular energies permit physically admissible normalized solutions for confining potentials."
+        "explanation": "Only particular energies permit physically admissible normalized solutions for confining potentials.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-12",
         "question": "For an infinite well from 0 to L, what happens at its walls?",
         "answer": "The wavefunction vanishes",
         "distractors": [
-          "The wavefunction becomes infinite",
-          "The probability density must equal 1",
-          "The particle speed becomes zero in every state"
+          "Only the wavefunction derivative must vanish",
+          "The probability density is constant and nonzero at the walls",
+          "The wavefunction is periodic across the two walls instead of vanishing"
         ],
-        "explanation": "An infinite potential outside requires zero wavefunction at both boundaries."
+        "explanation": "An infinite potential outside requires zero wavefunction at both boundaries.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-13",
@@ -1961,18 +2305,22 @@
           "Eₙ = n²h²/(8mL), n = 0, 1, …",
           "Eₙ = −13.6 eV/n²"
         ],
-        "explanation": "Standing-wave boundary conditions give p = nπℏ/L and E = p²/(2m)."
+        "explanation": "Standing-wave boundary conditions give p = nπℏ/L and E = p²/(2m).",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "9-14",
-        "question": "What is E₂/E₁ for a particle in a one-dimensional infinite well?",
-        "answer": "4",
+        "question": "An electron in a 1D infinite well has ground-state energy 0.376 eV. What is its first excited-state energy?",
+        "answer": "1.504 eV",
         "distractors": [
-          "2",
-          "1/2",
-          "1"
+          "0.752 eV",
+          "0.188 eV",
+          "1.128 eV"
         ],
-        "explanation": "The levels scale as n², so the ratio is 2²/1²."
+        "explanation": "In an infinite well Eₙ is proportional to n². The first excited state is n = 2, giving E₂ = 4E₁ = 1.504 eV.",
+        "id": "9-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "9-15",
@@ -1983,7 +2331,9 @@
           "It halves",
           "It increases fourfold"
         ],
-        "explanation": "At fixed n and m, energy is proportional to 1/L²."
+        "explanation": "At fixed n and m, energy is proportional to 1/L².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-16",
@@ -1994,18 +2344,22 @@
           "The particle must have electric charge",
           "Energy conservation is violated"
         ],
-        "explanation": "A localized quantum state cannot have both exact position confinement and zero momentum spread."
+        "explanation": "A localized quantum state cannot have both exact position confinement and zero momentum spread.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-17",
         "question": "How does a finite-well bound state differ from an infinite-well state?",
         "answer": "Its wavefunction can extend into the classically forbidden region",
         "distractors": [
-          "Its energy is always continuous",
-          "Its wavefunction must vanish everywhere outside the well edge immediately",
-          "It has no normalization"
+          "Its wavefunction always vanishes exactly at the finite-well boundary",
+          "It has exactly the same levels as an infinite well of the same width",
+          "All its states are unbound and have arbitrary energies"
         ],
-        "explanation": "Finite barriers allow exponentially decaying wavefunction tails outside the well."
+        "explanation": "Finite barriers allow exponentially decaying wavefunction tails outside the well.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "9-18",
@@ -2016,18 +2370,22 @@
           "A classical increase of energy above the barrier",
           "Motion requiring zero wavefunction inside the barrier"
         ],
-        "explanation": "A nonzero wavefunction can penetrate the barrier and emerge on the other side."
+        "explanation": "A nonzero wavefunction can penetrate the barrier and emerge on the other side.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "9-19",
-        "question": "For fixed barrier height and particle energy below it, increasing barrier width usually does what?",
-        "answer": "Reduces tunnelling probability",
+        "question": "A particle has energy below a finite rectangular barrier. At fixed energy and barrier height, what happens when the barrier becomes wider?",
+        "answer": "Transmission probability generally decreases",
         "distractors": [
-          "Increases tunnelling probability",
-          "Makes tunnelling exactly unity",
-          "Leaves tunnelling unchanged"
+          "Transmission probability generally increases",
+          "Transmission becomes exactly one",
+          "The particle's incident energy must increase automatically"
         ],
-        "explanation": "The wavefunction decays through the barrier; a longer forbidden region suppresses transmission."
+        "explanation": "The wavefunction decays inside the classically forbidden barrier. A larger width generally reduces the amplitude reaching the far side and hence the tunnelling probability.",
+        "id": "9-24",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "9-20",
@@ -2038,7 +2396,9 @@
           "Eₙ = −13.6 eV/n²",
           "Eₙ = nℏω with zero ground energy"
         ],
-        "explanation": "The harmonic potential produces equally spaced levels and a nonzero zero-point energy."
+        "explanation": "The harmonic potential produces equally spaced levels and a nonzero zero-point energy.",
+        "skill": "core concept",
+        "priority": "core"
       }
     ]
   },
@@ -2056,29 +2416,35 @@
           "The absence of electron magnetism",
           "Classical trajectories for all electrons"
         ],
-        "explanation": "The silver beam separated into discrete components instead of a continuous classical distribution."
+        "explanation": "The silver beam separated into discrete components instead of a continuous classical distribution.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-2",
         "question": "Why is a nonuniform magnetic field needed in Stern–Gerlach separation?",
         "answer": "A field gradient produces a force on magnetic dipoles",
         "distractors": [
-          "A uniform field necessarily ionizes every atom",
-          "Only a gradient cancels gravity",
-          "It removes spin from atoms"
+          "A uniform field gives the same spatial splitting without a gradient",
+          "A field gradient changes the atoms' principal quantum number directly",
+          "The gradient makes every magnetic-moment projection continuous"
         ],
-        "explanation": "A magnetic moment experiences a translational force when the field varies with position."
+        "explanation": "A magnetic moment experiences a translational force when the field varies with position.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "10-3",
-        "question": "How many principal beam components arise for silver's effective spin-1/2 system?",
-        "answer": "Two",
+        "question": "In a Stern–Gerlach experiment on an effective spin-1/2 beam, why are discrete beam components observed?",
+        "answer": "Only discrete spin-projection outcomes are allowed",
         "distractors": [
-          "One",
-          "Three",
-          "Four"
+          "Each atom has a different continuous classical rotation rate",
+          "The atoms are sorted only by speed",
+          "The field converts every atom into an ion"
         ],
-        "explanation": "A spin-1/2 degree of freedom has two allowed projections along a measurement axis."
+        "explanation": "A field gradient exerts different forces on quantized magnetic-moment projections. An effective spin-1/2 system gives two principal components.",
+        "id": "10-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "10-4",
@@ -2089,7 +2455,9 @@
           "Every orbital contains four electrons",
           "Electrons must have integer spin"
         ],
-        "explanation": "The restriction concerns the complete one-electron quantum state, including spin."
+        "explanation": "The restriction concerns the complete one-electron quantum state, including spin.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-5",
@@ -2100,7 +2468,9 @@
           "Four with arbitrary spins",
           "Unlimited"
         ],
-        "explanation": "The orbital specifies n, ℓ and mℓ; the two spin states remain available."
+        "explanation": "The orbital specifies n, ℓ and mℓ; the two spin states remain available.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-6",
@@ -2111,29 +2481,35 @@
           "Only photons",
           "All classical waves"
         ],
-        "explanation": "Identical half-integer-spin particles cannot occupy the same complete single-particle state."
+        "explanation": "Identical half-integer-spin particles cannot occupy the same complete single-particle state.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "10-7",
-        "question": "Which particle is a fermion?",
-        "answer": "An electron",
+        "question": "How many electrons can occupy a complete p subshell?",
+        "answer": "6",
         "distractors": [
-          "A photon",
-          "A spin-0 meson",
-          "A helium-4 atom in its ground state"
+          "2",
+          "3",
+          "10"
         ],
-        "explanation": "Electrons have spin 1/2 and follow Fermi–Dirac statistics."
+        "explanation": "For ℓ = 1, mℓ = −1, 0, +1 gives three spatial orbitals. Each holds two opposite spin projections, for six electrons.",
+        "id": "10-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
-        "id": "10-8",
-        "question": "Which particle is a boson?",
-        "answer": "A photon",
+        "question": "Two electrons occupy the same spatial orbital. Which statement follows from Pauli exclusion?",
+        "answer": "Their spin projections must be opposite",
         "distractors": [
-          "An electron",
-          "A proton",
-          "A neutron"
+          "Their principal quantum numbers must differ",
+          "Their orbital angular momenta must have different ℓ values",
+          "They must have the same spin projection"
         ],
-        "explanation": "Photons have integer spin and follow Bose–Einstein statistics."
+        "explanation": "The spatial orbital fixes n, ℓ and mℓ. To avoid identical complete states, the two electrons must have different spin projections, +1/2 and −1/2.",
+        "id": "10-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "10-9",
@@ -2144,7 +2520,9 @@
           "Only integer values",
           "Only 2"
         ],
-        "explanation": "Half-integer spin values include 1/2 and 3/2."
+        "explanation": "Half-integer spin values include 1/2 and 3/2.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-10",
@@ -2155,7 +2533,9 @@
           "Only one boson can occupy any energy level",
           "Bosons have no quantum states"
         ],
-        "explanation": "Integer-spin particles are not subject to the Pauli restriction."
+        "explanation": "Integer-spin particles are not subject to the Pauli restriction.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-11",
@@ -2166,7 +2546,9 @@
           "Place every electron in the 1s orbital",
           "Ignore electron spin"
         ],
-        "explanation": "Ground-state configurations minimize total energy while respecting the allowed occupations."
+        "explanation": "Ground-state configurations minimize total energy while respecting the allowed occupations.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-12",
@@ -2177,7 +2559,9 @@
           "1s³",
           "2p²"
         ],
-        "explanation": "The two electrons fill the 1s spatial orbital with opposite spin projections."
+        "explanation": "The two electrons fill the 1s spatial orbital with opposite spin projections.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-13",
@@ -2188,7 +2572,9 @@
           "1s¹2p²",
           "2s³"
         ],
-        "explanation": "Once 1s is full, lithium's third electron occupies the next lowest available orbital."
+        "explanation": "Once 1s is full, lithium's third electron occupies the next lowest available orbital.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-14",
@@ -2199,7 +2585,9 @@
           "Only neutrons",
           "Only electrons in every completely closed inner shell"
         ],
-        "explanation": "Outer electrons are the ones most available to interact with neighbouring atoms."
+        "explanation": "Outer electrons are the ones most available to interact with neighbouring atoms.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-15",
@@ -2210,7 +2598,9 @@
           "The nucleus necessarily decays",
           "Its energy is lower than its ground state"
         ],
-        "explanation": "Excitation raises electronic energy without necessarily ionizing the atom."
+        "explanation": "Excitation raises electronic energy without necessarily ionizing the atom.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-16",
@@ -2221,7 +2611,9 @@
           "Only translation of the laboratory",
           "Only gravitational collapse"
         ],
-        "explanation": "Molecules have quantized internal vibrational and rotational degrees of freedom."
+        "explanation": "Molecules have quantized internal vibrational and rotational degrees of freedom.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-17",
@@ -2232,18 +2624,22 @@
           "Rest-mass energy",
           "Nuclear excitation spacing"
         ],
-        "explanation": "Rotational spacings are commonly around 10⁻³ eV, below typical vibrational and electronic scales."
+        "explanation": "Rotational spacings are commonly around 10⁻³ eV, below typical vibrational and electronic scales.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-18",
         "question": "Near a stable molecular equilibrium, what potential is a useful approximation?",
         "answer": "A harmonic parabolic potential",
         "distractors": [
-          "A purely linear potential at every separation",
-          "Zero potential for all separations",
-          "An infinite attractive constant"
+          "A potential with constant nonzero slope near the minimum",
+          "A purely inverse-distance repulsion at the equilibrium minimum",
+          "A potential with a cusp and constant restoring-force magnitude"
         ],
-        "explanation": "A Taylor expansion around a smooth minimum begins with a positive quadratic term."
+        "explanation": "A Taylor expansion around a smooth minimum begins with a positive quadratic term.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "10-19",
@@ -2254,18 +2650,22 @@
           "μ = m₁ − m₂",
           "μ = √(m₁m₂)"
         ],
-        "explanation": "The relative-coordinate problem for two bodies behaves like one body of reduced mass."
+        "explanation": "The relative-coordinate problem for two bodies behaves like one body of reduced mass.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "10-20",
-        "question": "What is Bose–Einstein condensation?",
-        "answer": "Macroscopic occupation of a common quantum state by bosons",
+        "question": "For two nuclei of equal mass m, what is the reduced mass for their relative vibration?",
+        "answer": "m/2",
         "distractors": [
-          "Every fermion entering one identical spin state",
-          "Nuclear fusion at room temperature",
-          "Loss of all quantum effects"
+          "2m",
+          "m",
+          "m²/2"
         ],
-        "explanation": "At sufficiently low temperature a large fraction of suitable bosons can occupy the lowest state."
+        "explanation": "μ = m₁m₂/(m₁ + m₂). Setting both masses to m gives μ = m²/(2m) = m/2.",
+        "id": "10-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -2283,7 +2683,9 @@
           "Their electric charge",
           "Their vacuum speed"
         ],
-        "explanation": "X-rays arise chiefly from electronic processes; gamma rays arise from nuclear processes, and energies can overlap."
+        "explanation": "X-rays arise chiefly from electronic processes; gamma rays arise from nuclear processes, and energies can overlap.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-2",
@@ -2294,7 +2696,9 @@
           "The vacuum itself",
           "The cooling water"
         ],
-        "explanation": "Heating the cathode causes thermionic electron emission."
+        "explanation": "Heating the cathode causes thermionic electron emission.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-3",
@@ -2305,29 +2709,35 @@
           "It gives every photon identical energy",
           "It changes the electron charge"
         ],
-        "explanation": "An electron crossing a potential difference U gains kinetic energy eU, ignoring initial thermal energy."
+        "explanation": "An electron crossing a potential difference U gains kinetic energy eU, ignoring initial thermal energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "11-4",
-        "question": "Why does an X-ray tube use a vacuum?",
-        "answer": "To reduce electron collisions with gas molecules",
+        "question": "If X-ray tube voltage doubles while the target is unchanged, what happens to the bremsstrahlung cutoff wavelength?",
+        "answer": "It halves",
         "distractors": [
-          "To make the speed of light infinite",
-          "To eliminate the target",
-          "To stop all electrons reaching the anode"
+          "It doubles",
+          "It stays unchanged",
+          "It becomes four times smaller"
         ],
-        "explanation": "Electrons should reach the target without substantial scattering or energy loss in gas."
+        "explanation": "λmin = hc/(eU), so cutoff wavelength is inversely proportional to voltage. Characteristic line energies remain tied to the target's electronic levels.",
+        "id": "11-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "11-5",
         "question": "What happens to most electron energy deposited in a typical X-ray target?",
         "answer": "It becomes heat",
         "distractors": [
-          "It becomes characteristic X-rays with 100% efficiency",
-          "It becomes nuclear fusion energy",
-          "It vanishes"
+          "It is converted mainly into useful X-ray photons",
+          "It is stored permanently as electrostatic energy in the target",
+          "It is mainly returned to the accelerating power supply"
         ],
-        "explanation": "X-ray conversion efficiency is limited, so target cooling is needed."
+        "explanation": "X-ray conversion efficiency is limited, so target cooling is needed.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-6",
@@ -2338,7 +2748,9 @@
           "Only photon reflection from a mirror",
           "Light produced without electron energy loss"
         ],
-        "explanation": "Different electron energy losses give a continuous photon-energy spectrum."
+        "explanation": "Different electron energy losses give a continuous photon-energy spectrum.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-7",
@@ -2349,7 +2761,9 @@
           "The nucleus splitting into two fragments",
           "Changing tube current alone"
         ],
-        "explanation": "Atomic shell energy differences set the discrete photon energies."
+        "explanation": "Atomic shell energy differences set the discrete photon energies.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-8",
@@ -2360,7 +2774,9 @@
           "Eₘₐₓ = e/U",
           "Eₘₐₓ = U² in joules"
         ],
-        "explanation": "A single photon cannot receive more than the incident electron's kinetic energy."
+        "explanation": "A single photon cannot receive more than the incident electron's kinetic energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-9",
@@ -2371,29 +2787,35 @@
           "λₘᵢₙ = eU/(hc)",
           "λₘᵢₙ = hU/e"
         ],
-        "explanation": "At the cutoff, one photon takes essentially all of one accelerated electron's kinetic energy."
+        "explanation": "At the cutoff, one photon takes essentially all of one accelerated electron's kinetic energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "11-10",
-        "question": "For U = 40 kV, what is Eₘₐₓ?",
+        "question": "An X-ray tube operates at 40 kV. What is the largest possible bremsstrahlung photon energy?",
         "answer": "40 keV",
         "distractors": [
           "40 eV",
-          "4 keV",
-          "400 keV"
+          "20 keV",
+          "80 keV"
         ],
-        "explanation": "An electron accelerated through 40,000 V gains 40,000 eV."
+        "explanation": "An electron gains eU, so an electron crossing 40 kV gains 40 keV. A photon cannot acquire more than the available electron energy in this simple tube model.",
+        "id": "11-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
-        "id": "11-11",
-        "question": "Using hc = 1.240 keV·nm, what is λₘᵢₙ at 40 kV?",
+        "question": "Using hc = 1.240 keV·nm, what is the minimum wavelength for a tube at 40 kV?",
         "answer": "0.0310 nm",
         "distractors": [
           "0.310 nm",
-          "3.10 nm",
-          "31.0 nm"
+          "31.0 nm",
+          "0.0620 nm"
         ],
-        "explanation": "Divide 1.240 keV·nm by the maximum photon energy of 40 keV."
+        "explanation": "The cutoff energy is 40 keV. λmin = 1.240/40 = 0.0310 nm.",
+        "id": "11-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "11-12",
@@ -2404,7 +2826,9 @@
           "It increases fourfold",
           "It stays fixed"
         ],
-        "explanation": "The Duane–Hunt cutoff is inversely proportional to voltage."
+        "explanation": "The Duane–Hunt cutoff is inversely proportional to voltage.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-13",
@@ -2415,7 +2839,9 @@
           "Increases the cutoff wavelength",
           "Changes the target element"
         ],
-        "explanation": "More electrons arrive per second, but each has the same maximum kinetic energy."
+        "explanation": "More electrons arrive per second, but each has the same maximum kinetic energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-14",
@@ -2426,7 +2852,9 @@
           "K shell to L shell by emission",
           "L shell to M shell by emission"
         ],
-        "explanation": "Kα emission fills a K-shell vacancy from the next principal shell."
+        "explanation": "Kα emission fills a K-shell vacancy from the next principal shell.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-15",
@@ -2437,7 +2865,9 @@
           "They must be identical",
           "Both are zero"
         ],
-        "explanation": "The M-to-K transition releases more energy than the L-to-K transition."
+        "explanation": "The M-to-K transition releases more energy than the L-to-K transition.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-16",
@@ -2448,7 +2878,9 @@
           "The target must first change atomic number",
           "The tube current must be exactly zero"
         ],
-        "explanation": "Inner-shell ionization requires overcoming the K-shell electron binding energy."
+        "explanation": "Inner-shell ionization requires overcoming the K-shell electron binding energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-17",
@@ -2459,7 +2891,9 @@
           "f is inversely proportional to Z²",
           "f is set only by tube current"
         ],
-        "explanation": "Screening modifies the effective nuclear charge, giving f proportional to (Z − σ)²."
+        "explanation": "Screening modifies the effective nuclear charge, giving f proportional to (Z − σ)².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "11-18",
@@ -2470,18 +2904,22 @@
           "I = I₀μx for all x",
           "I = I₀ + x"
         ],
-        "explanation": "The transmitted intensity decreases exponentially with material thickness x."
+        "explanation": "The transmitted intensity decreases exponentially with material thickness x.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "11-19",
-        "question": "What is beam hardening by filtration?",
-        "answer": "An increase in mean beam energy after preferential removal of low-energy photons",
+        "question": "For a narrow monoenergetic X-ray beam with attenuation coefficient μ, what thickness reduces intensity to one half?",
+        "answer": "x = ln 2/μ",
         "distractors": [
-          "An increase in maximum photon energy beyond eU",
-          "Conversion of photons to protons",
-          "Creation of a new target element"
+          "x = 2/μ",
+          "x = μ ln 2",
+          "x = 1/(2μ)"
         ],
-        "explanation": "Filtering can remove more low-energy photons, changing the mean energy without raising the source cutoff."
+        "explanation": "Set I/I₀ = e^(−μx) = 1/2. Taking logarithms gives μx = ln 2, hence x = ln 2/μ.",
+        "id": "11-24",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "11-20",
@@ -2492,7 +2930,9 @@
           "nλ = 2d cos 2θ",
           "nλ = d sin 2θ"
         ],
-        "explanation": "The path difference between reflections from neighbouring planes is 2d sin θ."
+        "explanation": "The path difference between reflections from neighbouring planes is 2d sin θ.",
+        "skill": "core concept",
+        "priority": "core"
       }
     ]
   },
@@ -2510,7 +2950,9 @@
           "All electron energies become forbidden",
           "The nuclei merge into a single nucleus"
         ],
-        "explanation": "Bringing many atoms together creates a very large number of closely separated allowed states."
+        "explanation": "Bringing many atoms together creates a very large number of closely separated allowed states.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-2",
@@ -2521,18 +2963,22 @@
           "The current through a diode",
           "The full width of a crystal"
         ],
-        "explanation": "The forbidden gap separates allowed energy bands in the band model."
+        "explanation": "The forbidden gap separates allowed energy bands in the band model.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-3",
         "question": "What is the conduction band's role?",
         "answer": "It provides mobile electron states that can carry current",
         "distractors": [
-          "It binds all electrons permanently to one atom",
-          "It contains only protons",
-          "It prevents every current at every temperature"
+          "It is the range of forbidden electron energies between bands",
+          "It describes only tightly bound filled-core electron states",
+          "It gives the positive charge of the ionized donor nuclei"
         ],
-        "explanation": "Electrons in available extended conduction states can respond to an electric field."
+        "explanation": "Electrons in available extended conduction states can respond to an electric field.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-4",
@@ -2543,40 +2989,48 @@
           "No electron states",
           "Only localized nuclear levels"
         ],
-        "explanation": "Nearby accessible states let electrons change motion under an applied field."
+        "explanation": "Nearby accessible states let electrons change motion under an applied field.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "12-5",
-        "question": "How does an insulator generally differ from a semiconductor?",
-        "answer": "It has a larger gap that strongly suppresses thermal excitation",
+        "question": "What happens when an intrinsic semiconductor electron is thermally excited from the valence band into the conduction band?",
+        "answer": "One conduction electron and one valence-band hole are created",
         "distractors": [
-          "It has no electrons",
-          "It always has overlapping valence and conduction bands",
-          "It is defined only by colour"
+          "Only a hole is created",
+          "The material gains a net positive charge",
+          "One proton moves into the conduction band"
         ],
-        "explanation": "A large gap makes it much harder to populate conducting states thermally."
+        "explanation": "The promoted electron leaves an unoccupied valence state called a hole. Pair creation preserves electrical neutrality.",
+        "id": "12-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "12-6",
         "question": "What is an intrinsic semiconductor?",
         "answer": "A nominally pure semiconductor without intentional doping",
         "distractors": [
-          "A metal with infinite conductivity",
-          "A heavily donor-doped semiconductor only",
-          "A material with no valence electrons"
+          "A semiconductor intentionally doped mainly with donors",
+          "A semiconductor intentionally doped mainly with acceptors",
+          "Any semiconductor connected without an external voltage"
         ],
-        "explanation": "Intrinsic carriers arise from the semiconductor itself, rather than intentional impurities."
+        "explanation": "Intrinsic carriers arise from the semiconductor itself, rather than intentional impurities.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-7",
         "question": "In an intrinsic semiconductor at equilibrium, how are electron and hole concentrations related?",
         "answer": "n = p",
         "distractors": [
-          "n = 0 at every temperature",
-          "p = 0 at every temperature",
-          "n = 2p in every material"
+          "n > p because all mobile carriers are electrons",
+          "p > n because every hole carries more charge than an electron",
+          "n = p only when the applied voltage equals the band gap"
         ],
-        "explanation": "Each thermal excitation across the gap creates one electron and one hole."
+        "explanation": "Each thermal excitation across the gap creates one electron and one hole.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-8",
@@ -2587,7 +3041,9 @@
           "An empty physical tunnel",
           "A neutron vacancy only"
         ],
-        "explanation": "Neighbouring electrons can fill the vacancy, making the positive effective carrier move."
+        "explanation": "Neighbouring electrons can fill the vacancy, making the positive effective carrier move.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-9",
@@ -2598,18 +3054,22 @@
           "Heating until the solid melts",
           "Changing only the shape of the sample"
         ],
-        "explanation": "Donor or acceptor impurities alter the electrical properties of the semiconductor."
+        "explanation": "Donor or acceptor impurities alter the electrical properties of the semiconductor.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "12-10",
-        "question": "What does a pentavalent donor usually produce in silicon?",
-        "answer": "n-type material",
+        "question": "Silicon is doped with a small concentration of pentavalent donor atoms. Which carriers are the majority?",
+        "answer": "Electrons",
         "distractors": [
-          "p-type material",
-          "A perfect vacuum",
-          "A crystal without electrons"
+          "Holes",
+          "Protons",
+          "Equal electron and hole concentrations in general"
         ],
-        "explanation": "The donor contributes a relatively easily liberated extra electron."
+        "explanation": "A donor can supply an extra mobile electron, producing n-type material. The doped bulk remains approximately neutral because the ionized donors provide fixed positive charge.",
+        "id": "12-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "12-11",
@@ -2620,7 +3080,9 @@
           "Protons",
           "Photons"
         ],
-        "explanation": "Donor impurities increase electron concentration above hole concentration."
+        "explanation": "Donor impurities increase electron concentration above hole concentration.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-12",
@@ -2631,7 +3093,9 @@
           "Neutrons",
           "Positive silicon nuclei in motion"
         ],
-        "explanation": "Acceptor impurities create readily available valence-band vacancies."
+        "explanation": "Acceptor impurities create readily available valence-band vacancies.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-13",
@@ -2642,7 +3106,9 @@
           "The valence band",
           "Zero energy in every reference system"
         ],
-        "explanation": "Higher electron concentration moves the equilibrium chemical potential toward conduction states."
+        "explanation": "Higher electron concentration moves the equilibrium chemical potential toward conduction states.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-14",
@@ -2653,7 +3119,9 @@
           "External light removes the whole crystal",
           "A metallic wire cuts the junction"
         ],
-        "explanation": "Electrons and holes recombine near contact, exposing fixed donor and acceptor charges."
+        "explanation": "Electrons and holes recombine near contact, exposing fixed donor and acceptor charges.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-15",
@@ -2664,7 +3132,9 @@
           "Connect both sides only to the same isolated point",
           "Remove the p region"
         ],
-        "explanation": "Forward bias lowers the junction barrier and promotes carrier injection."
+        "explanation": "Forward bias lowers the junction barrier and promotes carrier injection.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-16",
@@ -2675,7 +3145,9 @@
           "Creates unlimited current",
           "Makes p and n exchange their dopants"
         ],
-        "explanation": "Reverse bias increases the barrier; a small leakage current may still flow."
+        "explanation": "Reverse bias increases the barrier; a small leakage current may still flow.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "12-17",
@@ -2686,40 +3158,48 @@
           "Keeping current perfectly sinusoidal",
           "Making every voltage exactly zero"
         ],
-        "explanation": "Diodes select current paths so the load current has a consistent direction."
+        "explanation": "Diodes select current paths so the load current has a consistent direction.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "12-18",
-        "question": "How many diodes are in a conventional full-wave bridge rectifier?",
-        "answer": "Four",
+        "question": "A full-wave bridge rectifier uses four diodes. How many normally conduct in one half-cycle?",
+        "answer": "Two",
         "distractors": [
           "One",
-          "Two",
-          "Six"
+          "Three",
+          "Four"
         ],
-        "explanation": "Four diodes route both AC half-cycles through the load in the same direction."
+        "explanation": "One diode pair conducts on one half-cycle and the other pair on the next, keeping load current in the same direction. Four is the component count, not the simultaneous conducting count.",
+        "id": "12-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "12-19",
         "question": "What does a smoothing capacitor do in a rectifier supply?",
         "answer": "Reduces output voltage ripple",
         "distractors": [
-          "Creates an infinite DC voltage",
-          "Reverses the diode polarity each cycle",
-          "Removes all load current"
+          "It raises the ripple frequency by changing the input frequency",
+          "It prevents the diodes from conducting near every voltage peak",
+          "It makes the output exactly constant for every load without regulation"
         ],
-        "explanation": "It charges near voltage peaks and supplies the load between peaks."
+        "explanation": "It charges near voltage peaks and supplies the load between peaks.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "12-20",
-        "question": "A BJT has β = 100 and Iᴮ = 20 μA in its active region. What is approximate Iᶜ?",
-        "answer": "2 mA",
+        "question": "A BJT in its active region has β = 100 and base current 20 μA. What are approximate collector and emitter currents?",
+        "answer": "Iᶜ = 2.00 mA and Iᴱ = 2.02 mA",
         "distractors": [
-          "0.2 mA",
-          "20 mA",
-          "200 mA"
+          "Iᶜ = 2.00 μA and Iᴱ = 22 μA",
+          "Iᶜ = 2.02 mA and Iᴱ = 2.00 mA",
+          "Iᶜ = 20 mA and Iᴱ = 20 mA"
         ],
-        "explanation": "Use Iᶜ ≈ βIᴮ = 100 × 20 μA = 2000 μA."
+        "explanation": "Iᶜ ≈ βIᴮ = 2000 μA = 2.00 mA. Iᴱ = Iᶜ + Iᴮ = 2.02 mA. This gain approximation assumes forward-active operation.",
+        "id": "12-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -2729,15 +3209,17 @@
     "description": "Rutherford scattering, nucleons, nuclear forces and models",
     "questions": [
       {
-        "id": "13-1",
-        "question": "What did Thomson's atomic model propose?",
-        "answer": "Electrons embedded in distributed positive charge",
+        "question": "Two nuclei have the same proton number but different mass numbers. What are they?",
+        "answer": "Isotopes of the same element",
         "distractors": [
-          "A tiny central nucleus containing almost all mass",
-          "Only neutrons arranged in shells",
-          "Electrons entirely outside the atom"
+          "Different charge states of the same isotope only",
+          "Isobars of different elements",
+          "Nuclei with identical neutron numbers"
         ],
-        "explanation": "The plum-pudding model spread positive charge across the atom rather than concentrating it in a nucleus."
+        "explanation": "The element is fixed by Z. Changing A while keeping Z fixed changes N = A − Z, which defines different isotopes.",
+        "id": "13-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "13-2",
@@ -2748,7 +3230,9 @@
           "The foil was visible",
           "Atoms could absorb light"
         ],
-        "explanation": "Rare large deflections require a compact region of strong positive electric field."
+        "explanation": "Rare large deflections require a compact region of strong positive electric field.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-3",
@@ -2759,7 +3243,9 @@
           "A negative nuclear core",
           "The absence of electrons"
         ],
-        "explanation": "Alpha scattering showed that positive charge and nearly all atomic mass are concentrated centrally."
+        "explanation": "Alpha scattering showed that positive charge and nearly all atomic mass are concentrated centrally.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-4",
@@ -2770,7 +3256,9 @@
           "All nuclei are transparent to electrostatic forces",
           "The foil contains no atoms"
         ],
-        "explanation": "The nucleus occupies a tiny fraction of the atomic volume."
+        "explanation": "The nucleus occupies a tiny fraction of the atomic volume.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-5",
@@ -2781,7 +3269,9 @@
           "Magnetic attraction to neutrons only",
           "Friction in empty space"
         ],
-        "explanation": "Both the alpha particle and target nucleus are positively charged."
+        "explanation": "Both the alpha particle and target nucleus are positively charged.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-6",
@@ -2792,7 +3282,9 @@
           "Only electrons",
           "Only alpha particles"
         ],
-        "explanation": "Nucleons are the constituent particles of atomic nuclei."
+        "explanation": "Nucleons are the constituent particles of atomic nuclei.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-7",
@@ -2803,7 +3295,9 @@
           "All nucleons",
           "Electrons plus neutrons"
         ],
-        "explanation": "The proton number identifies the chemical element."
+        "explanation": "The proton number identifies the chemical element.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-8",
@@ -2814,7 +3308,9 @@
           "Only electrons",
           "Protons minus neutrons"
         ],
-        "explanation": "A is the total nucleon count in the nucleus."
+        "explanation": "A is the total nucleon count in the nucleus.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-9",
@@ -2825,7 +3321,9 @@
           "N = AZ",
           "N = Z − A"
         ],
-        "explanation": "Subtract the proton count from the total nucleon count."
+        "explanation": "Subtract the proton count from the total nucleon count.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-10",
@@ -2836,7 +3334,9 @@
           "56",
           "82"
         ],
-        "explanation": "N = 56 − 26 = 30."
+        "explanation": "N = 56 − 26 = 30.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-11",
@@ -2847,18 +3347,22 @@
           "Atoms with different proton counts",
           "Particles with identical mass and no charge"
         ],
-        "explanation": "Isotopes share elemental identity while differing in mass number."
+        "explanation": "Isotopes share elemental identity while differing in mass number.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "13-12",
-        "question": "What is the approximate nuclear-radius scaling?",
-        "answer": "R = r₀A^(1/3)",
+        "question": "Compare nuclei with mass numbers A and 8A. Using R ≈ r₀A^(1/3), what is their radius ratio R(8A)/R(A)?",
+        "answer": "2",
         "distractors": [
-          "R = r₀A³",
-          "R = r₀/A",
-          "R = r₀Z²"
+          "8",
+          "4",
+          "1/2"
         ],
-        "explanation": "Approximately constant nuclear density implies nuclear volume is proportional to nucleon number."
+        "explanation": "The ratio is (8A/A)^(1/3) = 8^(1/3) = 2. Nuclear volume grows approximately in proportion to A.",
+        "id": "13-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "13-13",
@@ -2869,7 +3373,9 @@
           "It becomes four times larger",
           "It halves"
         ],
-        "explanation": "R ∝ A^(1/3), and the cube root of 8 is 2."
+        "explanation": "R ∝ A^(1/3), and the cube root of 8 is 2.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-14",
@@ -2880,29 +3386,35 @@
           "It becomes zero for heavy nuclei",
           "It equals ordinary gas density"
         ],
-        "explanation": "Mass and volume both grow approximately in proportion to A."
+        "explanation": "Mass and volume both grow approximately in proportion to A.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-15",
         "question": "What holds nucleons together against proton repulsion?",
         "answer": "The residual strong nuclear interaction",
         "distractors": [
-          "Gravity alone",
-          "Electron drag",
-          "Electrostatic attraction between protons"
+          "Electrostatic attraction between protons and neutrons",
+          "Electron shielding completely eliminates nuclear proton repulsion",
+          "Gravitational attraction dominates over all other forces at nuclear distances"
         ],
-        "explanation": "The short-range attractive nuclear force overcomes Coulomb repulsion at nuclear separations."
+        "explanation": "The short-range attractive nuclear force overcomes Coulomb repulsion at nuclear separations.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-16",
         "question": "What is a characteristic of the nuclear force discussed in the lecture?",
         "answer": "It is strong and short ranged",
         "distractors": [
-          "It is weak and infinitely long ranged",
-          "It acts only on electrons",
-          "It is identical to gravity"
+          "It follows a purely attractive inverse-square law at all distances",
+          "It is long ranged in the same way as the Coulomb force",
+          "It acts on charge only, so it does not directly bind neutrons"
         ],
-        "explanation": "Nuclear binding is effective over distances of a few femtometres."
+        "explanation": "Nuclear binding is effective over distances of a few femtometres.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "13-17",
@@ -2913,18 +3425,22 @@
           "The absence of quantum states",
           "Only the crystal lattice"
         ],
-        "explanation": "Nucleons occupy quantized levels; filled shells help explain enhanced stability."
+        "explanation": "Nucleons occupy quantized levels; filled shells help explain enhanced stability.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "13-18",
-        "question": "Which number is a standard nuclear magic number?",
-        "answer": "82",
+        "question": "Calcium-40 has Z = 20 and A = 40. What does the shell model predict about its proton and neutron shell closures?",
+        "answer": "Both counts are magic numbers",
         "distractors": [
-          "40",
-          "60",
-          "100"
+          "Only the proton count is magic",
+          "Only the neutron count is magic",
+          "Neither count is magic"
         ],
-        "explanation": "The common magic sequence is 2, 8, 20, 28, 50, 82 and 126."
+        "explanation": "N = A − Z = 20. Both Z = 20 and N = 20 are standard magic numbers, so Ca-40 is doubly magic.",
+        "id": "13-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "13-19",
@@ -2935,18 +3451,22 @@
           "Only optical refraction",
           "Only molecular rotations"
         ],
-        "explanation": "Volume, surface, Coulomb and other terms capture average nuclear-binding trends."
+        "explanation": "Volume, surface, Coulomb and other terms capture average nuclear-binding trends.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "13-20",
-        "question": "How much energy is 1 eV in joules?",
-        "answer": "About 1.602 × 10⁻¹⁹ J",
+        "question": "How much energy is 2.0 MeV in joules, using 1 eV = 1.602 × 10⁻¹⁹ J?",
+        "answer": "3.204 × 10⁻¹³ J",
         "distractors": [
-          "About 1.602 × 10¹⁹ J",
-          "About 9.11 × 10⁻³¹ J",
-          "Exactly 1 J"
+          "3.204 × 10⁻¹⁹ J",
+          "3.204 × 10⁻²⁵ J",
+          "1.602 × 10⁻¹³ J"
         ],
-        "explanation": "One electronvolt is the energy change of an elementary charge through a 1-volt potential difference."
+        "explanation": "2.0 MeV = 2.0 × 10⁶ eV. Multiply by 1.602 × 10⁻¹⁹ J/eV to obtain 3.204 × 10⁻¹³ J.",
+        "id": "13-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -2964,7 +3484,9 @@
           "Electron reflection from mirrors",
           "Any periodic vibration"
         ],
-        "explanation": "Unstable nuclear states can transform while emitting particles or photons."
+        "explanation": "Unstable nuclear states can transform while emitting particles or photons.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-2",
@@ -2975,7 +3497,9 @@
           "Yes, from the sample's shape alone",
           "Yes, by counting its electrons once"
         ],
-        "explanation": "Individual decays are random even though large ensembles follow a predictable statistical law."
+        "explanation": "Individual decays are random even though large ensembles follow a predictable statistical law.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-3",
@@ -2986,29 +3510,35 @@
           "N(t) = N₀ − λ for all times",
           "N(t) = λt²"
         ],
-        "explanation": "A constant probability of decay per unit time yields an exponentially decreasing population."
+        "explanation": "A constant probability of decay per unit time yields an exponentially decreasing population.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "14-4",
-        "question": "What is the decay constant λ's unit?",
-        "answer": "s⁻¹",
+        "question": "A radioactive isotope has half-life 10 s. What is its decay constant?",
+        "answer": "0.0693 s⁻¹",
         "distractors": [
-          "s",
-          "kg",
-          "Bq·kg"
+          "0.100 s⁻¹",
+          "6.93 s⁻¹",
+          "14.4 s⁻¹"
         ],
-        "explanation": "λ is the decay probability rate per surviving nucleus."
+        "explanation": "λ = ln 2/T½ = 0.693/10 = 0.0693 s⁻¹. The mean lifetime is 1/λ, not the half-life.",
+        "id": "14-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "14-5",
         "question": "What is activity?",
         "answer": "The number of decays per unit time",
         "distractors": [
-          "The total number of protons",
-          "The sample temperature",
-          "The mass number"
+          "The number of undecayed nuclei still present",
+          "The fraction of nuclei remaining after one half-life",
+          "The energy released in each individual nuclear decay"
         ],
-        "explanation": "Activity measures the transformation rate, not the remaining mass alone."
+        "explanation": "Activity measures the transformation rate, not the remaining mass alone.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-6",
@@ -3019,7 +3549,9 @@
           "𝒜 = λ/N",
           "𝒜 = N + λ"
         ],
-        "explanation": "With dN/dt = −λN, activity is the positive magnitude of the loss rate."
+        "explanation": "With dN/dt = −λN, activity is the positive magnitude of the loss rate.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-7",
@@ -3030,7 +3562,9 @@
           "One decay per hour",
           "One coulomb per second"
         ],
-        "explanation": "The SI activity unit Bq is equivalent to s⁻¹ for nuclear transformations."
+        "explanation": "The SI activity unit Bq is equivalent to s⁻¹ for nuclear transformations.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-8",
@@ -3041,7 +3575,9 @@
           "Half the mean nuclear radius",
           "Time for activity to double"
         ],
-        "explanation": "After a half-life, N = N₀/2 and the activity is also half its initial value."
+        "explanation": "After a half-life, N = N₀/2 and the activity is also half its initial value.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-9",
@@ -3052,18 +3588,22 @@
           "T½ = 1/(2λ²)",
           "T½ = 2λ"
         ],
-        "explanation": "Set e^(−λT½) = 1/2 and take logarithms."
+        "explanation": "Set e^(−λT½) = 1/2 and take logarithms.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "14-10",
-        "question": "What fraction remains after three half-lives?",
-        "answer": "1/8",
+        "question": "A single isotope starts with activity 800 Bq and has half-life 5 h. What activity remains after 10 h?",
+        "answer": "200 Bq",
         "distractors": [
-          "1/3",
-          "1/6",
-          "3/4"
+          "400 Bq",
+          "100 Bq",
+          "600 Bq"
         ],
-        "explanation": "Each half-life multiplies the remaining fraction by 1/2, giving (1/2)³."
+        "explanation": "10 h is two half-lives, leaving (1/2)² = 1/4 of the nuclei. Activity is proportional to N, so it also falls to one quarter: 200 Bq.",
+        "id": "14-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "14-11",
@@ -3074,7 +3614,9 @@
           "1/10",
           "3/4"
         ],
-        "explanation": "Ten hours is two half-lives, so the remaining fraction is (1/2)²."
+        "explanation": "Ten hours is two half-lives, so the remaining fraction is (1/2)².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-12",
@@ -3085,7 +3627,9 @@
           "Higher activity and longer half-life",
           "No change in activity or half-life"
         ],
-        "explanation": "Activity grows with λ, whereas half-life is inversely proportional to λ."
+        "explanation": "Activity grows with λ, whereas half-life is inversely proportional to λ.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-13",
@@ -3096,18 +3640,22 @@
           "ln 2/λ",
           "2/λ²"
         ],
-        "explanation": "The mean of the exponential lifetime distribution is the inverse decay constant."
+        "explanation": "The mean of the exponential lifetime distribution is the inverse decay constant.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "14-14",
-        "question": "What is an alpha particle?",
-        "answer": "A helium-4 nucleus",
+        "question": "A nucleus with A = 238 and Z = 92 emits an alpha particle. What are the daughter's A and Z?",
+        "answer": "A = 234, Z = 90",
         "distractors": [
-          "An electron",
-          "A photon",
-          "A single neutron"
+          "A = 234, Z = 94",
+          "A = 238, Z = 90",
+          "A = 236, Z = 91"
         ],
-        "explanation": "It consists of two protons and two neutrons with charge +2e."
+        "explanation": "An alpha particle contains two protons and two neutrons. Conservation gives A − 4 = 234 and Z − 2 = 90.",
+        "id": "14-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "14-15",
@@ -3118,7 +3666,9 @@
           "A stays fixed and Z increases by 1",
           "Neither changes"
         ],
-        "explanation": "The emitted helium nucleus carries away four nucleons, including two protons."
+        "explanation": "The emitted helium nucleus carries away four nucleons, including two protons.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-16",
@@ -3129,7 +3679,9 @@
           "An electron becomes an alpha particle",
           "A neutron emits only a photon"
         ],
-        "explanation": "The weak interaction changes neutron identity while conserving charge and lepton number."
+        "explanation": "The weak interaction changes neutron identity while conserving charge and lepton number.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-17",
@@ -3140,7 +3692,9 @@
           "A increases by 1 and Z stays fixed",
           "A and Z both decrease by 1"
         ],
-        "explanation": "A neutron converts into a proton, leaving total nucleon number unchanged."
+        "explanation": "A neutron converts into a proton, leaving total nucleon number unchanged.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-18",
@@ -3151,7 +3705,9 @@
           "A proton only",
           "An electron and antineutrino in every case"
         ],
-        "explanation": "An excited nucleus loses energy through electromagnetic radiation."
+        "explanation": "An excited nucleus loses energy through electromagnetic radiation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "14-19",
@@ -3162,18 +3718,22 @@
           "Z increases by 1",
           "Both double"
         ],
-        "explanation": "Gamma emission changes the nuclear excitation state without changing proton or neutron counts."
+        "explanation": "Gamma emission changes the nuclear excitation state without changing proton or neutron counts.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "14-20",
-        "question": "What is 1 curie in becquerels?",
-        "answer": "3.7 × 10¹⁰ Bq",
+        "question": "In beta-minus decay of carbon-14, which daughter nucleus is formed?",
+        "answer": "Nitrogen-14",
         "distractors": [
-          "3.7 × 10⁻¹⁰ Bq",
-          "37 Bq",
-          "10³ Bq"
+          "Carbon-13",
+          "Boron-14",
+          "Nitrogen-13"
         ],
-        "explanation": "The curie is defined as 37 billion nuclear transformations per second."
+        "explanation": "In β⁻ decay one neutron becomes a proton. A remains 14 and Z increases from carbon's 6 to nitrogen's 7; an electron and electron antineutrino are emitted.",
+        "id": "14-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   },
@@ -3191,7 +3751,9 @@
           "E = m/c²",
           "E = c²/m"
         ],
-        "explanation": "A rest-mass difference corresponds to an energy difference multiplied by c²."
+        "explanation": "A rest-mass difference corresponds to an energy difference multiplied by c².",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-2",
@@ -3202,18 +3764,22 @@
           "The difference between A and Z",
           "The mass of the nucleus plus every free nucleon"
         ],
-        "explanation": "A bound nucleus has lower mass-energy than its separated constituent nucleons."
+        "explanation": "A bound nucleus has lower mass-energy than its separated constituent nucleons.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "15-3",
-        "question": "How is binding energy related to mass defect?",
-        "answer": "B = Δmc²",
+        "question": "A bound nucleus has mass defect 0.0100 u. Using 1 u·c² = 931.5 MeV, what is its binding energy?",
+        "answer": "9.315 MeV",
         "distractors": [
-          "B = Δm/c²",
-          "B = Δmc",
-          "B = c²/Δm"
+          "0.009315 MeV",
+          "93.15 MeV",
+          "931.5 MeV"
         ],
-        "explanation": "Binding releases energy, and that released energy corresponds to the decrease in rest mass."
+        "explanation": "B = Δmc² = 0.0100 × 931.5 = 9.315 MeV. The mass defect is the separated-nucleon mass sum minus the bound nuclear mass.",
+        "id": "15-21",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "15-4",
@@ -3224,7 +3790,9 @@
           "The total electric charge",
           "The rate of radioactive decay directly"
         ],
-        "explanation": "B/A is a useful measure for comparing how tightly nucleons are bound."
+        "explanation": "B/A is a useful measure for comparing how tightly nucleons are bound.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-5",
@@ -3235,7 +3803,9 @@
           "They are always identical",
           "They must all be zero"
         ],
-        "explanation": "The rest-mass decrease supplies kinetic energy and radiation."
+        "explanation": "The rest-mass decrease supplies kinetic energy and radiation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-6",
@@ -3246,18 +3816,22 @@
           "Q = mᵢₙᵢₜᵢₐₗ + m𝒇ᵢₙₐₗ",
           "Q = c/(mᵢₙᵢₜᵢₐₗ − m𝒇ᵢₙₐₗ)"
         ],
-        "explanation": "Positive Q means rest-mass energy is available to the outgoing particles and radiation."
+        "explanation": "Positive Q means rest-mass energy is available to the outgoing particles and radiation.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "15-7",
-        "question": "A mass difference of 0.001 u is converted to energy. Using 1 u c² = 931.5 MeV, what is released?",
-        "answer": "0.9315 MeV",
+        "question": "A nuclear reaction has products with 0.0010 u less total rest mass than the reactants. What is its Q-value?",
+        "answer": "+0.9315 MeV",
         "distractors": [
-          "931.5 MeV",
-          "0.001 MeV",
-          "931500 MeV"
+          "−0.9315 MeV",
+          "+931.5 MeV",
+          "+0.0009315 MeV"
         ],
-        "explanation": "Multiply 0.001 by 931.5 MeV."
+        "explanation": "Q = (minitial − mfinal)c² = +0.0010 × 931.5 = +0.9315 MeV. Positive Q indicates released energy.",
+        "id": "15-22",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "15-8",
@@ -3268,18 +3842,22 @@
           "Removing an outer electron only",
           "Emission of visible light without nuclear change"
         ],
-        "explanation": "A heavy nucleus divides into fragments, often releasing neutrons and energy."
+        "explanation": "A heavy nucleus divides into fragments, often releasing neutrons and energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-9",
         "question": "Why can fission of very heavy nuclei release energy?",
         "answer": "The fragments can have greater binding energy per nucleon",
         "distractors": [
-          "The fragments always contain more total rest mass",
-          "Every proton becomes a photon",
-          "The strong force vanishes completely"
+          "The fragments necessarily have smaller binding energy per nucleon",
+          "A positive Q requires product rest mass to exceed reactant rest mass",
+          "Fission releases only pre-existing atomic electron kinetic energy"
         ],
-        "explanation": "Moving toward more tightly bound nuclei lowers total rest-mass energy."
+        "explanation": "Moving toward more tightly bound nuclei lowers total rest-mass energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-10",
@@ -3290,7 +3868,9 @@
           "Cooling below absolute zero",
           "Emission of a molecular vibration"
         ],
-        "explanation": "Neutron capture can form excited uranium-236, which can split."
+        "explanation": "Neutron capture can form excited uranium-236, which can split.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-11",
@@ -3301,18 +3881,22 @@
           "Photons always turn into uranium",
           "The products all recombine immediately"
         ],
-        "explanation": "Some fission neutrons trigger further events, continuing the sequence."
+        "explanation": "Some fission neutrons trigger further events, continuing the sequence.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "15-12",
-        "question": "Why are actual fission fragments not always equal in mass?",
-        "answer": "Nuclear structure modifies the simple bulk-model prediction",
+        "question": "Why can both fission of very heavy nuclei and fusion of very light nuclei release energy?",
+        "answer": "Both can move the products toward greater binding energy per nucleon",
         "distractors": [
-          "Mass is not conserved as energy",
-          "All nuclei contain equal proton and neutron numbers",
-          "There are no nuclear shell effects"
+          "Both always increase total product rest mass",
+          "Both require the products to have fewer total nucleons",
+          "Both convert every nucleon into a photon"
         ],
-        "explanation": "Shell effects and the detailed fission-energy landscape influence the fragment distribution."
+        "explanation": "The binding-energy-per-nucleon curve rises for light nuclei and is lower again for very heavy ones. Suitable fusion or fission products can therefore be more tightly bound, lowering total rest mass.",
+        "id": "15-23",
+        "skill": "application",
+        "priority": "core"
       },
       {
         "id": "15-13",
@@ -3323,7 +3907,9 @@
           "Classical motion requiring zero energy",
           "Absorption of visible light in every case"
         ],
-        "explanation": "Quantum barrier penetration permits decay even without classical over-barrier motion."
+        "explanation": "Quantum barrier penetration permits decay even without classical over-barrier motion.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-14",
@@ -3334,7 +3920,9 @@
           "Separating all electrons from a molecule",
           "Producing only chemical bonds"
         ],
-        "explanation": "Light nuclei can form products with larger binding energy per nucleon and release energy."
+        "explanation": "Light nuclei can form products with larger binding energy per nucleon and release energy.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-15",
@@ -3345,18 +3933,22 @@
           "Only air resistance",
           "Pauli exclusion between photons"
         ],
-        "explanation": "Nuclei must approach closely enough for the short-range nuclear interaction to act."
+        "explanation": "Nuclei must approach closely enough for the short-range nuclear interaction to act.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-16",
         "question": "Why does fusion occur in hot stellar cores?",
         "answer": "High particle energies and tunnelling permit close nuclear encounters",
         "distractors": [
-          "The nuclei become electrically neutral at all distances",
-          "Gravity converts every proton directly into light",
-          "Electrons absorb all nuclear repulsion"
+          "High temperature removes the nuclear charges and their repulsion",
+          "Thermal energy alone makes every nuclear encounter fuse",
+          "Only classical particles already above the full barrier can ever fuse"
         ],
-        "explanation": "High temperature increases encounter energies, while tunnelling also assists barrier penetration."
+        "explanation": "High temperature increases encounter energies, while tunnelling also assists barrier penetration.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-17",
@@ -3367,7 +3959,9 @@
           "Two carbon nuclei form one electron",
           "A uranium nucleus splits into hydrogen"
         ],
-        "explanation": "The chain converts hydrogen into helium, also producing energy, positrons and neutrinos."
+        "explanation": "The chain converts hydrogen into helium, also producing energy, positrons and neutrinos.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-18",
@@ -3378,7 +3972,9 @@
           "Carbon-12 and an electron",
           "Uranium-235 and a photon"
         ],
-        "explanation": "The D–T reaction conserves five nucleons and charge, producing an alpha particle and neutron."
+        "explanation": "The D–T reaction conserves five nucleons and charge, producing an alpha particle and neutron.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
         "id": "15-19",
@@ -3389,18 +3985,22 @@
           "About 13.6 eV",
           "About 0.511 keV"
         ],
-        "explanation": "The combined outgoing kinetic energy is approximately 17.6 MeV."
+        "explanation": "The combined outgoing kinetic energy is approximately 17.6 MeV.",
+        "skill": "core concept",
+        "priority": "core"
       },
       {
-        "id": "15-20",
-        "question": "Why is lithium useful in proposed D–T fuel cycles?",
-        "answer": "Neutron reactions with lithium can breed tritium",
+        "question": "Which equation correctly describes deuterium–tritium fusion?",
+        "answer": "²H + ³H → ⁴He + n + 17.6 MeV",
         "distractors": [
-          "Lithium replaces every neutron with an electron",
-          "Lithium prevents all nuclear reactions",
-          "Lithium is already a heavy fission fuel"
+          "²H + ³H → ⁴He + p + 17.6 MeV",
+          "²H + ³H → ⁵He with no energy release",
+          "²H + ³H → ³He + n only"
         ],
-        "explanation": "Tritium fuel can be produced through appropriate neutron–lithium reactions."
+        "explanation": "Nucleon number is 2 + 3 = 4 + 1, and charge is 1 + 1 = 2 + 0. The principal products are helium-4 and a neutron, with about 17.6 MeV released.",
+        "id": "15-24",
+        "skill": "application",
+        "priority": "core"
       }
     ]
   }

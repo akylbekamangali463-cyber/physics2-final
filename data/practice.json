@@ -9,109 +9,199 @@
         "title": "1. Simple harmonic motion",
         "page": 1,
         "prompt": "Simple harmonic motion A particle performs simple harmonic motion according to x(t)=0.08cos(5πt+π/6)m. Find: the amplitude; the angular frequency; the frequency; the period; the initial displacement; the initial velocity.",
-        "answer": "A = 8 см; ω = 15.71 рад/с; f = 2.5 Гц; T = 0.4 с; x₀ = 6.93 см; v₀ = −0.628 м/с.",
+        "answer": "A = 8 cm; ω = 15.71 rad/s; f = 2.5 Hz; T = 0.40 s; x₀ = 6.93 cm; v₀ = −0.628 m/s.",
         "formula": "x = A cos(ωt + φ); v = −Aω sin(ωt + φ)",
         "steps": [
-          "Сравниваем с x = 0.08 cos(5πt + π/6): A = 0.08 м, ω = 5π рад/с, φ = π/6.",
-          "f = ω/(2π) = 2.5 Гц; T = 1/f = 0.4 с.",
-          "x(0) = 0.08 cos(π/6) = 0.0693 м; v(0) = −0.08 × 5π × sin(π/6) = −0.628 м/с."
+          "Compare with x = A cos(ωt + φ): A = 0.08 m, ω = 5π rad/s and φ = π/6.",
+          "f = ω/(2π) = 2.5 Hz and T = 1/f = 0.40 s.",
+          "x(0) = 0.08 cos(π/6) = 0.0693 m. Differentiate first: v = −Aω sin(ωt + φ), so v(0) = −0.628 m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "x = 0.08 cos(5πt + π/6) m",
+        "goal": "A, ω, f, T, x(0) and v(0)",
+        "note": "A negative velocity describes direction, not a negative speed.",
+        "equations": [
+          "\\omega=5\\pi=15.71\\ \\mathrm{rad/s}",
+          "f=\\frac{\\omega}{2\\pi}=\\frac{5\\pi}{2\\pi}=2.5\\ \\mathrm{Hz}",
+          "T=\\frac{1}{f}=\\frac{1}{2.5}=0.40\\ \\mathrm{s}",
+          "x_0=0.08\\cos\\frac{\\pi}{6}=0.0693\\ \\mathrm{m}",
+          "v_0=-A\\omega\\sin\\phi=-0.08(5\\pi)\\frac{1}{2}=-0.628\\ \\mathrm{m/s}"
+        ],
+        "method": "For ideal harmonic motion the restoring acceleration is proportional to displacement. Read A and ω from the motion equation, then use differentiation for velocity or conservation of mechanical energy for energy questions. The phase fixes the initial state but does not change the ideal total energy.",
+        "unitCheck": "Displacement and amplitude are lengths; ω has units s⁻¹, velocity m/s, and ½mω²A² has units kg·m²/s² = J."
       },
       {
         "id": "1-2",
         "title": "2. Mass-spring oscillator",
         "page": 1,
         "prompt": "Mass-spring oscillator A 0.50-kg mass is attached to a spring with spring constant k=200 N/m. The system performs free oscillations. Find the angular frequency, frequency, period, and maximum velocity if the amplitude is 5.0 cm.",
-        "answer": "20 рад/с; 3.183 Гц; 0.314 с; 1 м/с.",
+        "answer": "ω = 20 rad/s; f = 3.183 Hz; T = 0.314 s; vₘₐₓ = 1.00 m/s.",
         "formula": "ω = √(k/m); f = ω/(2π); vₘₐₓ = Aω",
         "steps": [
-          "ω = √(200/0.50) = 20 рад/с.",
-          "f = 20/(2π) = 3.183 Гц; T = 2π/20 = 0.314 с.",
-          "Переводим A = 5 см = 0.05 м. vₘₐₓ = 0.05 × 20 = 1 м/с."
+          "ω = √(k/m) = √(200/0.50) = 20 rad/s.",
+          "f = 20/(2π) = 3.183 Hz and T = 2π/20 = 0.314 s.",
+          "Convert 5.0 cm to 0.050 m. Then vₘₐₓ = Aω = 0.050 × 20 = 1.00 m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "m = 0.50 kg; k = 200 N/m; A = 0.050 m",
+        "goal": "Angular frequency, frequency, period and maximum speed",
+        "note": "Angular frequency ω and ordinary frequency f differ by 2π.",
+        "equations": [
+          "\\omega=\\sqrt{\\frac{k}{m}}=\\sqrt{\\frac{200}{0.50}}=20\\ \\mathrm{rad/s}",
+          "f=\\frac{20}{2\\pi}=3.183\\ \\mathrm{Hz}",
+          "T=\\frac{2\\pi}{20}=0.314\\ \\mathrm{s}",
+          "v_{\\max}=A\\omega=0.050(20)=1.00\\ \\mathrm{m/s}"
+        ],
+        "method": "For ideal harmonic motion the restoring acceleration is proportional to displacement. Read A and ω from the motion equation, then use differentiation for velocity or conservation of mechanical energy for energy questions. The phase fixes the initial state but does not change the ideal total energy.",
+        "unitCheck": "Displacement and amplitude are lengths; ω has units s⁻¹, velocity m/s, and ½mω²A² has units kg·m²/s² = J."
       },
       {
         "id": "1-3",
         "title": "3. Energy",
         "page": 2,
         "prompt": "Energy of a harmonic oscillator A 2.0-kg particle oscillates according to x=0.10cos(4t)m. Determine the total mechanical energy, maximum kinetic energy, and maximum potential energy.",
-        "answer": "E = Kₘₐₓ = Uₘₐₓ = 0.16 Дж.",
+        "answer": "E = Kₘₐₓ = Uₘₐₓ = 0.16 J.",
         "formula": "E = ½mω²A²",
         "steps": [
-          "Из x = 0.10 cos(4t): A = 0.10 м и ω = 4 рад/с.",
-          "E = ½ × 2 × 4² × 0.10² = 0.16 Дж.",
-          "В равновесии Kₘₐₓ = E, а в крайнем положении Uₘₐₓ = E."
+          "Read A = 0.10 m and ω = 4 rad/s from the motion equation.",
+          "E = ½mω²A² = ½ × 2.0 × 16 × 0.0100 = 0.16 J.",
+          "At equilibrium all energy can be kinetic; at a turning point all can be spring potential energy. Thus both maxima equal E."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "m = 2.0 kg; x = 0.10 cos(4t) m",
+        "goal": "Total energy and maximum kinetic and potential energies",
+        "note": "The two maxima occur at different instants; they are not added to obtain 2E.",
+        "equations": [
+          "E=\\frac{m\\omega^2A^2}{2}=\\frac{2.0(4.0)^2(0.10)^2}{2}=0.16\\ \\mathrm{J}",
+          "K_{\\max}=E=0.16\\ \\mathrm{J}",
+          "U_{\\max}=E=0.16\\ \\mathrm{J}"
+        ],
+        "method": "For ideal harmonic motion the restoring acceleration is proportional to displacement. Read A and ω from the motion equation, then use differentiation for velocity or conservation of mechanical energy for energy questions. The phase fixes the initial state but does not change the ideal total energy.",
+        "unitCheck": "Displacement and amplitude are lengths; ω has units s⁻¹, velocity m/s, and ½mω²A² has units kg·m²/s² = J."
       },
       {
         "id": "1-4",
         "title": "4. Amplitude from energy",
         "page": 2,
         "prompt": "Determination of the amplitude from energy A 0.25-kg oscillator has angular frequency 12 rad/s. Its total energy is 0.18 J. Find its amplitude and maximum velocity.",
-        "answer": "A = 10 см; vₘₐₓ = 1.2 м/с.",
+        "answer": "A = 10 cm; vₘₐₓ = 1.2 m/s.",
         "formula": "A = √(2E/(mω²)); vₘₐₓ = Aω",
         "steps": [
-          "A = √(0.36/(0.25 × 144)) = 0.10 м.",
-          "vₘₐₓ = 12 × 0.10 = 1.2 м/с."
+          "Rearrange E = ½mω²A² to A = √(2E/(mω²)).",
+          "A = √(0.36/(0.25 × 144)) = 0.10 m.",
+          "vₘₐₓ = Aω = 0.10 × 12 = 1.2 m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "m = 0.25 kg; ω = 12 rad/s; E = 0.18 J",
+        "goal": "Amplitude and maximum speed",
+        "note": "Take the square root when solving an energy equation for amplitude.",
+        "equations": [
+          "E=\\frac{m\\omega^2A^2}{2}\\ \\Rightarrow\\ A=\\sqrt{\\frac{2E}{m\\omega^2}}",
+          "A=\\sqrt{\\frac{2(0.18)}{0.25(12)^2}}=0.10\\ \\mathrm{m}",
+          "v_{\\max}=A\\omega=0.10(12)=1.20\\ \\mathrm{m/s}"
+        ],
+        "method": "For ideal harmonic motion the restoring acceleration is proportional to displacement. Read A and ω from the motion equation, then use differentiation for velocity or conservation of mechanical energy for energy questions. The phase fixes the initial state but does not change the ideal total energy.",
+        "unitCheck": "Displacement and amplitude are lengths; ω has units s⁻¹, velocity m/s, and ½mω²A² has units kg·m²/s² = J."
       },
       {
         "id": "1-5",
         "title": "5. LC circuit",
         "page": 2,
         "prompt": "LC circuit An ideal LC circuit consists of a capacitor C=20 μF and an inductor L=5.0 mH. Find the natural angular frequency, frequency, and period of the free electromagnetic oscillations.",
-        "answer": "3162.28 рад/с; 503.29 Гц; 1.987 мс.",
+        "answer": "ω = 3162.28 rad/s; f = 503.29 Hz; T = 1.987 ms.",
         "formula": "ω = 1/√(LC); f = ω/(2π); T = 2π√(LC)",
         "steps": [
-          "C = 20 × 10⁻⁶ Ф; L = 5 × 10⁻³ Гн, поэтому LC = 10⁻⁷ с².",
-          "ω = 3162.28 рад/с; f = 503.29 Гц; T = 0.001987 с."
+          "LC = (20 × 10⁻⁶)(5 × 10⁻³) = 10⁻⁷ s².",
+          "ω = 1/√(LC) = 3162.28 rad/s.",
+          "f = ω/(2π) = 503.29 Hz; T = 1/f = 0.001987 s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 20 μF = 20 × 10⁻⁶ F; L = 5.0 mH = 5 × 10⁻³ H",
+        "goal": "Natural angular frequency, frequency and period",
+        "note": "Convert both μF and mH before multiplying L and C.",
+        "equations": [
+          "LC=(5.0\\times10^{-3})(20\\times10^{-6})=10^{-7}\\ \\mathrm{s^2}",
+          "\\omega=\\frac{1}{\\sqrt{LC}}=\\frac{1}{\\sqrt{10^{-7}}}=3162.28\\ \\mathrm{rad/s}",
+          "f=\\frac{3162.28}{2\\pi}=503.29\\ \\mathrm{Hz}",
+          "T=\\frac{1}{503.29}=1.987\\times10^{-3}\\ \\mathrm{s}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "1-6",
         "title": "6. Charge and current",
         "page": 3,
         "prompt": "Charge and current in an LC circuit The charge on the capacitor of an ideal LC circuit is q(t) = 4.0 × 10⁻⁶ cos(2.0 × 10⁴ t) C. Find: the maximum charge; the maximum current; the current at t=0; the first time when the current reaches its maximum positive value.",
-        "answer": "Q = 4 мкКл; Iₘₐₓ = 0.08 А; I(0) = 0; t = 0.2356 мс.",
+        "answer": "Q = 4 μC; Iₘₐₓ = 0.080 A; I(0) = 0; t = 0.2356 ms.",
         "formula": "q = Q cos(ωt); I = dq/dt = −Qω sin(ωt)",
         "steps": [
-          "Q = 4 × 10⁻⁶ Кл; ω = 2 × 10⁴ рад/с.",
-          "I = −0.08 sin(20000t) А. Амплитуда тока 0.08 А; при t = 0 ток равен нулю.",
-          "Первый положительный максимум: sin(20000t) = −1, значит t = 3π/40000 = 0.2356 мс. Знак зависит от выбранного направления тока."
+          "Q = 4.0 × 10⁻⁶ C and ω = 2.0 × 10⁴ rad/s. Use the stated convention I = dq/dt.",
+          "Differentiation gives I = −0.080 sin(20000t) A. Thus Iₘₐₓ = 0.080 A and I(0) = 0.",
+          "A positive current maximum requires sin(20000t) = −1. The first occurs at 20000t = 3π/2, so t = 3π/40000 = 0.2356 ms."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "q(t) = 4.0 × 10⁻⁶ cos(2.0 × 10⁴t) C",
+        "goal": "Charge amplitude, current amplitude, I(0), and first positive-current maximum",
+        "note": "Changing the chosen positive current direction changes which maximum is called positive.",
+        "equations": [
+          "I=\\frac{dq}{dt}=-Q\\omega\\sin(\\omega t)=-0.080\\sin(20000t)\\ \\mathrm{A}",
+          "I_{\\max}=Q\\omega=(4.0\\times10^{-6})(2.0\\times10^4)=0.080\\ \\mathrm{A}",
+          "I(0)=0",
+          "20000t=\\frac{3\\pi}{2}\\ \\Rightarrow\\ t=\\frac{3\\pi}{40000}=2.356\\times10^{-4}\\ \\mathrm{s}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "1-7",
         "title": "7. Energy exchange",
         "page": 3,
         "prompt": "Energy exchange in an LC circuit An ideal LC circuit contains a capacitor of 10 μF charged to 100 V. The inductance is 40 mH. Find: the total electromagnetic energy; the maximum current; the oscillation frequency.",
-        "answer": "0.05 Дж; 1.581 А; 251.65 Гц.",
+        "answer": "E = 0.050 J; Iₘₐₓ = 1.581 A; f = 251.65 Hz.",
         "formula": "E = ½CU² = ½LIₘₐₓ²; f = 1/(2π√(LC))",
         "steps": [
-          "E = ½ × 10⁻⁵ × 100² = 0.05 Дж.",
-          "Iₘₐₓ = √(2E/L) = √(0.1/0.04) = 1.581 А.",
-          "f = 1/(2π√(0.04 × 10⁻⁵)) = 251.65 Гц."
+          "The initial capacitor energy is E = ½CU² = ½ × 10⁻⁵ × 100² = 0.050 J.",
+          "At maximum current the energy is magnetic: ½LI² = E, so Iₘₐₓ = √(0.10/0.040) = 1.581 A.",
+          "f = 1/(2π√(LC)) = 251.65 Hz."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 10 μF = 10⁻⁵ F; U = 100 V; L = 0.040 H",
+        "goal": "Stored energy, maximum current and frequency",
+        "note": "This assumes an ideal LC circuit without energy loss.",
+        "equations": [
+          "E=\\frac{CU^2}{2}=\\frac{10^{-5}(100)^2}{2}=0.050\\ \\mathrm{J}",
+          "\\frac{LI_{\\max}^2}{2}=E\\ \\Rightarrow\\ I_{\\max}=\\sqrt{\\frac{2E}{L}}",
+          "I_{\\max}=\\sqrt{\\frac{0.10}{0.040}}=1.581\\ \\mathrm{A}",
+          "f=\\frac{1}{2\\pi\\sqrt{LC}}=251.65\\ \\mathrm{Hz}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "1-8",
         "title": "8. Superposition",
         "page": 4,
         "prompt": "Addition of two vibrations of the same frequency Two harmonic oscillations are given by x1=4cos(ωt) cm, x2=3cos(ωt+π/3) cm. Find the amplitude and initial phase of the resulting oscillation.",
-        "answer": "x = 6.083 cos(ωt + 0.441) см.",
+        "answer": "x = 6.083 cos(ωt + 0.441) cm.",
         "formula": "A = √(A₁² + A₂² + 2A₁A₂ cosΔφ)",
         "steps": [
-          "x = (4 + 3 cos60°)cosωt − 3 sin60° sinωt = 5.5 cosωt − 2.598 sinωt, в сантиметрах.",
-          "A = √37 = 6.083 см. φ = atan(2.598/5.5) = 0.441 рад = 25.28°."
+          "Expand the shifted cosine: x = (4 + 3 cos60°)cosωt − 3 sin60° sinωt = 5.5 cosωt − 2.598 sinωt cm.",
+          "The resultant amplitude is √(5.5² + 2.598²) = √37 = 6.083 cm.",
+          "For x = A cos(ωt + φ), φ = atan(2.598/5.5) = 0.441 rad = 25.28°."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "x₁ = 4 cosωt cm; x₂ = 3 cos(ωt + π/3) cm",
+        "goal": "Resultant amplitude and initial phase",
+        "note": "Amplitudes do not simply add unless the phases match.",
+        "equations": [
+          "x=(4+3\\cos60^\\circ)\\cos\\omega t-3\\sin60^\\circ\\sin\\omega t",
+          "x=5.5\\cos\\omega t-2.598\\sin\\omega t\\ \\mathrm{cm}",
+          "A=\\sqrt{5.5^2+2.598^2}=\\sqrt{37}=6.083\\ \\mathrm{cm}",
+          "\\phi=\\arctan\\frac{2.598}{5.5}=0.441\\ \\mathrm{rad}"
+        ],
+        "method": "For ideal harmonic motion the restoring acceleration is proportional to displacement. Read A and ω from the motion equation, then use differentiation for velocity or conservation of mechanical energy for energy questions. The phase fixes the initial state but does not change the ideal total energy.",
+        "unitCheck": "Displacement and amplitude are lengths; ω has units s⁻¹, velocity m/s, and ½mω²A² has units kg·m²/s² = J."
       }
     ]
   },
@@ -125,109 +215,180 @@
         "title": "1. Word search",
         "page": 5,
         "prompt": "Find 15 words from Lecture 2.",
-        "answer": "Точное заполнение неоднозначно из-за опечаток в исходной сетке.",
+        "answer": "An exact set of 15 words is not established from the supplied solution document.",
         "formula": "Wave vocabulary",
         "steps": [
-          "В исходном решении перечислены LONGITUDINAL, WAVE, MAGNET, FREQUENCY, MECHANICAL, SUPERPOSITION, DOPPLER, WAVELENGTH, MAGNETIC, ENERGY, INTENSITY, EXPLORATION.",
-          "Сетка в исходном задании содержит опечатки: MPLITUDE, PLECTRIC, EFLECTION, ELECTROMAGNETI. Предполагаемые исправления: AMPLITUDE, ELECTRIC, REFLECTION, ELECTROMAGNETIC.",
-          "Однозначный список ровно из 15 слов без исправления сетки не установлен. Эта карточка справочная; сетка для заполнения в PDF решений отсутствует."
+          "Recorded terms include LONGITUDINAL, WAVE, MAGNET, FREQUENCY, MECHANICAL, SUPERPOSITION, DOPPLER, WAVELENGTH, MAGNETIC, ENERGY, INTENSITY and EXPLORATION.",
+          "The source reports misprinted fragments MPLITUDE, PLECTRIC, EFLECTION and ELECTROMAGNETI, probably intended as AMPLITUDE, ELECTRIC, REFLECTION and ELECTROMAGNETIC."
         ],
-        "referenceOnly": true
+        "referenceOnly": true,
+        "given": "The supplied PDF contains a word-search answer note",
+        "goal": "Review the recorded wave vocabulary",
+        "note": "This is an optional reference activity, not a physics checkpoint; the complete original grid is unavailable here.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "2-2",
         "title": "2. Multiple choice",
         "page": 5,
         "prompt": "Reference activity from the supplied worked-solutions document. The complete original exercise is not included in this PDF.",
-        "answer": "Ключ: B, C, B. Основные понятия приведены выше.",
+        "answer": "Recorded key: B, C, B.",
         "formula": "Wave energy; transverse oscillations; Doppler effect",
         "steps": [
-          "Волна переносит энергию. В поперечной волне колебания перпендикулярны распространению.",
-          "Эффект Доплера — изменение наблюдаемой частоты из-за относительного движения источника и наблюдателя.",
-          "Ключ исходного решения: 1 — B, 2 — C, 3 — B. Полные формулировки трёх исходных вопросов в PDF решений не приведены."
+          "A wave transports energy. In a transverse wave, displacement is perpendicular to propagation.",
+          "The Doppler effect is a change in observed frequency associated with relative motion.",
+          "The recorded key is 1 — B, 2 — C, 3 — B; the full original question wording is not supplied."
         ],
-        "referenceOnly": true
+        "referenceOnly": true,
+        "given": "The supplied PDF records three wave multiple-choice answers",
+        "goal": "Review the concepts behind the answer key",
+        "note": "Do not treat answer letters as portable: option order in a different test may change.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "2-3",
         "title": "3. LC frequency",
         "page": 5,
         "prompt": "An ideal LC circuit contains a capacitor with capacitance C=4.0 μF and an inductor with inductance L=25 mH. Calculate the angular frequency, frequency f, period T.",
-        "answer": "3162.28 рад/с; 503.29 Гц; 1.987 мс.",
+        "answer": "ω = 3162.28 rad/s; f = 503.29 Hz; T = 1.987 ms.",
         "formula": "ω = 1/√(LC); f = ω/(2π); T = 1/f",
         "steps": [
-          "LC = (4 × 10⁻⁶)(0.025) = 10⁻⁷ с².",
-          "ω = 3162.28 рад/с; f = 503.29 Гц; T = 1.987 мс."
+          "Convert to C = 4 × 10⁻⁶ F and L = 0.025 H. Then LC = 10⁻⁷ s².",
+          "ω = 1/√(LC) = 3162.28 rad/s.",
+          "f = 503.29 Hz and T = 1/f = 1.987 ms."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 4.0 μF; L = 25 mH",
+        "goal": "Angular frequency, frequency and period",
+        "note": "Do not report ω in hertz.",
+        "equations": [
+          "LC=(0.025)(4.0\\times10^{-6})=10^{-7}\\ \\mathrm{s^2}",
+          "\\omega=\\frac{1}{\\sqrt{LC}}=3162.28\\ \\mathrm{rad/s}",
+          "f=\\frac{\\omega}{2\\pi}=503.29\\ \\mathrm{Hz}",
+          "T=\\frac{1}{f}=1.987\\ \\mathrm{ms}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "2-4",
         "title": "4. Maximum current",
         "page": 6,
         "prompt": "A capacitor of C=10nF is initially charged to a voltage of Vmax=20V. It is then connected to an inductor with L=50mH .Find the maximum current in the circuit.",
-        "answer": "Iₘₐₓ = 8.944 мА.",
+        "answer": "Iₘₐₓ = 8.944 mA.",
         "formula": "Iₘₐₓ = Uₘₐₓ√(C/L)",
         "steps": [
-          "Приравниваем начальную энергию конденсатора и максимальную энергию катушки: ½CU² = ½LI².",
-          "Iₘₐₓ = 20√(10⁻⁸/0.05) = 0.008944 А."
+          "Equate initial electric and maximum magnetic energy: ½CU² = ½LI².",
+          "Iₘₐₓ = U√(C/L) = 20√(10⁻⁸/0.050) = 0.008944 A."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 10 nF = 10⁻⁸ F; Uₘₐₓ = 20 V; L = 0.050 H",
+        "goal": "Maximum inductor current",
+        "note": "The voltage amplitude is multiplied by √(C/L), not by C/L.",
+        "equations": [
+          "\\frac{CU_{\\max}^2}{2}=\\frac{LI_{\\max}^2}{2}",
+          "I_{\\max}=U_{\\max}\\sqrt{\\frac{C}{L}}=20\\sqrt{\\frac{10^{-8}}{0.050}}",
+          "I_{\\max}=0.008944\\ \\mathrm{A}=8.944\\ \\mathrm{mA}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "2-5",
         "title": "5. Charge",
         "page": 6,
         "prompt": "An LC circuit has L=0.20 H, C=5.0 μF. The maximum charge on the capacitor is Qmax⁡=2.0 μC. At t=0, the capacitor has maximum positive charge. Find: The angular frequency, the charge q(t), the charge at t=2.0 ms.",
-        "answer": "ω = 1000 рад/с; q(2 мс) = −0.832 мкКл.",
+        "answer": "ω = 1000 rad/s; q(2 ms) = −0.832 μC.",
         "formula": "ω = 1/√(LC); q(t) = Q cos(ωt)",
         "steps": [
-          "ω = 1/√(0.20 × 5 × 10⁻⁶) = 1000 рад/с.",
-          "Начальный заряд максимален и положителен, поэтому q(t) = 2 × 10⁻⁶ cos(1000t) Кл.",
-          "q(0.002) = 2 × 10⁻⁶ cos2 = −8.323 × 10⁻⁷ Кл."
+          "ω = 1/√(0.20 × 5 × 10⁻⁶) = 1000 rad/s.",
+          "The initially maximal positive charge sets zero cosine phase: q(t) = 2 × 10⁻⁶ cos(1000t) C.",
+          "At t = 0.002 s, q = 2 × 10⁻⁶ cos2 = −8.323 × 10⁻⁷ C."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "L = 0.20 H; C = 5.0 μF; Q = 2.0 μC; q(0) = +Q",
+        "goal": "ω, q(t) and q at 2.0 ms",
+        "note": "The trigonometric argument is in radians.",
+        "equations": [
+          "\\omega=\\frac{1}{\\sqrt{LC}}=\\frac{1}{\\sqrt{0.20(5.0\\times10^{-6})}}=1000\\ \\mathrm{rad/s}",
+          "q(t)=Q\\cos\\omega t=2.0\\times10^{-6}\\cos(1000t)\\ \\mathrm{C}",
+          "q(0.002)=2.0\\times10^{-6}\\cos2=-8.323\\times10^{-7}\\ \\mathrm{C}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "2-6",
         "title": "6. Energy and voltage",
         "page": 7,
         "prompt": "An LC circuit has L=40 mH, C=2.0 μF. The maximum current is Imax⁡=0.50 A. Calculate:the total energy of the oscillation, the maximum voltage across the capacitor.",
-        "answer": "E = 5 мДж; Uₘₐₓ = 70.71 В.",
+        "answer": "E = 5.0 mJ; Uₘₐₓ = 70.71 V.",
         "formula": "E = ½LIₘₐₓ²; Uₘₐₓ = √(2E/C)",
         "steps": [
-          "E = ½ × 0.04 × 0.50² = 0.005 Дж.",
-          "Uₘₐₓ = √(0.01/(2 × 10⁻⁶)) = 70.71 В."
+          "E = ½LI² = ½ × 0.040 × 0.50² = 0.0050 J.",
+          "At maximum voltage, ½CU² = E. Thus Uₘₐₓ = √(0.010/(2 × 10⁻⁶)) = 70.71 V."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "L = 40 mH = 0.040 H; C = 2.0 μF; Iₘₐₓ = 0.50 A",
+        "goal": "Total energy and maximum capacitor voltage",
+        "note": "Use peak current with the maximum stored magnetic energy.",
+        "equations": [
+          "E=\\frac{LI_{\\max}^2}{2}=\\frac{0.040(0.50)^2}{2}=0.0050\\ \\mathrm{J}",
+          "\\frac{CU_{\\max}^2}{2}=E\\ \\Rightarrow\\ U_{\\max}=\\sqrt{\\frac{2E}{C}}",
+          "U_{\\max}=\\sqrt{\\frac{0.010}{2.0\\times10^{-6}}}=70.71\\ \\mathrm{V}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "2-7",
         "title": "7. LC parameters",
         "page": 7,
         "prompt": "An LC circuit has capacitance C=8 μF and inductance L=0.125 H. The maximum charge on the capacitor is Qmax⁡=4 μC. Find:the angular frequency ω, the maximum current Imax⁡, the maximum voltage across the capacitor.",
-        "answer": "1000 рад/с; 4 мА; 0.5 В.",
+        "answer": "ω = 1000 rad/s; Iₘₐₓ = 4.0 mA; Uₘₐₓ = 0.50 V.",
         "formula": "ω = 1/√(LC); Iₘₐₓ = ωQ; Uₘₐₓ = Q/C",
         "steps": [
-          "ω = 1/√(0.125 × 8 × 10⁻⁶) = 1000 рад/с.",
-          "Iₘₐₓ = 1000 × 4 × 10⁻⁶ = 0.004 А.",
-          "Uₘₐₓ = 4 × 10⁻⁶/(8 × 10⁻⁶) = 0.5 В."
+          "ω = 1/√(0.125 × 8 × 10⁻⁶) = 1000 rad/s.",
+          "Iₘₐₓ = ωQ = 1000 × 4 × 10⁻⁶ = 0.0040 A.",
+          "Uₘₐₓ = Q/C = (4 × 10⁻⁶)/(8 × 10⁻⁶) = 0.50 V."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 8 μF; L = 0.125 H; Q = 4 μC",
+        "goal": "ω, maximum current and maximum voltage",
+        "note": "Charge and capacitance must use consistent units.",
+        "equations": [
+          "\\omega=\\frac{1}{\\sqrt{0.125(8.0\\times10^{-6})}}=1000\\ \\mathrm{rad/s}",
+          "I_{\\max}=\\omega Q=1000(4.0\\times10^{-6})=0.0040\\ \\mathrm{A}",
+          "U_{\\max}=\\frac{Q}{C}=\\frac{4.0\\times10^{-6}}{8.0\\times10^{-6}}=0.50\\ \\mathrm{V}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       },
       {
         "id": "2-8",
         "title": "8. Instantaneous current",
         "page": 8,
         "prompt": "An ideal LC circuit contains a 20 μF capacitor and a 50 mH inductor. The capacitor is initially charged to 12 V. At a certain moment, the capacitor voltage is 6 V. Find the current in the inductor at this moment.",
-        "answer": "Модуль тока: 0.2078 А.",
+        "answer": "Magnitude of I = 0.2078 A.",
         "formula": "I² = C(Uₘₐₓ² − U²)/L",
         "steps": [
-          "Из сохранения энергии: ½CUₘₐₓ² = ½CU² + ½LI².",
-          "I² = 20 × 10⁻⁶ × (12² − 6²)/0.05 = 0.0432 А².",
-          "Модуль тока равен √0.0432 = 0.2078 А; направление из условия не определяется."
+          "Conserve energy: ½CU₀² = ½CU² + ½LI².",
+          "I² = C(U₀² − U²)/L = 20 × 10⁻⁶ × (144 − 36)/0.050 = 0.0432 A².",
+          "The current magnitude is √0.0432 = 0.2078 A."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 20 μF; L = 0.050 H; initial voltage 12 V; instantaneous voltage 6 V",
+        "goal": "Magnitude of the instantaneous current",
+        "note": "The voltage value alone does not establish current direction.",
+        "equations": [
+          "\\frac{CU_0^2}{2}=\\frac{CU^2}{2}+\\frac{LI^2}{2}",
+          "I^2=\\frac{C(U_0^2-U^2)}{L}=\\frac{20\\times10^{-6}(12^2-6^2)}{0.050}=0.0432\\ \\mathrm{A^2}",
+          "\\lvert I\\rvert=\\sqrt{0.0432}=0.2078\\ \\mathrm{A}"
+        ],
+        "method": "An ideal LC circuit exchanges electric energy in the capacitor and magnetic energy in the inductor. Total energy is conserved, while the natural angular frequency depends only on L and C. At maximum charge the current is zero; at maximum current the capacitor voltage is zero.",
+        "unitCheck": "Use H, F, V, A and C consistently. Both CU² and LI² have energy units; LC has units s²."
       }
     ]
   },
@@ -241,11 +402,11 @@
         "title": "1. Sudoku",
         "page": 9,
         "prompt": "Fill the grid with numbers 1–9. Each row must contain numbers 1–9 without repetition. Each column must contain numbers 1–9 without repetition. Each 3×3 box must contain numbers 1–9 without repetition. Use logic—do not guess!",
-        "answer": "Числовая сетка приведена ниже; буквенный ключ отсутствует.",
+        "answer": "Completed number grid available; the letter key is missing.",
         "formula": "Sudoku reference solution",
         "steps": [
-          "Готовая сетка дана ниже. Исходная буквенная расшифровка не приведена, поэтому слово восстановить однозначно нельзя.",
-          "В каждой строке, столбце и квадрате 3 × 3 должны находиться цифры 1–9 без повторений."
+          "Every row, column and 3 × 3 block must contain digits 1–9 once. The completed grid is shown below.",
+          "The source does not provide a complete letter-to-number mapping, so a decoded word cannot be established reliably."
         ],
         "referenceOnly": true,
         "grid": [
@@ -348,86 +509,151 @@
             7,
             9
           ]
-        ]
+        ],
+        "given": "A reference Sudoku solution is recorded in the source",
+        "goal": "Review the completed grid",
+        "note": "This optional puzzle is not part of the guided physics course.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "3-2",
         "title": "2. RMS current",
         "page": 9,
         "prompt": "A sinusoidal current has a peak value of 12 A. Calculate its RMS value.",
-        "answer": "8.485 А.",
+        "answer": "Iᵣₘₛ = 8.485 A.",
         "formula": "Iᵣₘₛ = Iₚₑₐₖ/√2",
         "steps": [
-          "Для синусоидального тока действующее значение равно амплитуде, делённой на √2.",
-          "Iᵣₘₛ = 12/√2 = 8.485 А."
+          "For a sine wave, Iᵣₘₛ = Ipeak/√2.",
+          "Iᵣₘₛ = 12/√2 = 8.485 A."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Sinusoidal peak current Ipeak = 12 A",
+        "goal": "RMS current",
+        "note": "The peak-to-RMS factor applies to sinusoidal waveforms.",
+        "equations": [
+          "I_{\\mathrm{rms}}=\\frac{I_{\\mathrm{peak}}}{\\sqrt2}=\\frac{12}{\\sqrt2}=8.485\\ \\mathrm{A}"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       },
       {
         "id": "3-3",
         "title": "3. Resistor",
         "page": 10,
         "prompt": "A 20 Ω resistor is connected to an AC source with an RMS voltage of 120 V. Calculate: The RMS current, The average power delivered to the resistor.",
-        "answer": "6 А; 720 Вт.",
+        "answer": "Iᵣₘₛ = 6.0 A; P = 720 W.",
         "formula": "Iᵣₘₛ = Uᵣₘₛ/R; P = UᵣₘₛIᵣₘₛ",
         "steps": [
-          "I = 120/20 = 6 А.",
-          "Для чистого резистора cosφ = 1, поэтому P = 120 × 6 = 720 Вт."
+          "Iᵣₘₛ = Vᵣₘₛ/R = 120/20 = 6.0 A.",
+          "A pure resistor has power factor one. P = VI = 120 × 6 = 720 W."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "R = 20 Ω; Vᵣₘₛ = 120 V",
+        "goal": "RMS current and average real power",
+        "note": "RMS values can be used directly; no additional factor 1/2 is needed.",
+        "equations": [
+          "I_{\\mathrm{rms}}=\\frac{V_{\\mathrm{rms}}}{R}=\\frac{120}{20}=6.0\\ \\mathrm{A}",
+          "P=V_{\\mathrm{rms}}I_{\\mathrm{rms}}=120(6.0)=720\\ \\mathrm{W}"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       },
       {
         "id": "3-4",
         "title": "4. Inductive reactance",
         "page": 10,
         "prompt": "An inductor has an inductance of 0.20 H and is connected to an AC source with a frequency of 50 Hz. Calculate its inductive reactance.",
-        "answer": "62.83 Ом.",
+        "answer": "Xᴸ = 62.83 Ω.",
         "formula": "Xᴸ = 2πfL",
         "steps": [
-          "Xᴸ = 2π × 50 × 0.20 = 62.83 Ом."
+          "First find angular frequency ω = 2πf.",
+          "Xᴸ = 2π × 50 × 0.20 = 62.83 Ω."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "L = 0.20 H; f = 50 Hz",
+        "goal": "Inductive reactance",
+        "note": "Inductive reactance increases with frequency.",
+        "equations": [
+          "\\omega=2\\pi f=2\\pi(50)=100\\pi\\ \\mathrm{rad/s}",
+          "X_L=\\omega L=100\\pi(0.20)=62.83\\ \\Omega"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       },
       {
         "id": "3-5",
         "title": "5. Capacitive reactance",
         "page": 10,
         "prompt": "A capacitor has a capacitance of 100 μF and is connected to a 50 Hz AC source. Calculate its capacitive reactance.",
-        "answer": "31.83 Ом.",
+        "answer": "Xᶜ = 31.83 Ω.",
         "formula": "Xᶜ = 1/(2πfC)",
         "steps": [
-          "C = 100 мкФ = 10⁻⁴ Ф.",
-          "Xᶜ = 1/(2π × 50 × 10⁻⁴) = 31.83 Ом."
+          "Use Xᶜ = 1/(2πfC).",
+          "Xᶜ = 1/(2π × 50 × 10⁻⁴) = 31.83 Ω."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "C = 100 μF = 10⁻⁴ F; f = 50 Hz",
+        "goal": "Capacitive reactance",
+        "note": "Capacitive reactance decreases with frequency.",
+        "equations": [
+          "C=100\\ \\mu\\mathrm{F}=10^{-4}\\ \\mathrm{F}",
+          "X_C=\\frac{1}{2\\pi fC}=\\frac{1}{2\\pi(50)(10^{-4})}=31.83\\ \\Omega"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       },
       {
         "id": "3-6",
         "title": "6. AC voltage",
         "page": 11,
         "prompt": "A resistor of R=25 Ω is connected to an AC voltage: v(t)=502sin⁡(100πt) V. Find: The RMS voltage, the RMS current through the resistor, the average power dissipated by the resistor.",
-        "answer": "Буквально: 354.97 В; 14.20 А; 5040.08 Вт.",
+        "answer": "Literal reading: 354.97 V; 14.20 A; 5040.08 W.",
         "formula": "Uᵣₘₛ = Uₘₐₓ/√2; I = Uᵣₘₛ/R; P = Uᵣₘₛ²/R",
         "steps": [
-          "В условии PDF напечатано 502 sin(100πt), поэтому буквально Uₘₐₓ = 502 В.",
-          "Uᵣₘₛ = 354.97 В; I = 354.97/25 = 14.20 А; P = 502²/(2 × 25) = 5040.08 Вт.",
-          "Если автор имел в виду 50√2 sin(100πt), то Uᵣₘₛ = 50 В, I = 2 А, P = 100 Вт. Это альтернативное чтение возможной опечатки."
+          "Read literally, the printed amplitude is 502 V. Vᵣₘₛ = 502/√2 = 354.97 V.",
+          "Iᵣₘₛ = 354.97/25 = 14.20 A. P = 502²/(2 × 25) = 5040.08 W.",
+          "If the intended amplitude was 50√2 V instead, the answers would be 50 V RMS, 2 A RMS and 100 W."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "R = 25 Ω; printed source v(t) = 502 sin(100πt) V",
+        "goal": "RMS voltage, current and average power",
+        "note": "The source may contain a typesetting error. Both interpretations are distinguished rather than silently changing the question.",
+        "equations": [
+          "V_{\\mathrm{rms}}=\\frac{502}{\\sqrt2}=354.97\\ \\mathrm{V}",
+          "I_{\\mathrm{rms}}=\\frac{354.97}{25}=14.20\\ \\mathrm{A}",
+          "P=\\frac{V_{\\mathrm{peak}}^2}{2R}=\\frac{502^2}{2(25)}=5040.08\\ \\mathrm{W}",
+          "V_{\\mathrm{peak}}=50\\sqrt2\\ \\mathrm{V}\\ \\Rightarrow\\ V_{\\mathrm{rms}}=50\\ \\mathrm{V},\\ I=2\\ \\mathrm{A},\\ P=100\\ \\mathrm{W}"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       },
       {
         "id": "3-7",
         "title": "7. Series RLC",
         "page": 11,
         "prompt": "A series RLC circuit has: R=30 Ω, L=0.10 H, C=100 μF. The circuit is connected to a 50 Hz, 120 V RMS source. Calculate: The inductive reactance XL, The capacitive reactance XC, The total impedance, The RMS current The phase angle between the source voltage and current, The average power delivered to the resistor.",
-        "answer": "Z ≈ 30.003 Ом; I ≈ 4.00 А; φ ≈ −0.793°; P ≈ 480 Вт.",
+        "answer": "Z ≈ 30.003 Ω; I ≈ 4.00 A; φ ≈ −0.793°; P ≈ 480 W.",
         "formula": "Z = √(R² + (Xᴸ − Xᶜ)²); tanφ = (Xᴸ − Xᶜ)/R",
         "steps": [
-          "Xᴸ = 2π × 50 × 0.10 = 31.416 Ом; Xᶜ = 31.831 Ом.",
-          "Z = √(30² + (31.416 − 31.831)²) = 30.0029 Ом; I = 120/Z = 3.9996 А.",
-          "φ = −0.793°: ток опережает напряжение. P = I²R = 479.91 Вт."
+          "Xᴸ = 2πfL = 31.416 Ω; Xᶜ = 1/(2πfC) = 31.831 Ω.",
+          "Z = √(30² + (31.416 − 31.831)²) = 30.0029 Ω, so Iᵣₘₛ = 120/Z = 3.9996 A.",
+          "φ = atan((Xᴸ − Xᶜ)/R) = −0.793°. Current leads slightly. P = I²R = 479.91 W."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "R = 30 Ω; L = 0.10 H; C = 100 μF; f = 50 Hz; Vᵣₘₛ = 120 V",
+        "goal": "Reactances, impedance, current, phase and power",
+        "note": "Subtract inductive and capacitive reactances before forming impedance magnitude.",
+        "equations": [
+          "X_L=2\\pi(50)(0.10)=31.416\\ \\Omega",
+          "X_C=\\frac{1}{2\\pi(50)(100\\times10^{-6})}=31.831\\ \\Omega",
+          "Z=\\sqrt{30^2+(31.416-31.831)^2}=30.0029\\ \\Omega",
+          "I_{\\mathrm{rms}}=\\frac{120}{30.0029}=3.9996\\ \\mathrm{A}",
+          "\\phi=\\arctan\\frac{31.416-31.831}{30}=-0.793^\\circ",
+          "P=I_{\\mathrm{rms}}^2R=(3.9996)^2(30)=479.91\\ \\mathrm{W}"
+        ],
+        "method": "Use sinusoidal steady-state relationships. Resistance and reactance describe different phase components, so combine them by impedance magnitude rather than adding their magnitudes. Keep peak and RMS values distinct throughout the power calculation.",
+        "unitCheck": "Reactance and impedance are in Ω; Vᵣₘₛ/Z is in A; Iᵣₘₛ²R is in W."
       }
     ]
   },
@@ -441,159 +667,275 @@
         "title": "1. Plane mirror",
         "page": 12,
         "prompt": "An object is placed 1.5 m in front of a plane mirror. Find the distance between the object and its image. Determine the magnification. Describe the image.",
-        "answer": "3 м; M = 1; изображение мнимое, прямое, равное по размеру.",
+        "answer": "Separation = 3.0 m; M = +1; virtual, upright, same size.",
         "formula": "dᵢ = −dₒ; M = −dᵢ/dₒ",
         "steps": [
-          "В плоском зеркале изображение находится на таком же расстоянии за зеркалом: dᵢ = −1.5 м.",
-          "Расстояние между объектом и изображением равно 1.5 + 1.5 = 3 м; M = 1."
+          "A plane mirror puts the virtual image the same distance behind the mirror: dᵢ = −1.5 m.",
+          "Separation is 1.5 + 1.5 = 3.0 m. M = −dᵢ/dₒ = +1."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Object distance 1.5 m from a plane mirror",
+        "goal": "Object-to-image separation, magnification and image type",
+        "note": "The separation is twice the object-to-mirror distance.",
+        "equations": [
+          "d_i=-d_o=-1.5\\ \\mathrm{m}",
+          "s=d_o+\\lvert d_i\\rvert=1.5+1.5=3.0\\ \\mathrm{m}",
+          "M=-\\frac{d_i}{d_o}=-\\frac{-1.5}{1.5}=+1"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-2",
         "title": "2. Concave mirror",
         "page": 12,
         "prompt": "A concave mirror produces a real image 30 cm in front of the mirror when an object is placed 60 cm in front of it. Find: the focal length; the radius of curvature; the magnification; the type of image.",
-        "answer": "f = 20 см; R = 40 см; M = −0.5; действительное, перевёрнутое, уменьшенное.",
+        "answer": "f = 20 cm; R = 40 cm; M = −0.50; real, inverted, diminished.",
         "formula": "1/f = 1/dₒ + 1/dᵢ; R = 2f",
         "steps": [
-          "f = (60 × 30)/(60 + 30) = 20 см; R = 40 см.",
-          "M = −30/60 = −0.5. Отрицательный знак означает перевёрнутое изображение."
+          "f = dₒdᵢ/(dₒ + dᵢ) = 60 × 30/90 = 20 cm.",
+          "R = 2f = 40 cm and M = −30/60 = −0.50."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Concave mirror; dₒ = 60 cm; real dᵢ = 30 cm",
+        "goal": "Focal length, radius and magnification",
+        "note": "The negative magnification sign indicates inversion.",
+        "equations": [
+          "\\frac1f=\\frac1{60}+\\frac1{30}=\\frac3{60}\\ \\mathrm{cm^{-1}}",
+          "f=20\\ \\mathrm{cm},\\quad R=2f=40\\ \\mathrm{cm}",
+          "M=-\\frac{30}{60}=-0.50"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-3",
         "title": "3. Concave mirror",
         "page": 13,
         "prompt": "An object 4 cm high is placed 15 cm in front of a concave mirror with focal length 10 cm. Find:image distance; magnification; image height; type of image.",
-        "answer": "30 см; M = −2; hᵢ = −8 см; действительное, перевёрнутое, увеличенное.",
+        "answer": "dᵢ = 30 cm; M = −2; hᵢ = −8 cm; real, inverted, enlarged.",
         "formula": "dᵢ = fdₒ/(dₒ − f); hᵢ = Mhₒ",
         "steps": [
-          "dᵢ = 10 × 15/(15 − 10) = 30 см.",
-          "M = −30/15 = −2; hᵢ = −2 × 4 = −8 см."
+          "dᵢ = fdₒ/(dₒ − f) = 10 × 15/5 = 30 cm.",
+          "M = −30/15 = −2. Then hᵢ = Mhₒ = −2 × 4 = −8 cm."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Concave mirror; f = 10 cm; dₒ = 15 cm; hₒ = 4 cm",
+        "goal": "Image distance, magnification, height and type",
+        "note": "Signed image height describes orientation; the size is 8 cm.",
+        "equations": [
+          "\\frac1{d_i}=\\frac1{10}-\\frac1{15}=\\frac1{30}\\ \\mathrm{cm^{-1}}",
+          "d_i=30\\ \\mathrm{cm},\\quad M=-\\frac{30}{15}=-2",
+          "h_i=Mh_o=(-2)(4)=-8\\ \\mathrm{cm}"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-4",
         "title": "4. Convex mirror",
         "page": 13,
         "prompt": "An object is placed 40 cm in front of a convex mirror with focal length 20 cm. Find: image distance; magnification; type of image.",
-        "answer": "−13.33 см; M = +0.333; мнимое, прямое, уменьшенное.",
+        "answer": "Virtual, upright, diminished image at −13.33 cm; M = +0.333.",
         "formula": "1/dᵢ = 1/f − 1/dₒ",
         "steps": [
-          "Для выпуклого зеркала f = −20 см.",
-          "1/dᵢ = −1/20 − 1/40 = −3/40, поэтому dᵢ = −13.33 см.",
-          "M = −dᵢ/dₒ = +0.333."
+          "Use the negative focal length of a convex mirror: 1/dᵢ = −1/20 − 1/40 = −3/40.",
+          "dᵢ = −13.33 cm and M = −(−13.33)/40 = +0.333."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Convex mirror; dₒ = 40 cm; f = −20 cm",
+        "goal": "Image distance, magnification and type",
+        "note": "A positive stated curvature magnitude does not make a convex mirror's focal length positive in this convention.",
+        "equations": [
+          "f=-20\\ \\mathrm{cm}",
+          "\\frac1{d_i}=-\\frac1{20}-\\frac1{40}=-\\frac3{40}\\ \\mathrm{cm^{-1}}",
+          "d_i=-13.33\\ \\mathrm{cm},\\quad M=-\\frac{-13.33}{40}=+0.333"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-5",
         "title": "5. Converging lens",
         "page": 14,
         "prompt": "A converging lens has focal length 20 cm. An object is placed 60 cm from the lens. Find: image distance; magnification; image type.",
-        "answer": "30 см; M = −0.5; действительное, перевёрнутое, уменьшенное.",
+        "answer": "dᵢ = 30 cm; M = −0.50; real, inverted, diminished.",
         "formula": "1/dᵢ = 1/f − 1/dₒ",
         "steps": [
-          "1/dᵢ = 1/20 − 1/60 = 1/30, поэтому dᵢ = 30 см.",
-          "M = −30/60 = −0.5."
+          "1/dᵢ = 1/20 − 1/60 = 1/30, giving dᵢ = 30 cm.",
+          "M = −30/60 = −0.50."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Converging lens; f = 20 cm; dₒ = 60 cm",
+        "goal": "Image distance, magnification and type",
+        "note": "A real object beyond 2f gives a smaller real image between f and 2f.",
+        "equations": [
+          "\\frac1{d_i}=\\frac1{20}-\\frac1{60}=\\frac1{30}\\ \\mathrm{cm^{-1}}",
+          "d_i=30\\ \\mathrm{cm},\\quad M=-\\frac{30}{60}=-0.50"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-6",
         "title": "6. Focal length",
         "page": 14,
         "prompt": "An object is located 25 cm from a converging lens. A real image is formed 50 cm from the lens. Find: focal length; optical power; magnification.",
-        "answer": "16.67 см; +6 дптр; M = −2.",
+        "answer": "f = 16.67 cm; D = +6.0 dioptres; M = −2.",
         "formula": "f = dₒdᵢ/(dₒ + dᵢ); D = 1/f",
         "steps": [
-          "f = 25 × 50/75 = 16.667 см = 0.16667 м.",
-          "Для оптической силы используем метры: D = 1/0.16667 = +6 дптр.",
+          "f = 25 × 50/(25 + 50) = 16.667 cm = 0.16667 m.",
+          "D = 1/f in metres = +6.0 dioptres.",
           "M = −50/25 = −2."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "dₒ = 25 cm; real dᵢ = 50 cm",
+        "goal": "Focal length, optical power and magnification",
+        "note": "Use metres, not centimetres, when calculating dioptres.",
+        "equations": [
+          "f=\\frac{d_od_i}{d_o+d_i}=\\frac{25(50)}{25+50}=16.667\\ \\mathrm{cm}",
+          "f=0.16667\\ \\mathrm{m},\\quad D=\\frac1f=6.0\\ \\mathrm{m^{-1}}",
+          "M=-\\frac{50}{25}=-2"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-7",
         "title": "7. Diverging lens",
         "page": 15,
         "prompt": "A diverging lens has focal length −15 cm. An object is placed 30 cm in front of the lens. Find: image distance; magnification; image type.",
-        "answer": "−10 см; M = +0.333; мнимое, прямое, уменьшенное.",
+        "answer": "dᵢ = −10 cm; M = +0.333; virtual, upright, diminished.",
         "formula": "1/dᵢ = 1/f − 1/dₒ",
         "steps": [
-          "1/dᵢ = −1/15 − 1/30 = −1/10, поэтому dᵢ = −10 см.",
+          "1/dᵢ = −1/15 − 1/30 = −1/10, so dᵢ = −10 cm.",
           "M = −(−10)/30 = +1/3."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Diverging lens; f = −15 cm; dₒ = 30 cm",
+        "goal": "Image distance, magnification and type",
+        "note": "The image is on the object's side of the lens.",
+        "equations": [
+          "\\frac1{d_i}=-\\frac1{15}-\\frac1{30}=-\\frac1{10}\\ \\mathrm{cm^{-1}}",
+          "d_i=-10\\ \\mathrm{cm},\\quad M=-\\frac{-10}{30}=+\\frac13"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-8",
         "title": "8. Object distance",
         "page": 15,
         "prompt": "A converging lens has focal length 12 cm and produces a real image 36 cm from the lens. Find: object distance; magnification; whether the image is enlarged or reduced.",
-        "answer": "dₒ = 18 см; M = −2.",
+        "answer": "dₒ = 18 cm; image enlarged twofold and inverted.",
         "formula": "1/dₒ = 1/f − 1/dᵢ",
         "steps": [
-          "1/dₒ = 1/12 − 1/36 = 2/36, поэтому dₒ = 18 см.",
-          "M = −36/18 = −2: изображение увеличено вдвое и перевёрнуто."
+          "1/dₒ = 1/12 − 1/36 = 2/36, so dₒ = 18 cm.",
+          "M = −36/18 = −2."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Converging lens; f = 12 cm; real dᵢ = 36 cm",
+        "goal": "Object distance and magnification",
+        "note": "A magnification of −2 has size factor 2, not −2.",
+        "equations": [
+          "\\frac1{d_o}=\\frac1{12}-\\frac1{36}=\\frac2{36}\\ \\mathrm{cm^{-1}}",
+          "d_o=18\\ \\mathrm{cm},\\quad M=-\\frac{36}{18}=-2"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "5-9",
         "title": "9. Double slit",
         "page": 15,
         "prompt": "In a double-slit experiment, the slit separation is d=0.20 mm and the screen is L=2.0 m away. Monochromatic light has wavelength λ=600 nm. Find the distance between adjacent bright fringes.",
-        "answer": "Δy = 6 мм.",
+        "answer": "Δy = 6.0 mm.",
         "formula": "Δy = λL/d",
         "steps": [
-          "d = 0.20 × 10⁻³ м; λ = 600 × 10⁻⁹ м.",
-          "Δy = 600 × 10⁻⁹ × 2/(0.20 × 10⁻³) = 0.006 м."
+          "Convert d = 0.20 × 10⁻³ m and λ = 600 × 10⁻⁹ m.",
+          "Δy = λL/d = (600 × 10⁻⁹ × 2)/(0.20 × 10⁻³) = 0.0060 m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "d = 0.20 mm; L = 2.0 m; λ = 600 nm",
+        "goal": "Adjacent bright-fringe spacing",
+        "note": "The formula assumes small angles and a sufficiently distant screen.",
+        "equations": [
+          "d=2.0\\times10^{-4}\\ \\mathrm{m},\\quad \\lambda=6.0\\times10^{-7}\\ \\mathrm{m}",
+          "\\Delta y=\\frac{\\lambda L}{d}=\\frac{(6.0\\times10^{-7})(2.0)}{2.0\\times10^{-4}}=0.0060\\ \\mathrm{m}",
+          "\\Delta y=6.0\\ \\mathrm{mm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "5-10",
         "title": "10. Wavelength",
         "page": 16,
         "prompt": "In a Young's double-slit experiment, the distance between adjacent bright fringes is 4 mm. The slit separation is 0.25 mm, and the screen is 2 m away. Find the wavelength of the light.",
-        "answer": "λ = 500 нм.",
+        "answer": "λ = 500 nm.",
         "formula": "λ = Δy·d/L",
         "steps": [
-          "Δy = 4 × 10⁻³ м; d = 0.25 × 10⁻³ м.",
-          "λ = 4 × 10⁻³ × 0.25 × 10⁻³/2 = 5 × 10⁻⁷ м."
+          "Rearrange Δy = λL/d to λ = Δy d/L.",
+          "λ = (4 × 10⁻³)(0.25 × 10⁻³)/2 = 5.0 × 10⁻⁷ m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Δy = 4 mm; d = 0.25 mm; L = 2 m",
+        "goal": "Wavelength",
+        "note": "Both measured millimetre distances must be converted before multiplication.",
+        "equations": [
+          "\\lambda=\\frac{\\Delta y\\,d}{L}",
+          "\\lambda=\\frac{(4.0\\times10^{-3})(0.25\\times10^{-3})}{2.0}=5.0\\times10^{-7}\\ \\mathrm{m}=500\\ \\mathrm{nm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "5-11",
         "title": "11. Third bright fringe",
         "page": 16,
         "prompt": "A double-slit experiment uses light of wavelength 500 nm. The slit separation is 0.10 mm, and the screen is 1.5 m away. Find the position of the third bright fringe measured from the central maximum.",
-        "answer": "y₃ = ±22.5 мм.",
+        "answer": "y₃ = ±22.5 mm.",
         "formula": "yₘ = mλL/d",
         "steps": [
-          "m = 3; λ = 500 × 10⁻⁹ м; d = 0.10 × 10⁻³ м.",
-          "y₃ = 3 × 500 × 10⁻⁹ × 1.5/(10⁻⁴) = 0.0225 м. Полосы расположены симметрично относительно центра."
+          "yₘ = mλL/d. Substitute y₃ = 3 × 500 × 10⁻⁹ × 1.5/(0.10 × 10⁻³).",
+          "y₃ = 0.0225 m. Matching fringes lie on both sides of the centre."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "λ = 500 nm; d = 0.10 mm; L = 1.5 m; fringe order m = 3",
+        "goal": "Third bright-fringe position from the centre",
+        "note": "The central maximum is order m = 0.",
+        "equations": [
+          "y_m=\\frac{m\\lambda L}{d}",
+          "y_3=\\frac{3(500\\times10^{-9})(1.5)}{0.10\\times10^{-3}}=0.0225\\ \\mathrm{m}",
+          "y_3=\\pm22.5\\ \\mathrm{mm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "5-12",
         "title": "12. Combined optics",
         "page": 17,
         "prompt": "A converging lens has focal length 10 cm. An object of height 2 cm is placed 30 cm from the lens. Find the image distance. Find the magnification and image height. Determine the type of image. The image is then used as an object for a double- slit interference experiment. The slit separation is 0.20 mm, the screen is 2 m away, and the wavelength is 600 nm. Find the fringe spacing.",
-        "answer": "dᵢ = 15 см; M = −0.5; hᵢ = −1 см; Δy = 6 мм.",
+        "answer": "dᵢ = 15 cm; M = −0.50; hᵢ = −1 cm; Δy = 6.0 mm.",
         "formula": "1/f = 1/dₒ + 1/dᵢ; M = −dᵢ/dₒ; Δy = λL/d",
         "steps": [
-          "dᵢ = 10 × 30/(30 − 10) = 15 см.",
-          "M = −15/30 = −0.5; hᵢ = M × 2 = −1 см. Изображение действительное, перевёрнутое, уменьшенное.",
-          "Δy = 600 × 10⁻⁹ × 2/(0.20 × 10⁻³) = 0.006 м."
+          "For the lens, dᵢ = 10 × 30/(30 − 10) = 15 cm.",
+          "M = −15/30 = −0.50; hᵢ = −1 cm. The image is real, inverted and diminished.",
+          "For the given double-slit geometry, Δy = λL/d = 0.0060 m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Lens f = 10 cm, dₒ = 30 cm, hₒ = 2 cm; double slit d = 0.20 mm, L = 2 m, λ = 600 nm",
+        "goal": "Lens image properties and subsequent fringe spacing",
+        "note": "Keep the lens-image calculation separate from the specified slit-to-screen geometry.",
+        "equations": [
+          "\\frac1{d_i}=\\frac1{10}-\\frac1{30}=\\frac1{15}\\ \\mathrm{cm^{-1}}",
+          "d_i=15\\ \\mathrm{cm},\\quad M=-\\frac{15}{30}=-0.50",
+          "h_i=(-0.50)(2)=-1\\ \\mathrm{cm}",
+          "\\Delta y=\\frac{(600\\times10^{-9})(2)}{0.20\\times10^{-3}}=0.0060\\ \\mathrm{m}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       }
     ]
   },
@@ -607,107 +949,188 @@
         "title": "1. Concave mirror ray diagram",
         "page": 18,
         "prompt": "A spherical concave mirror has a radius of curvature with a magnitude of 60 cm. The object distance to the mirror is 20 cm. a) Construct a ray diagram for this arrangement. b) Determine the position of the image. c) Determine the magnification of the image. d) Type of image",
-        "answer": "dᵢ = −60 см; M = +3.",
+        "answer": "dᵢ = −60 cm; M = +3.",
         "formula": "f = R/2; 1/dᵢ = 1/f − 1/dₒ",
         "steps": [
-          "f = 60/2 = 30 см. 1/dᵢ = 1/30 − 1/20 = −1/60, поэтому dᵢ = −60 см.",
-          "M = −(−60)/20 = +3. Изображение мнимое, прямое и увеличенное.",
-          "Для построения проведите луч параллельно оси: после отражения он проходит через F. Другой луч направьте к центру кривизны C: он отражается по тому же пути. Продолжения отражённых лучей за зеркалом пересекутся в изображении."
+          "f = R/2 = 30 cm. Then 1/dᵢ = 1/30 − 1/20 = −1/60.",
+          "dᵢ = −60 cm; M = −(−60)/20 = +3. The image is virtual, upright and enlarged.",
+          "A parallel incident ray reflects through F; a ray directed along the centre-of-curvature line retraces its path. Extend the reflected rays behind the mirror to locate their virtual intersection."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Concave mirror; R = 60 cm; dₒ = 20 cm",
+        "goal": "Image position, magnification, type and ray construction",
+        "note": "The object is inside the focal length, so reflected rays diverge and their backward extensions intersect.",
+        "equations": [
+          "f=\\frac R2=\\frac{60}{2}=30\\ \\mathrm{cm}",
+          "\\frac1{d_i}=\\frac1{30}-\\frac1{20}=-\\frac1{60}\\ \\mathrm{cm^{-1}}",
+          "d_i=-60\\ \\mathrm{cm},\\quad M=-\\frac{-60}{20}=+3"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "6-2",
         "title": "15.6. Concave mirror",
         "page": 19,
         "prompt": "The image of an object in a concave spherical mirror is twice the size of the object. The distance between the object and the image is 15 cm. Find: (1) the focal length, and (2) the optical power of the mirror.",
-        "answer": "В обоих случаях f = 10 см; D = +10 дптр.",
+        "answer": "f = 10 cm; D = +10 dioptres in both cases.",
         "formula": "1/f = 1/dₒ + 1/dᵢ; D = 1/f",
         "steps": [
-          "Действительное изображение: dᵢ = 2dₒ, dᵢ − dₒ = 15 см. Тогда dₒ = 15 см, dᵢ = 30 см, f = 10 см.",
-          "Мнимое изображение: dᵢ = −2dₒ; расстояние между объектом и изображением равно 3dₒ = 15 см. Тогда dₒ = 5 см, dᵢ = −10 см и снова f = 10 см.",
-          "D = 1/0.10 = +10 дптр."
+          "For a real enlarged image, dᵢ = 2dₒ and dᵢ − dₒ = 15 cm. Thus dₒ = 15 cm and dᵢ = 30 cm, giving f = 10 cm.",
+          "For a virtual enlarged image, dᵢ = −2dₒ and the separation is 3dₒ = 15 cm. Thus dₒ = 5 cm, dᵢ = −10 cm, again giving f = 10 cm.",
+          "D = 1/0.10 m = +10 dioptres."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "A concave mirror produces an image twice the object's size; object–image separation is 15 cm",
+        "goal": "Focal length and optical power",
+        "note": "The statement permits two geometries; both produce the same focal length.",
+        "equations": [
+          "d_i=2d_o,\\quad d_i-d_o=15\\ \\Rightarrow\\ d_o=15,\\ d_i=30\\ \\mathrm{cm}",
+          "f=\\frac{15(30)}{15+30}=10\\ \\mathrm{cm}",
+          "d_i=-2d_o,\\quad d_o+\\lvert d_i\\rvert=15\\ \\Rightarrow\\ d_o=5,\\ d_i=-10\\ \\mathrm{cm}",
+          "f=\\frac{5(-10)}{5-10}=10\\ \\mathrm{cm},\\quad D=\\frac1{0.10}=10\\ \\mathrm{m^{-1}}"
+        ],
+        "method": "Use the thin-lens or paraxial-mirror relationship with the real-is-positive distance convention. First assign the sign of f, then isolate the unknown distance. Use signed magnification separately to interpret size and orientation.",
+        "unitCheck": "All reciprocal distances must use one length unit. Magnification is dimensionless. Only optical power requires f in metres to obtain dioptres."
       },
       {
         "id": "6-3",
         "title": "16.4. Fringe ratio",
         "page": 19,
         "prompt": "How many times will the distance between adjacent interference bands increase on the screen in Young's experiment if a red light filter (λ=650 nm) is used instead of a green one (λ=500nm)?",
-        "answer": "Расстояние увеличится в 1.3 раза.",
+        "answer": "The spacing increases by a factor of 1.30.",
         "formula": "Δy ∝ λ",
         "steps": [
-          "При неизменной геометрии Δy₂/Δy₁ = λ₂/λ₁ = 650/500 = 1.3."
+          "Since Δy = λL/d, spacing is proportional to wavelength.",
+          "Δyred/Δygreen = 650/500 = 1.30."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Red wavelength 650 nm; green wavelength 500 nm; same geometry",
+        "goal": "Ratio of fringe spacings",
+        "note": "Hold both slit separation and screen distance fixed when using the proportionality.",
+        "equations": [
+          "\\frac{\\Delta y_{\\mathrm{red}}}{\\Delta y_{\\mathrm{green}}}=\\frac{\\lambda_{\\mathrm{red}}}{\\lambda_{\\mathrm{green}}}=\\frac{650}{500}=1.30"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-4",
         "title": "16.5. Young experiment",
         "page": 20,
         "prompt": "In Young's experiment the holes were illuminated with monochromatic light having a wavelength of λ=600nm. The distance between the holes is 1 mm and from the holes to the screen 3 m. Find the position of the first three light bands.",
-        "answer": "±1.8; ±3.6; ±5.4 мм.",
+        "answer": "±1.8 mm; ±3.6 mm; ±5.4 mm.",
         "formula": "yₘ = mλL/d",
         "steps": [
-          "Δy = 600 × 10⁻⁹ × 3/0.001 = 0.0018 м.",
-          "При m = 1, 2, 3: y = ±1.8, ±3.6, ±5.4 мм. Центральная полоса соответствует m = 0."
+          "The spacing is Δy = λL/d = 600 × 10⁻⁹ × 3/0.001 = 0.0018 m.",
+          "Use yₘ = mΔy for m = 1, 2 and 3.",
+          "The positions are ±1.8, ±3.6 and ±5.4 mm."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "λ = 600 nm; d = 1 mm; L = 3 m",
+        "goal": "Positions of the first three bright bands",
+        "note": "These count outward from the central band, m = 0.",
+        "equations": [
+          "\\Delta y=\\frac{(600\\times10^{-9})(3)}{10^{-3}}=1.8\\times10^{-3}\\ \\mathrm{m}",
+          "y_m=m\\Delta y\\ \\Rightarrow\\ y_1=\\pm1.8,\\ y_2=\\pm3.6,\\ y_3=\\pm5.4\\ \\mathrm{mm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-5",
         "title": "16.14. Newton rings",
         "page": 20,
         "prompt": "Newton's rings are formed between a flat glass and a lens with a radius of curvature of 8.6 m. Monochromatic light falls normally. It has been found by measurement that the diameter of the fourth dark ring (assuming the central dark spot as the zero ring) is equal to 9 mm. Find the wavelength of the incident light.",
-        "answer": "λ ≈ 589 нм.",
-        "formula": "rₘ² = mλR (тёмные кольца в отражённом свете)",
+        "answer": "λ ≈ 589 nm.",
+        "formula": "rₘ² = mλR (reflected dark rings)",
         "steps": [
-          "Центральное тёмное пятно — нулевое кольцо; для четвёртого m = 4.",
-          "r₄ = 9/2 = 4.5 мм. λ = r₄²/(4R) = 0.0045²/(4 × 8.6) = 5.887 × 10⁻⁷ м."
+          "Use rₘ² = mλR with m = 4. The measured radius is half the diameter: r₄ = 4.5 mm.",
+          "λ = r₄²/(4R) = 0.0045²/(4 × 8.6) = 5.887 × 10⁻⁷ m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Newton rings in reflected light; R = 8.6 m; fourth dark-ring diameter 9 mm; central spot m = 0",
+        "goal": "Wavelength",
+        "note": "Using the diameter directly would make the wavelength four times too large.",
+        "equations": [
+          "r_4=\\frac{9\\ \\mathrm{mm}}2=4.5\\times10^{-3}\\ \\mathrm{m}",
+          "r_m^2=m\\lambda R\\ \\Rightarrow\\ \\lambda=\\frac{r_4^2}{4R}",
+          "\\lambda=\\frac{(4.5\\times10^{-3})^2}{4(8.6)}=5.887\\times10^{-7}\\ \\mathrm{m}=589\\ \\mathrm{nm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-6",
         "title": "16.15. Transmitted dark rings",
         "page": 20,
         "prompt": "A plant for producing Newton's rings is illuminated by normally incident white light. Find: (1) the radius of the fourth dark- blue ring (λ1=400nm), and (2) the radius of the third red ring (λ2=630nm). The observations are made in transmitted light. The radius of curvature of the lens is 5 m.",
-        "answer": "2.646 мм; 2.806 мм.",
-        "formula": "rⱼ² = (j − ½)λR (тёмные кольца в проходящем свете)",
+        "answer": "Blue radius 2.646 mm; red radius 2.806 mm.",
+        "formula": "rⱼ² = (j − ½)λR (transmitted dark rings)",
         "steps": [
-          "Первое тёмное кольцо обозначаем j = 1.",
-          "r₄ = √(3.5 × 400 × 10⁻⁹ × 5) = 2.646 мм.",
-          "r₃ = √(2.5 × 630 × 10⁻⁹ × 5) = 2.806 мм."
+          "With the first transmitted dark ring numbered j = 1, use rⱼ² = (j − ½)λR.",
+          "r₄ = √(3.5 × 400 × 10⁻⁹ × 5) = 0.002646 m.",
+          "r₃ = √(2.5 × 630 × 10⁻⁹ × 5) = 0.002806 m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Transmitted dark rings; R = 5 m; blue λ = 400 nm at j = 4; red λ = 630 nm at j = 3",
+        "goal": "The two ring radii",
+        "note": "Transmitted dark-ring numbering differs from reflected dark-ring numbering.",
+        "equations": [
+          "r_j^2=(j-\\frac12)\\lambda R",
+          "r_4=\\sqrt{3.5(400\\times10^{-9})(5)}=2.646\\ \\mathrm{mm}",
+          "r_3=\\sqrt{2.5(630\\times10^{-9})(5)}=2.806\\ \\mathrm{mm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-7",
         "title": "16.16. Bright Newton rings",
         "page": 21,
         "prompt": "The distance between the fifth and the twenty-fifth Newton's bright rings is 9 mm. The radius of curvature of the lens is 15 m. Find the\" wavelength of monochromatic light normally incident onto the plant. The observation is made in transmitted light.",
-        "answer": "λ ≈ 707 нм при указанной нумерации.",
-        "formula": "rₘ = √(mλR) (светлые кольца в проходящем свете)",
+        "answer": "λ ≈ 707 nm with the stated numbering.",
+        "formula": "rₘ = √(mλR) (transmitted bright rings)",
         "steps": [
-          "Считаем кольца от m = 1, не включая центральный максимум m = 0.",
+          "Count bright rings outward with m = 1, excluding the central maximum m = 0. Then rₘ = √(mλR).",
           "0.009 = √(λR)(√25 − √5).",
-          "λ = [0.009/(5 − √5)]²/15 ≈ 7.07 × 10⁻⁷ м."
+          "λ = [0.009/(5 − √5)]²/15 ≈ 7.07 × 10⁻⁷ m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Transmitted bright rings; r₂₅ − r₅ = 9 mm; R = 15 m",
+        "goal": "Wavelength",
+        "note": "Specify whether the central bright spot is included in ring numbering.",
+        "equations": [
+          "r_m=\\sqrt{m\\lambda R}",
+          "0.009=\\sqrt{\\lambda R}(\\sqrt{25}-\\sqrt5)",
+          "\\lambda=\\frac1{15}\\left(\\frac{0.009}{5-\\sqrt5}\\right)^2\\approx707\\ \\mathrm{nm}"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-8",
         "title": "16.18. Coincident rings",
         "page": 21,
         "prompt": "A plant for producing Newton's rings is illuminated by normally incident light of a mercury arc. The observation is made in transmitted light. What bright ring. (counting from the beginning) corresponding to the line λ1=579,1 nm coincides with the next bright ring which corresponds to the line λ2 = 577 nm?",
-        "answer": "Приблизительно 275-е и 276-е кольца.",
+        "answer": "Approximately the 275th and 276th bright rings.",
         "formula": "mλ₁ = (m + 1)λ₂",
         "steps": [
-          "m(579.1 − 577) = 577, поэтому m = 274.76.",
-          "Ближайшее совпадение — приблизительно 275-е кольцо первой линии и 276-е второй. Для заданных округлённых длин волн точного целого решения нет."
+          "Equal radii imply mλ₁ = (m + 1)λ₂.",
+          "m = 577/(579.1 − 577) = 274.76.",
+          "The nearest orders are about 275 and 276; the rounded wavelengths do not yield an exact integer solution."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Transmitted bright rings; λ₁ = 579.1 nm; λ₂ = 577 nm; neighbouring orders coincide approximately",
+        "goal": "The approximate orders",
+        "note": "The source data support an approximate coincidence, not an exact integer identity.",
+        "equations": [
+          "m\\lambda_1=(m+1)\\lambda_2",
+          "m=\\frac{\\lambda_2}{\\lambda_1-\\lambda_2}=\\frac{577}{579.1-577}=274.76",
+          "m\\approx275,\\quad m+1\\approx276"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       },
       {
         "id": "6-9",
@@ -717,10 +1140,19 @@
         "answer": "n ≈ 1.33.",
         "formula": "rₘ² = mλR/n",
         "steps": [
-          "Для проходящего света m = 3; r = 3.65 × 10⁻³ м.",
+          "For the stated convention, rₘ² = mλR/n, with m = 3.",
           "n = 3 × 589 × 10⁻⁹ × 10/(0.00365)² = 1.326."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Liquid film; third transmitted bright ring r = 3.65 mm; R = 10 m; vacuum λ = 589 nm",
+        "goal": "Liquid refractive index",
+        "note": "Use the vacuum wavelength when including n explicitly in this formula.",
+        "equations": [
+          "r_m^2=\\frac{m\\lambda R}{n}\\ \\Rightarrow\\ n=\\frac{m\\lambda R}{r_m^2}",
+          "n=\\frac{3(589\\times10^{-9})(10)}{(3.65\\times10^{-3})^2}=1.326"
+        ],
+        "method": "The interfering waves must have a stable relative phase. Use their optical path difference to identify bright or dark conditions. For screen spacing, the small-angle approximation converts direction into position. For Newton rings, first specify reflection versus transmission and ring numbering.",
+        "unitCheck": "Convert nm and mm to metres before numerical substitution. λL/d has length units, and λR has area units."
       }
     ]
   },
@@ -734,135 +1166,231 @@
         "title": "Crossword",
         "page": 22,
         "prompt": "Reference activity from the supplied worked-solutions document. The complete original exercise is not included in this PDF.",
-        "answer": "Ответы перечислены по номерам.",
+        "answer": "Reference terms are listed by their source numbers.",
         "formula": "Quantum physics vocabulary",
         "steps": [
           "Across: 15 BLACKBODY; 24 EINSTEIN; 39 PHOTOELECTRIC; 58 ELECTRON.",
-          "Down: 1 RADIATION; 4 WAVELENGTH; 8 XRAYS; 23 PLANCK; 31 PHOTON; 43 EMISSION.",
-          "Исходный PDF решений содержит ключ, но не полную сетку для заполнения."
+          "Down: 1 RADIATION; 4 WAVELENGTH; 8 XRAYS; 23 PLANCK; 31 PHOTON; 43 EMISSION."
         ],
-        "referenceOnly": true
+        "referenceOnly": true,
+        "given": "A crossword answer key is provided without the complete original puzzle",
+        "goal": "Review the quantum-physics terms",
+        "note": "This optional answer key is not included in physics checkpoint scoring.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "8-2",
         "title": "19.1. Photon mass equivalent",
         "page": 22,
         "prompt": "Find the mass of a photon of (1) red light rays (700nm), (2) X-rays (25pm), and (3) gamma rays (1.24pm).",
-        "answer": "3.16 × 10⁻³⁶; 8.83 × 10⁻³²; 1.78 × 10⁻³⁰ кг.",
+        "answer": "3.16 × 10⁻³⁶ kg; 8.83 × 10⁻³² kg; 1.78 × 10⁻³⁰ kg.",
         "formula": "mₑq = E/c² = h/(λc)",
         "steps": [
-          "Масса покоя фотона равна нулю. Вычисляем именно эквивалент энергии E/c².",
-          "При λ = 700 нм: mₑq = 3.16 × 10⁻³⁶ кг.",
-          "При λ = 25 пм: 8.83 × 10⁻³² кг; при λ = 1.24 пм: 1.78 × 10⁻³⁰ кг."
+          "Photon rest mass is zero. The requested energy-equivalent mass is mₑq = h/(λc).",
+          "For 700 nm, mₑq = 3.16 × 10⁻³⁶ kg.",
+          "For 25 pm and 1.24 pm, the values are 8.83 × 10⁻³² kg and 1.78 × 10⁻³⁰ kg."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Photon wavelengths 700 nm, 25 pm and 1.24 pm",
+        "goal": "Energy-equivalent masses E/c²",
+        "note": "Do not describe E/c² as a photon's rest mass.",
+        "equations": [
+          "m_{\\mathrm{eq}}=\\frac E{c^2}=\\frac h{\\lambda c}",
+          "m_1=\\frac{6.626\\times10^{-34}}{(700\\times10^{-9})(3.0\\times10^8)}=3.16\\times10^{-36}\\ \\mathrm{kg}",
+          "m_2=8.83\\times10^{-32}\\ \\mathrm{kg},\\quad m_3=1.78\\times10^{-30}\\ \\mathrm{kg}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-3",
         "title": "19.2. Photon properties",
         "page": 23,
         "prompt": "Determine the energy, mass and momentum of a photon if the wavelength corresponding to it is 0.016 pm.",
-        "answer": "E ≈ 77.55 МэВ; p ≈ 4.14 × 10⁻²⁰ кг·м/с; mₑq ≈ 1.38 × 10⁻²⁸ кг.",
+        "answer": "E ≈ 77.55 MeV; p ≈ 4.14 × 10⁻²⁰ kg·m/s; mₑq ≈ 1.38 × 10⁻²⁸ kg.",
         "formula": "E = hc/λ; p = h/λ; mₑq = E/c²",
         "steps": [
-          "Здесь условие именно 0.016 пм = 1.6 × 10⁻¹⁴ м, а не 0.016 Å из другого экзаменационного вопроса.",
-          "E = 1.2424 × 10⁻¹¹ Дж ≈ 77.55 МэВ.",
-          "p = 4.14 × 10⁻²⁰ кг·м/с; mₑq = 1.38 × 10⁻²⁸ кг. Масса покоя фотона равна нулю."
+          "E = hc/λ = 1.2424 × 10⁻¹¹ J ≈ 77.55 MeV.",
+          "p = h/λ = 4.14 × 10⁻²⁰ kg·m/s.",
+          "mₑq = E/c² = 1.38 × 10⁻²⁸ kg."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "λ = 0.016 pm = 1.6 × 10⁻¹⁴ m",
+        "goal": "Photon energy, momentum and energy-equivalent mass",
+        "note": "This problem says pm; the separate final-ticket problem says Å. They have different numerical answers.",
+        "equations": [
+          "\\lambda=0.016\\ \\mathrm{pm}=1.6\\times10^{-14}\\ \\mathrm{m}",
+          "E=\\frac{hc}{\\lambda}=\\frac{(6.626\\times10^{-34})(3.0\\times10^8)}{1.6\\times10^{-14}}=1.2424\\times10^{-11}\\ \\mathrm{J}",
+          "p=\\frac h\\lambda=4.14\\times10^{-20}\\ \\mathrm{kg\\,m/s}",
+          "m_{\\mathrm{eq}}=\\frac E{c^2}=1.38\\times10^{-28}\\ \\mathrm{kg}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-4",
         "title": "19.3. Electron speed",
         "page": 23,
         "prompt": "What velocity must an electron travel with for its kinetic energy to equal the energy of a photon with a wavelength of 520nm?",
-        "answer": "v ≈ 9.16 × 10⁵ м/с.",
+        "answer": "v ≈ 9.16 × 10⁵ m/s.",
         "formula": "½mₑv² = hc/λ",
         "steps": [
-          "Приравниваем нерелятивистскую кинетическую энергию электрона энергии фотона.",
-          "v = √(2hc/(mₑλ)) = √[2 × 6.626 × 10⁻³⁴ × 3 × 10⁸/(9.11 × 10⁻³¹ × 520 × 10⁻⁹)]."
+          "Set ½mₑv² = hc/λ and solve v = √(2hc/(mₑλ)).",
+          "Substitute h = 6.626 × 10⁻³⁴ J·s, c = 3 × 10⁸ m/s, mₑ = 9.11 × 10⁻³¹ kg and λ = 520 × 10⁻⁹ m.",
+          "The result is v ≈ 9.16 × 10⁵ m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Photon wavelength 520 nm; electron kinetic energy equals photon energy",
+        "goal": "Electron speed",
+        "note": "The nonrelativistic approximation is adequate because v is much smaller than c.",
+        "equations": [
+          "\\frac{m_ev^2}{2}=\\frac{hc}{\\lambda}\\ \\Rightarrow\\ v=\\sqrt{\\frac{2hc}{m_e\\lambda}}",
+          "v=\\sqrt{\\frac{2(6.626\\times10^{-34})(3.0\\times10^8)}{(9.11\\times10^{-31})(520\\times10^{-9})}}=9.16\\times10^5\\ \\mathrm{m/s}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-5",
         "title": "19.11. Work function",
         "page": 23,
         "prompt": "The Russian scientist A. G. Stoletov was the first to establish the basic laws of the photoefiect. He formulated one of the results of his experiments as follows: A discharging action is a property of rays with the highest refractivity whose length is less than 295nm. Determine the work of emission of an electron from the metal used by Stoletov for his experiment.",
-        "answer": "W ≈ 4.20 эВ = 6.73 × 10⁻¹⁹ Дж.",
+        "answer": "W ≈ 4.20 eV = 6.73 × 10⁻¹⁹ J.",
         "formula": "W = hc/λ₀",
         "steps": [
-          "При пороге кинетическая энергия фотоэлектрона равна нулю.",
-          "W ≈ 1240/295 = 4.203 эВ; в джоулях W = 4.203 × 1.602 × 10⁻¹⁹."
+          "At threshold the maximum kinetic energy is zero, so W = hc/λ₀.",
+          "W ≈ 1240/295 = 4.203 eV.",
+          "Convert to joules: 4.203 × 1.602 × 10⁻¹⁹ ≈ 6.73 × 10⁻¹⁹ J."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Threshold wavelength λ₀ = 295 nm",
+        "goal": "Work function",
+        "note": "Threshold wavelength is the longest wavelength that can initiate ordinary single-photon emission.",
+        "equations": [
+          "W=\\frac{hc}{\\lambda_0}=\\frac{1240\\ \\mathrm{eV\\,nm}}{295\\ \\mathrm{nm}}=4.203\\ \\mathrm{eV}",
+          "W=4.203(1.602\\times10^{-19})=6.73\\times10^{-19}\\ \\mathrm{J}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-6",
         "title": "19.12. Threshold wavelengths",
         "page": 24,
         "prompt": "Find the photoelectric threshold of the photoeffect for lithium, sodium, potassium and cesium.",
-        "answer": "Li: 428 нм; Na: 539 нм; K: 564 нм; Cs: 653 нм.",
-        "formula": "λ₀ ≈ 1240/W (нм, если W в эВ)",
+        "answer": "Li 428 nm; Na 539 nm; K 564 nm; Cs 653 nm.",
+        "formula": "λ₀ ≈ 1240/W (nm when W is in eV)",
         "steps": [
-          "Используем табличные работы выхода из решения: Li 2.9; Na 2.3; K 2.2; Cs 1.9 эВ.",
-          "λ₀ = 1240/W даёт 428, 539, 564 и 653 нм. Результаты зависят от таблицы и состояния поверхности."
+          "Use λ₀ in nm ≈ 1240/W in eV.",
+          "Li: 1240/2.9 ≈ 428 nm; Na: 1240/2.3 ≈ 539 nm.",
+          "K: 1240/2.2 ≈ 564 nm; Cs: 1240/1.9 ≈ 653 nm."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Assumed work functions: Li 2.9 eV; Na 2.3 eV; K 2.2 eV; Cs 1.9 eV",
+        "goal": "Threshold wavelengths",
+        "note": "Work functions depend on the table and surface condition; the assumed values are stated explicitly.",
+        "equations": [
+          "\\lambda_0=\\frac{1240}{W\\ (\\mathrm{eV})}\\ \\mathrm{nm}",
+          "\\lambda_{\\mathrm{Li}}=\\frac{1240}{2.9}=428\\ \\mathrm{nm},\\quad \\lambda_{\\mathrm{Na}}=\\frac{1240}{2.3}=539\\ \\mathrm{nm}",
+          "\\lambda_{\\mathrm{K}}=\\frac{1240}{2.2}=564\\ \\mathrm{nm},\\quad \\lambda_{\\mathrm{Cs}}=\\frac{1240}{1.9}=653\\ \\mathrm{nm}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-7",
         "title": "19.13. Minimum photon energy",
         "page": 24,
         "prompt": "The photoelectric threshold of the photoeffect for a certain metal is 275nm. What is the minimum energy of a photon producing the photoeffect?",
-        "answer": "4.51 эВ ≈ 7.22 × 10⁻¹⁹ Дж.",
+        "answer": "Emin ≈ 4.51 eV = 7.22 × 10⁻¹⁹ J.",
         "formula": "Eₘᵢₙ = hc/λ₀",
         "steps": [
-          "Eₘᵢₙ ≈ 1240/275 = 4.509 эВ.",
-          "Умножаем на 1.602 × 10⁻¹⁹ для перевода в джоули."
+          "Emin = hc/λ₀ ≈ 1240/275 = 4.509 eV.",
+          "In SI units, Emin = 4.509 × 1.602 × 10⁻¹⁹ ≈ 7.22 × 10⁻¹⁹ J."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Threshold wavelength λ₀ = 275 nm",
+        "goal": "Minimum photon energy",
+        "note": "At threshold no energy remains for maximum electron kinetic energy.",
+        "equations": [
+          "E_{\\min}=\\frac{hc}{\\lambda_0}=\\frac{1240}{275}=4.509\\ \\mathrm{eV}",
+          "E_{\\min}=4.509(1.602\\times10^{-19})=7.22\\times10^{-19}\\ \\mathrm{J}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-8",
         "title": "19.14. Photoelectric effect",
         "page": 25,
         "prompt": "The photoelectric threshold of the photoeffect for a certain metal is 275nm. Find: (I) the work of emission of an electron from this metal. (2) the maximum velocity of the electrons ejected from the metal by light with a wavelength of 180nm (3) the maximum kinetic energy of these electrons.",
-        "answer": "W ≈ 4.51 эВ; Kₘₐₓ ≈ 2.38 эВ; vₘₐₓ ≈ 9.15 × 10⁵ м/с.",
+        "answer": "W ≈ 4.51 eV; Kmax ≈ 2.38 eV; vmax ≈ 9.15 × 10⁵ m/s.",
         "formula": "Kₘₐₓ = hc/λ − W; vₘₐₓ = √(2Kₘₐₓ/mₑ)",
         "steps": [
-          "W = 1240/275 = 4.509 эВ.",
-          "Kₘₐₓ = 1240/180 − 4.509 = 2.380 эВ = 3.812 × 10⁻¹⁹ Дж.",
-          "vₘₐₓ = √(2 × 3.812 × 10⁻¹⁹/(9.11 × 10⁻³¹)) ≈ 9.15 × 10⁵ м/с."
+          "W = 1240/275 = 4.509 eV.",
+          "Kmax = 1240/180 − 4.509 = 2.380 eV = 3.812 × 10⁻¹⁹ J.",
+          "vmax = √(2Kmax/mₑ) ≈ 9.15 × 10⁵ m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Threshold wavelength 275 nm; incident wavelength 180 nm",
+        "goal": "Work function, maximum electron kinetic energy and speed",
+        "note": "Convert kinetic energy to joules before using the SI electron mass.",
+        "equations": [
+          "W=\\frac{1240}{275}=4.509\\ \\mathrm{eV}",
+          "K_{\\max}=\\frac{1240}{180}-4.509=2.380\\ \\mathrm{eV}=3.812\\times10^{-19}\\ \\mathrm{J}",
+          "v_{\\max}=\\sqrt{\\frac{2K_{\\max}}{m_e}}=\\sqrt{\\frac{2(3.812\\times10^{-19})}{9.11\\times10^{-31}}}=9.15\\times10^5\\ \\mathrm{m/s}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-9",
         "title": "19.15. Stopping potential",
         "page": 25,
         "prompt": "Find the frequency of the light which ejects from a metal surface electrons fully retarded by a reverse potential of 3 V. The photoeffect begins in this metal at a frequency of incident light of 6 × 10¹⁴ Hz. Find the work of emission of an electron from this metal.",
-        "answer": "f ≈ 1.325 × 10¹⁵ Гц; W ≈ 2.482 эВ.",
+        "answer": "f ≈ 1.325 × 10¹⁵ Hz; W ≈ 2.482 eV.",
         "formula": "W = hf₀; hf = W + eUₛ",
         "steps": [
-          "W = 6.626 × 10⁻³⁴ × 6 × 10¹⁴ = 3.976 × 10⁻¹⁹ Дж = 2.482 эВ.",
-          "f = f₀ + eUₛ/h = 6 × 10¹⁴ + 1.602 × 10⁻¹⁹ × 3/(6.626 × 10⁻³⁴)."
+          "W = hf₀ = 3.976 × 10⁻¹⁹ J = 2.482 eV.",
+          "Use hf = W + eVₛ, so f = f₀ + eVₛ/h.",
+          "f = 6 × 10¹⁴ + (1.602 × 10⁻¹⁹ × 3)/(6.626 × 10⁻³⁴) ≈ 1.325 × 10¹⁵ Hz."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Threshold frequency f₀ = 6 × 10¹⁴ Hz; stopping potential 3 V",
+        "goal": "Incident frequency and work function",
+        "note": "The stopping-potential magnitude corresponds to maximum kinetic energy, not the work function.",
+        "equations": [
+          "W=hf_0=(6.626\\times10^{-34})(6\\times10^{14})=3.976\\times10^{-19}\\ \\mathrm{J}",
+          "hf=W+eV_s\\ \\Rightarrow\\ f=f_0+\\frac{eV_s}{h}",
+          "f=6\\times10^{14}+\\frac{(1.602\\times10^{-19})(3)}{6.626\\times10^{-34}}=1.325\\times10^{15}\\ \\mathrm{Hz}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "8-10",
         "title": "19.16. Potassium",
         "page": 25,
         "prompt": "Find the retarding potential for photoelectrons emitted When potassium is illuminated by light with a wavelength of 3300 Å.",
-        "answer": "Uₛ ≈ 1.56 В при W = 2.2 эВ.",
+        "answer": "Vₛ ≈ 1.56 V for the stated work function.",
         "formula": "eUₛ = hc/λ − W",
         "steps": [
-          "3300 Å = 330 нм, поэтому энергия фотона E = 1240/330 = 3.758 эВ.",
-          "Для калия в данном решении W = 2.2 эВ, поэтому Kₘₐₓ = 1.558 эВ и Uₛ = 1.558 В.",
-          "Число 19.17 в конце исходного условия — обрывок номера следующей задачи, полного условия которой нет."
+          "Photon energy E = 1240/330 = 3.758 eV.",
+          "Kmax = E − W = 1.558 eV, so the retarding-potential magnitude is 1.558 V.",
+          "The trailing source number 19.17 has no accompanying full problem statement."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Potassium illuminated at 3300 Å = 330 nm; assumed W = 2.2 eV",
+        "goal": "Retarding potential",
+        "note": "The result depends on the tabulated work function; the incomplete next question is not invented.",
+        "equations": [
+          "\\lambda=3300\\ \\mathrm{\\AA}=330\\ \\mathrm{nm}",
+          "K_{\\max}=\\frac{1240}{330}-2.2=1.558\\ \\mathrm{eV}",
+          "V_s=\\frac{K_{\\max}}{e}=1.558\\ \\mathrm{V}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       }
     ]
   },
@@ -876,82 +1404,144 @@
         "title": "0. Sodium quantum numbers",
         "page": 26,
         "prompt": "Consider a neutral sodium atom (Na), which has atomic number Z=11. 1. Write the electron configuration of sodium. 2. Determine the quantum numbers (n,l,ml,ms) for the last electron in the ground state. 3. Explain how you determined each quantum number. 4. Determine the maximum number of electrons that can occupy the subshell containing the last electron.",
-        "answer": "1s² 2s² 2p⁶ 3s¹; (3, 0, 0, +½); максимум 2 электрона в 3s.",
+        "answer": "1s² 2s² 2p⁶ 3s¹; (3,0,0,+½); 3s capacity = 2 electrons.",
         "formula": "Na: 1s² 2s² 2p⁶ 3s¹",
         "steps": [
-          "Нейтральный натрий имеет 11 электронов; последний занимает 3s-орбиталь.",
-          "n = 3; ℓ = 0 для s; mℓ = 0; mₛ = +½ по обычному соглашению заполнения. Без внешнего поля возможна и другая ориентация спина.",
-          "Одна s-орбиталь допускает два электрона с противоположными спинами."
+          "Place 11 electrons in low-energy orbitals: 1s² 2s² 2p⁶ 3s¹.",
+          "The last electron is in 3s: n = 3, ℓ = 0, mℓ = 0 and conventionally mₛ = +½.",
+          "An s subshell has one spatial orbital and can hold two opposite spin projections."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Neutral sodium; Z = 11",
+        "goal": "Configuration, last-electron quantum numbers and subshell capacity",
+        "note": "Without a field the opposite spin orientation is also possible; +½ is a filling convention.",
+        "equations": [
+          "\\mathrm{Na}:\\quad1s^2\\,2s^2\\,2p^6\\,3s^1",
+          "(n,\\ell,m_\\ell,m_s)=(3,0,0,+\\frac12)",
+          "N_{\\mathrm{3s,max}}=2(2\\ell+1)=2"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-2",
         "title": "1. Bohr radius",
         "page": 26,
         "prompt": "Bohr radius: Calculate the radius of the second and third allowed electron orbits in a hydrogen atom. Use the Bohr model and determine how many times larger the third orbit is than the second orbit. (a0=5.29 × 10⁻¹¹ m)",
-        "answer": "r₂ = 0.2116 нм; r₃ = 0.4761 нм; отношение 2.25.",
+        "answer": "r₂ = 0.2116 nm; r₃ = 0.4761 nm; ratio = 2.25.",
         "formula": "rₙ = a₀n²",
         "steps": [
-          "r₂ = 4 × 5.29 × 10⁻¹¹ = 2.116 × 10⁻¹⁰ м.",
-          "r₃ = 9 × 5.29 × 10⁻¹¹ = 4.761 × 10⁻¹⁰ м.",
+          "r₂ = 4a₀ = 2.116 × 10⁻¹⁰ m.",
+          "r₃ = 9a₀ = 4.761 × 10⁻¹⁰ m.",
           "r₃/r₂ = 9/4 = 2.25."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "a₀ = 5.29 × 10⁻¹¹ m; n = 2 and n = 3",
+        "goal": "The two Bohr radii and their ratio",
+        "note": "The radius scales with n², not with n.",
+        "equations": [
+          "r_n=a_0n^2",
+          "r_2=4(5.29\\times10^{-11})=2.116\\times10^{-10}\\ \\mathrm{m}",
+          "r_3=9(5.29\\times10^{-11})=4.761\\times10^{-10}\\ \\mathrm{m}",
+          "\\frac{r_3}{r_2}=\\frac94=2.25"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-3",
         "title": "2. Energy levels",
         "page": 27,
         "prompt": "Energy levels: Calculate the energy of an electron in hydrogen for the following states: a) n=1; b) n=2; c) n=4. Express your answers in electronvolts (eV). Which state has the lowest energy?",
-        "answer": "−13.6; −3.4; −0.85 эВ; минимум при n = 1.",
-        "formula": "Eₙ = −13.6/n² эВ",
+        "answer": "−13.6 eV; −3.4 eV; −0.85 eV; lowest at n = 1.",
+        "formula": "Eₙ = −13.6/n² eV",
         "steps": [
-          "E₁ = −13.6 эВ; E₂ = −13.6/4 = −3.4 эВ.",
-          "E₄ = −13.6/16 = −0.85 эВ. Наименьшая энергия — самая отрицательная, при n = 1."
+          "Use Eₙ = −13.6/n² eV.",
+          "E₁ = −13.6 eV; E₂ = −3.4 eV; E₄ = −0.85 eV.",
+          "The most negative value is the lowest energy, so the ground state is n = 1."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen states n = 1, 2 and 4",
+        "goal": "Energies and the lowest state",
+        "note": "A smaller absolute value of a negative bound energy means the state is less tightly bound.",
+        "equations": [
+          "E_n=-\\frac{13.6}{n^2}\\ \\mathrm{eV}",
+          "E_1=-13.6\\ \\mathrm{eV},\\quad E_2=-\\frac{13.6}{4}=-3.4\\ \\mathrm{eV}",
+          "E_4=-\\frac{13.6}{16}=-0.85\\ \\mathrm{eV}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-4",
         "title": "3. Photon emission",
         "page": 27,
         "prompt": "Photon emission: An electron in a hydrogen atom makes a transition from (ni=4) to (nf=2). Calculate: a) The initial energy. b) The final energy. c) The energy of the emitted photon in eV and joules.",
-        "answer": "Eᵢ = −0.85 эВ; E𝒇 = −3.4 эВ; Eγ = 2.55 эВ = 4.085 × 10⁻¹⁹ Дж.",
+        "answer": "Eγ = 2.55 eV = 4.085 × 10⁻¹⁹ J.",
         "formula": "Eγ = Eᵢ − E𝒇",
         "steps": [
-          "Eᵢ = −13.6/4² = −0.85 эВ; E𝒇 = −13.6/2² = −3.4 эВ.",
-          "Eγ = −0.85 − (−3.4) = 2.55 эВ.",
-          "Eγ = 2.55 × 1.602 × 10⁻¹⁹ = 4.085 × 10⁻¹⁹ Дж."
+          "Eᵢ = −13.6/16 = −0.85 eV; E𝒇 = −13.6/4 = −3.4 eV.",
+          "Eγ = Eᵢ − E𝒇 = 2.55 eV.",
+          "Convert: 2.55 × 1.602 × 10⁻¹⁹ = 4.085 × 10⁻¹⁹ J."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen transition nᵢ = 4 to n𝒇 = 2",
+        "goal": "Initial, final and emitted-photon energies",
+        "note": "An emitted photon has positive energy even though both atomic levels are negative.",
+        "equations": [
+          "E_i=-\\frac{13.6}{16}=-0.85\\ \\mathrm{eV},\\quad E_f=-\\frac{13.6}{4}=-3.4\\ \\mathrm{eV}",
+          "E_\\gamma=E_i-E_f=-0.85-(-3.4)=2.55\\ \\mathrm{eV}",
+          "E_\\gamma=2.55(1.602\\times10^{-19})=4.085\\times10^{-19}\\ \\mathrm{J}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-5",
         "title": "4. Rydberg equation",
         "page": 28,
         "prompt": "Photon wavelength: An electron transitions from ni=3 to nf=2. Determine the wavelength of the emitted photon using the Rydberg equation. State whether the radiation belongs to the visible, ultraviolet, or infrared region.",
-        "answer": "λ ≈ 656.3 нм.",
+        "answer": "λ ≈ 656.3 nm.",
         "formula": "1/λ = Rᴴ(1/n𝒇² − 1/nᵢ²)",
         "steps": [
-          "Для перехода 3 → 2: 1/λ = 1.097 × 10⁷ × (1/4 − 1/9) = 1.097 × 10⁷ × 5/36.",
-          "λ ≈ 656.3 нм: видимый красный свет, серия Бальмера."
+          "1/λ = Rᴴ(1/2² − 1/3²) = Rᴴ × 5/36.",
+          "λ = 36/(5 × 1.097 × 10⁷) ≈ 6.563 × 10⁻⁷ m.",
+          "This is a visible red Balmer-series line."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen transition 3 → 2; Rᴴ ≈ 1.097 × 10⁷ m⁻¹",
+        "goal": "Wavelength and spectral region",
+        "note": "Use final minus initial inverse-square terms for an emission transition.",
+        "equations": [
+          "\\frac1\\lambda=R_H\\left(\\frac1{2^2}-\\frac1{3^2}\\right)=R_H\\frac5{36}",
+          "\\lambda=\\frac{36}{5(1.097\\times10^7)}=6.563\\times10^{-7}\\ \\mathrm{m}=656.3\\ \\mathrm{nm}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-6",
         "title": "5. Photon frequency",
         "page": 28,
         "prompt": "Photon frequency: An electron in a hydrogen atom transitions from ni=5 to nf=1. Calculate: a) The energy released in eV. b) The frequency of the emitted photon. c) The wavelength of the radiation.",
-        "answer": "13.056 эВ; 3.16 × 10¹⁵ Гц; 95.0 нм.",
+        "answer": "13.056 eV; 3.16 × 10¹⁵ Hz; 95.0 nm.",
         "formula": "Eγ = 13.6(1 − 1/25); f = Eγ/h; λ = c/f",
         "steps": [
-          "Eγ = 13.056 эВ = 2.092 × 10⁻¹⁸ Дж.",
-          "f = 2.092 × 10⁻¹⁸/(6.626 × 10⁻³⁴) ≈ 3.157 × 10¹⁵ Гц.",
-          "λ = 3 × 10⁸/f = 9.50 × 10⁻⁸ м; ультрафиолет."
+          "Eγ = 13.6(1 − 1/25) = 13.056 eV = 2.092 × 10⁻¹⁸ J.",
+          "f = Eγ/h ≈ 3.157 × 10¹⁵ Hz.",
+          "λ = c/f ≈ 9.50 × 10⁻⁸ m, in the ultraviolet."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen transition 5 → 1",
+        "goal": "Released energy, photon frequency and wavelength",
+        "note": "Use joules with SI Planck's constant.",
+        "equations": [
+          "E_\\gamma=13.6\\left(1-\\frac1{25}\\right)=13.056\\ \\mathrm{eV}=2.092\\times10^{-18}\\ \\mathrm{J}",
+          "f=\\frac E h=\\frac{2.092\\times10^{-18}}{6.626\\times10^{-34}}=3.157\\times10^{15}\\ \\mathrm{Hz}",
+          "\\lambda=\\frac c f=95.0\\ \\mathrm{nm}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-7",
@@ -959,55 +1549,95 @@
         "page": 29,
         "prompt": "Absorption of energy: A hydrogen atom initially contains an electron in the ground state, n=1. The atom absorbs a photon with energy 10.2 eV. Determine the final principal quantum number nf. Explain why the electron cannot reach an arbitrary energy level.",
         "answer": "n𝒇 = 2.",
-        "formula": "E𝒇 = Eᵢ + Eγ; Eₙ = −13.6/n² эВ",
+        "formula": "E𝒇 = Eᵢ + Eγ; Eₙ = −13.6/n² eV",
         "steps": [
-          "E𝒇 = −13.6 + 10.2 = −3.4 эВ.",
-          "−13.6/n² = −3.4 даёт n² = 4, n = 2.",
-          "Разрешённые связанные уровни дискретны: поглощение требует совпадения энергии фотона с разностью уровней."
+          "Efinal = −13.6 + 10.2 = −3.4 eV.",
+          "Solve −13.6/n² = −3.4: n² = 4 and n = 2.",
+          "Absorption connects allowed levels; an arbitrary intermediate bound energy is not an allowed stationary state."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen starts in n = 1 and absorbs 10.2 eV",
+        "goal": "Final principal quantum number",
+        "note": "A 10.2 eV photon is below the 13.6 eV ionization threshold from the ground state.",
+        "equations": [
+          "E_f=-13.6+10.2=-3.4\\ \\mathrm{eV}",
+          "-\\frac{13.6}{n_f^2}=-3.4\\ \\Rightarrow\\ n_f^2=4\\ \\Rightarrow\\ n_f=2"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-8",
         "title": "7. Orbital angular momentum",
         "page": 29,
         "prompt": "Angular momentum: Calculate the magnitude of the orbital angular momentum of an electron for: a) l=0; b) l=1; c) l=2.",
-        "answer": "0; 1.492 × 10⁻³⁴; 2.584 × 10⁻³⁴ Дж·с.",
+        "answer": "0; 1.492 × 10⁻³⁴ J·s; 2.584 × 10⁻³⁴ J·s.",
         "formula": "L = ℏ√(ℓ(ℓ + 1))",
         "steps": [
-          "При ℓ = 0: L = 0.",
-          "При ℓ = 1: L = ℏ√2 = 1.492 × 10⁻³⁴ Дж·с.",
-          "При ℓ = 2: L = ℏ√6 = 2.584 × 10⁻³⁴ Дж·с. Это квантовомеханическая формула, отличная от старой модели Бора L = nℏ."
+          "Use the modern quantum expression L = ℏ√(ℓ(ℓ + 1)).",
+          "For ℓ = 0, L = 0; for ℓ = 1, L = ℏ√2 = 1.492 × 10⁻³⁴ J·s.",
+          "For ℓ = 2, L = ℏ√6 = 2.584 × 10⁻³⁴ J·s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Orbital quantum numbers ℓ = 0, 1, 2; ℏ = 1.055 × 10⁻³⁴ J·s",
+        "goal": "Orbital angular-momentum magnitudes",
+        "note": "Do not substitute the older Bohr L = nℏ rule for this orbital quantum-number calculation.",
+        "equations": [
+          "L=\\hbar\\sqrt{\\ell(\\ell+1)}",
+          "L_0=0,\\quad L_1=\\hbar\\sqrt2=1.492\\times10^{-34}\\ \\mathrm{J\\,s}",
+          "L_2=\\hbar\\sqrt6=2.584\\times10^{-34}\\ \\mathrm{J\\,s}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-9",
         "title": "8. Allowed quantum numbers",
         "page": 29,
         "prompt": "Allowed quantum numbers: For an electron with principal quantum number n=4: a) List all allowed values of l; b) Determine the allowed values of ml for each value of l; c) Calculate the number of orbitals in the n=4 shell.",
-        "answer": "16 орбиталей; до 32 электронов.",
+        "answer": "16 spatial orbitals; up to 32 electrons.",
         "formula": "ℓ = 0, …, n − 1; mℓ = −ℓ, …, +ℓ",
         "steps": [
-          "Для n = 4 допустимы ℓ = 0, 1, 2, 3.",
-          "mℓ: {0}; {−1,0,1}; {−2,−1,0,1,2}; {−3,−2,−1,0,1,2,3}.",
-          "Число орбиталей: 1 + 3 + 5 + 7 = 16. С учётом двух спинов — до 32 электронов."
+          "ℓ ranges from 0 to n − 1, giving 0, 1, 2, 3.",
+          "For each ℓ, mℓ takes every integer from −ℓ to +ℓ: 1, 3, 5 and 7 possibilities respectively.",
+          "The total is 1 + 3 + 5 + 7 = 16 spatial orbitals, or at most 32 electrons after including spin."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Principal quantum number n = 4",
+        "goal": "Allowed ℓ and mℓ values and number of spatial orbitals",
+        "note": "Orbitals and electron states are not the same count when spin is included.",
+        "equations": [
+          "\\ell=0,1,2,3,\\quad m_\\ell=-\\ell,\\ldots,+\\ell",
+          "N_{\\mathrm{orbitals}}=1+3+5+7=16=n^2",
+          "N_{\\mathrm{electrons,max}}=2n^2=32"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       },
       {
         "id": "9-10",
         "title": "9. Hydrogen spectrum",
         "page": 30,
         "prompt": "Combined problem: hydrogen spectrum An electron in a hydrogen atom transitions from ni=6 to nf=2. a) Calculate the initial and final energy levels. b) Determine the energy of the emitted photon in eV and joules. c) Calculate the wavelength of the emitted photon. d) Calculate the radius of the initial orbit. e) Explain how this transition illustrates Bohr’s postulates.",
-        "answer": "−0.3778 и −3.4 эВ; 3.0222 эВ; 410 нм; r₆ = 1.904 нм.",
+        "answer": "Eγ ≈ 3.0222 eV; λ ≈ 410 nm; r₆ ≈ 1.904 nm.",
         "formula": "Eₙ = −13.6/n²; λ = hc/Eγ; rₙ = a₀n²",
         "steps": [
-          "E₆ = −13.6/36 = −0.3778 эВ; E₂ = −3.4 эВ.",
-          "Eγ = 3.0222 эВ = 4.842 × 10⁻¹⁹ Дж; λ ≈ 1240/3.0222 = 410.3 нм.",
-          "r₆ = 36 × 5.29 × 10⁻¹¹ = 1.9044 × 10⁻⁹ м. Фотон уносит разность дискретных энергий стационарных состояний."
+          "E₆ = −13.6/36 = −0.3778 eV and E₂ = −3.4 eV.",
+          "Eγ = 3.0222 eV = 4.842 × 10⁻¹⁹ J; λ ≈ 1240/3.0222 = 410.3 nm.",
+          "r₆ = 36a₀ = 1.9044 × 10⁻⁹ m. The photon carries the difference between discrete stationary-state energies."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Hydrogen transition 6 → 2",
+        "goal": "Level energies, photon energy and wavelength, and initial radius",
+        "note": "The radius here is a Bohr-model orbit radius, not a general modern trajectory.",
+        "equations": [
+          "E_6=-\\frac{13.6}{36}=-0.3778\\ \\mathrm{eV},\\quad E_2=-3.4\\ \\mathrm{eV}",
+          "E_\\gamma=3.0222\\ \\mathrm{eV}=4.842\\times10^{-19}\\ \\mathrm{J}",
+          "\\lambda=\\frac{1240}{3.0222}=410.3\\ \\mathrm{nm}",
+          "r_6=36(5.29\\times10^{-11})=1.9044\\times10^{-9}\\ \\mathrm{m}"
+        ],
+        "method": "Use the appropriate atomic model. Hydrogen energies and Bohr radii follow their n-dependence; transitions use the positive difference between allowed energies. For modern orbital angular momentum, use ℓ rather than applying Bohr’s older nℏ rule.",
+        "unitCheck": "Atomic energy differences may be in eV, but frequency E/h requires joules with SI h. Quantum-number and orbital counts are dimensionless."
       }
     ]
   },
@@ -1021,125 +1651,210 @@
         "title": "Quiz",
         "page": 31,
         "prompt": "Reference activity from the supplied worked-solutions document. The complete original exercise is not included in this PDF.",
-        "answer": "Справочные ответы; для точного маршрута нужна исходная схема.",
+        "answer": "Concept review; the full original route cannot be independently reconstructed.",
         "formula": "λ = h/p; ΔxΔp ≥ ℏ/2; probability density = ψ*ψ",
         "steps": [
-          "Волновая функция описывает квантовое состояние, а ψ*ψ задаёт плотность вероятности; физическое локализованное состояние нормируют.",
-          "В бесконечной потенциальной яме вне ямы ψ = 0. Энергии связанных стационарных состояний дискретны.",
-          "Одновременно задать точные положение и импульс нельзя. Идеальная плоская волна свободной частицы не нормируется обычным способом на всей прямой.",
-          "В PDF решений указан путь 1 → 2 → 3 → 4 (Yes), но исходная схема викторины полностью не приведена."
+          "Probability density is ψ*ψ, not ψ itself. A localized physical state is normalized to total probability one.",
+          "An infinite-well wavefunction vanishes outside the well. Confinement gives discrete stationary energies.",
+          "The uncertainty relation prevents exact simultaneous position and momentum. An ideal plane wave is not square-normalizable over the entire line.",
+          "The source records a Yes path 1 → 2 → 3 → 4, but the complete original quiz diagram is not provided."
         ],
-        "referenceOnly": true
+        "referenceOnly": true,
+        "given": "The source contains a quantum-physics quiz reference",
+        "goal": "Review the recorded concepts",
+        "note": "This optional reference is not treated as a complete new checkpoint.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "10-2",
         "title": "1. De Broglie wavelength",
         "page": 31,
         "prompt": "Part A. An electron moves with a velocity of 2 × 10⁶ m/s. Calculate the de Broglie wavelength of the electron. Part B. A proton has a de Broglie wavelength of 0,5 nm. Determine the velocity of the proton.",
-        "answer": "λₑ = 0.364 нм; vₚ ≈ 792 м/с.",
+        "answer": "λₑ ≈ 0.364 nm; vₚ ≈ 792 m/s.",
         "formula": "λ = h/(mv); v = h/(mλ)",
         "steps": [
-          "Электрон: λ = 6.626 × 10⁻³⁴/(9.11 × 10⁻³¹ × 2 × 10⁶) = 3.637 × 10⁻¹⁰ м.",
-          "Протон: v = 6.626 × 10⁻³⁴/(1.673 × 10⁻²⁷ × 0.5 × 10⁻⁹) ≈ 792 м/с."
+          "For the electron, λ = h/(mₑv) = 6.626 × 10⁻³⁴/(9.11 × 10⁻³¹ × 2 × 10⁶) = 3.637 × 10⁻¹⁰ m.",
+          "For the proton, v = h/(mₚλ) = 6.626 × 10⁻³⁴/(1.673 × 10⁻²⁷ × 0.50 × 10⁻⁹) ≈ 792 m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron v = 2 × 10⁶ m/s; proton wavelength 0.50 nm",
+        "goal": "Electron wavelength and proton speed",
+        "note": "Use the appropriate particle mass in each part.",
+        "equations": [
+          "\\lambda_e=\\frac h{m_ev}=\\frac{6.626\\times10^{-34}}{(9.11\\times10^{-31})(2.0\\times10^6)}=0.364\\ \\mathrm{nm}",
+          "v_p=\\frac h{m_p\\lambda_p}=\\frac{6.626\\times10^{-34}}{(1.673\\times10^{-27})(0.50\\times10^{-9})}=792\\ \\mathrm{m/s}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-3",
         "title": "2. Electron and proton",
         "page": 32,
         "prompt": "An electron and a proton are moving with the same velocity of 1.5 × 10⁵ m/s. Calculate: a)The de Broglie wavelength of the electron. b) The de Broglie wavelength of the proton. c)The ratio: lambda_e/ lambda_p.",
-        "answer": "4.85 нм; 2.64 пм; отношение ≈ 1836.",
+        "answer": "4.85 nm; 2.64 pm; ratio ≈ 1836.",
         "formula": "λ = h/(mv); λₑ/λₚ = mₚ/mₑ",
         "steps": [
-          "При одинаковой скорости 1.5 × 10⁵ м/с длина волны обратно пропорциональна массе.",
-          "λₑ = 4.849 × 10⁻⁹ м; λₚ = 2.640 × 10⁻¹² м.",
-          "Их отношение примерно 1836."
+          "λₑ = h/(mₑv) = 4.849 × 10⁻⁹ m.",
+          "λₚ = h/(mₚv) = 2.640 × 10⁻¹² m.",
+          "At the same speed, λₑ/λₚ = mₚ/mₑ ≈ 1836."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron and proton both move at v = 1.5 × 10⁵ m/s",
+        "goal": "Their wavelengths and wavelength ratio",
+        "note": "The heavier particle has the shorter wavelength at equal speed.",
+        "equations": [
+          "\\lambda_e=\\frac h{m_ev}=4.849\\times10^{-9}\\ \\mathrm{m}",
+          "\\lambda_p=\\frac h{m_pv}=2.640\\times10^{-12}\\ \\mathrm{m}",
+          "\\frac{\\lambda_e}{\\lambda_p}=\\frac{m_p}{m_e}\\approx1836"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-4",
         "title": "3. Kinetic energy",
         "page": 32,
         "prompt": "An electron has a kinetic energy of 200eV. Calculate: a) The kinetic energy in joules. b)The de Broglie wavelength of the electron in nanometres. c) The new wavelength if the kinetic energy increases to 800eV.",
-        "answer": "3.204 × 10⁻¹⁷ Дж; 0.0867 нм; 0.0434 нм.",
+        "answer": "K₁ = 3.204 × 10⁻¹⁷ J; λ₁ ≈ 0.0867 nm; λ₂ ≈ 0.0434 nm.",
         "formula": "λ = h/√(2mK)",
         "steps": [
-          "K₁ = 200 × 1.602 × 10⁻¹⁹ = 3.204 × 10⁻¹⁷ Дж.",
-          "λ₁ = 0.0867 нм.",
-          "При увеличении энергии до 800 эВ, то есть в 4 раза, длина волны уменьшается в √4 = 2 раза."
+          "K₁ = 200 × 1.602 × 10⁻¹⁹ = 3.204 × 10⁻¹⁷ J.",
+          "λ₁ = h/√(2mₑK₁) ≈ 0.0867 nm.",
+          "At 800 eV the energy is four times larger, so wavelength is smaller by √4 = 2: λ₂ ≈ 0.0434 nm."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron kinetic energies 200 eV and 800 eV",
+        "goal": "SI energy and the two wavelengths",
+        "note": "The square-root relation is nonrelativistic.",
+        "equations": [
+          "K_1=200(1.602\\times10^{-19})=3.204\\times10^{-17}\\ \\mathrm{J}",
+          "\\lambda_1=\\frac h{\\sqrt{2m_eK_1}}=0.0867\\ \\mathrm{nm}",
+          "\\frac{\\lambda_2}{\\lambda_1}=\\sqrt{\\frac{K_1}{K_2}}=\\sqrt{\\frac{200}{800}}=\\frac12",
+          "\\lambda_2=0.0434\\ \\mathrm{nm}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-5",
         "title": "4. Accelerating voltage",
         "page": 33,
         "prompt": "An electron is accelerated from rest through a potential difference of 100V. Calculate: a)The kinetic energy of the electron in electronvolts and joules. b)The de Broglie wavelength of the electron. c) The accelerating voltage required to reduce its wavelength by a factor of two.",
-        "answer": "100 эВ; 1.602 × 10⁻¹⁷ Дж; 0.1227 нм; 400 В.",
+        "answer": "100 eV; 1.602 × 10⁻¹⁷ J; 0.1227 nm; 400 V.",
         "formula": "K = eU; λ = h/√(2mₑeU)",
         "steps": [
-          "При U = 100 В: K = 100 эВ = 1.602 × 10⁻¹⁷ Дж.",
-          "λ = 1.227 × 10⁻¹⁰ м = 0.1227 нм.",
-          "Так как λ ∝ 1/√U, для уменьшения длины волны вдвое нужно U′ = 4U = 400 В."
+          "K = eU = 100 eV = 1.602 × 10⁻¹⁷ J.",
+          "λ = h/√(2mₑeU) ≈ 0.1227 nm.",
+          "Since λ ∝ U^(−1/2), halving λ requires four times the voltage: 400 V."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "An electron accelerates from rest through U = 100 V",
+        "goal": "Kinetic energy, wavelength, and voltage for half the wavelength",
+        "note": "Doubling voltage reduces wavelength by √2, not by 2.",
+        "equations": [
+          "K=eU=100\\ \\mathrm{eV}=1.602\\times10^{-17}\\ \\mathrm{J}",
+          "\\lambda=\\frac h{\\sqrt{2m_eeU}}=0.1227\\ \\mathrm{nm}",
+          "\\frac{\\lambda'}{\\lambda}=\\sqrt{\\frac U{U'}}=\\frac12\\ \\Rightarrow\\ U'=4U=400\\ \\mathrm{V}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-6",
         "title": "5. Energy uncertainty",
         "page": 33,
         "prompt": "An electron remains in an excited energy state of an atom for approximately 2 × 10⁻⁹ s before returning to a lower energy state. Calculate: a)The minimum uncertainty in the energy of the excited state in joules. b) Convert the energy uncertainty into electronvolts (eV).",
-        "answer": "2.638 × 10⁻²⁶ Дж; 1.646 × 10⁻⁷ эВ.",
+        "answer": "ΔEmin ≈ 2.638 × 10⁻²⁶ J = 1.646 × 10⁻⁷ eV.",
         "formula": "ΔEΔt ≥ ℏ/2",
         "steps": [
-          "В оценке времени жизни используем Δt = 2 × 10⁻⁹ с.",
-          "ΔEₘᵢₙ = 1.055 × 10⁻³⁴/(2 × 2 × 10⁻⁹) = 2.638 × 10⁻²⁶ Дж.",
-          "Делим на 1.602 × 10⁻¹⁹ для перевода в эВ."
+          "Use ΔEΔt ≥ ℏ/2 for this lifetime-linewidth estimate.",
+          "ΔEmin = 1.055 × 10⁻³⁴/(2 × 2 × 10⁻⁹) = 2.638 × 10⁻²⁶ J.",
+          "Divide by 1.602 × 10⁻¹⁹ to get 1.646 × 10⁻⁷ eV."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Excited-state lifetime estimate Δt = 2 × 10⁻⁹ s",
+        "goal": "Minimum energy uncertainty in J and eV",
+        "note": "Keep the factor 1/2 associated with the stated uncertainty convention.",
+        "equations": [
+          "\\Delta E_{\\min}=\\frac{\\hbar}{2\\Delta t}=\\frac{1.055\\times10^{-34}}{2(2.0\\times10^{-9})}=2.638\\times10^{-26}\\ \\mathrm{J}",
+          "\\Delta E_{\\min}=\\frac{2.638\\times10^{-26}}{1.602\\times10^{-19}}=1.646\\times10^{-7}\\ \\mathrm{eV}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-7",
         "title": "6. Position uncertainty",
         "page": 33,
         "prompt": "The position of an electron is measured with an uncertainty of 0.5 nm.Calculate:a)The minimum uncertainty in the electron's momentum. b)The minimum uncertainty in its velocity.",
-        "answer": "Δpₘᵢₙ = 1.055 × 10⁻²⁵ кг·м/с; Δvₘᵢₙ ≈ 1.158 × 10⁵ м/с.",
+        "answer": "Δpmin = 1.055 × 10⁻²⁵ kg·m/s; Δvmin ≈ 1.158 × 10⁵ m/s.",
         "formula": "Δpₘᵢₙ = ℏ/(2Δx); Δv = Δp/mₑ",
         "steps": [
-          "Δx = 0.5 нм = 5 × 10⁻¹⁰ м.",
-          "Δpₘᵢₙ = 1.055 × 10⁻³⁴/(10⁻⁹) = 1.055 × 10⁻²⁵ кг·м/с.",
-          "Δv = 1.055 × 10⁻²⁵/(9.11 × 10⁻³¹) = 1.158 × 10⁵ м/с."
+          "Convert Δx = 5 × 10⁻¹⁰ m.",
+          "Δpmin = ℏ/(2Δx) = 1.055 × 10⁻²⁵ kg·m/s.",
+          "Δvmin = Δpmin/mₑ = 1.055 × 10⁻²⁵/(9.11 × 10⁻³¹) ≈ 1.158 × 10⁵ m/s."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron position uncertainty Δx = 0.50 nm",
+        "goal": "Minimum momentum and velocity uncertainties",
+        "note": "These are lower bounds, not values attained by every state.",
+        "equations": [
+          "\\Delta x=0.50\\times10^{-9}\\ \\mathrm{m}",
+          "\\Delta p_{\\min}=\\frac{\\hbar}{2\\Delta x}=\\frac{1.055\\times10^{-34}}{10^{-9}}=1.055\\times10^{-25}\\ \\mathrm{kg\\,m/s}",
+          "\\Delta v_{\\min}=\\frac{\\Delta p_{\\min}}{m_e}=\\frac{1.055\\times10^{-25}}{9.11\\times10^{-31}}=1.158\\times10^5\\ \\mathrm{m/s}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-8",
         "title": "7. Proton uncertainty",
         "page": 34,
         "prompt": "A proton moves with a velocity of 7 × 10⁵ m/s. The uncertainty in its velocity is 1% of its measured velocity. Calculate: a) The uncertainty in the proton's velocity. b)The minimum uncertainty in its momentum. c) The minimum uncertainty in its position.",
-        "answer": "7000 м/с; 1.171 × 10⁻²³ кг·м/с; 4.50 пм.",
+        "answer": "7000 m/s; 1.171 × 10⁻²³ kg·m/s; Δxmin ≈ 4.50 pm.",
         "formula": "Δv = 0.01v; Δp = mₚΔv; Δxₘᵢₙ = ℏ/(2Δp)",
         "steps": [
-          "Δv = 0.01 × 7 × 10⁵ = 7000 м/с.",
-          "Δp = 1.673 × 10⁻²⁷ × 7000 = 1.171 × 10⁻²³ кг·м/с.",
-          "Δxₘᵢₙ = 1.055 × 10⁻³⁴/(2 × 1.171 × 10⁻²³) = 4.50 × 10⁻¹² м."
+          "Δv = 0.01 × 7 × 10⁵ = 7000 m/s.",
+          "Δp = mₚΔv = 1.673 × 10⁻²⁷ × 7000 = 1.171 × 10⁻²³ kg·m/s.",
+          "Δxmin = ℏ/(2Δp) = 4.50 × 10⁻¹² m."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Proton speed 7 × 10⁵ m/s; velocity uncertainty 1%",
+        "goal": "Velocity, momentum and minimum position uncertainties",
+        "note": "One percent is 0.01, not 1.",
+        "equations": [
+          "\\Delta v=0.01(7.0\\times10^5)=7000\\ \\mathrm{m/s}",
+          "\\Delta p=m_p\\Delta v=(1.673\\times10^{-27})(7000)=1.171\\times10^{-23}\\ \\mathrm{kg\\,m/s}",
+          "\\Delta x_{\\min}=\\frac{\\hbar}{2\\Delta p}=4.50\\times10^{-12}\\ \\mathrm{m}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "10-9",
         "title": "8. Infinite potential well",
         "page": 34,
         "prompt": "An electron is confined in a one-dimensional infinite potential well of width L=1nm. The energy levels are given by the solution of the Schrödinger equation:Calculate: a)The energy of the electron in the ground state n=1. b) The energy of the electron in the first excited state n=2. c) How many times greater is E_2 than E_1?",
-        "answer": "E₁ = 0.376 эВ; E₂ = 1.504 эВ; E₂/E₁ = 4.",
+        "answer": "E₁ ≈ 0.376 eV; E₂ ≈ 1.504 eV; ratio = 4.",
         "formula": "Eₙ = n²h²/(8mₑL²)",
         "steps": [
-          "L = 1 нм. E₁ = (6.626 × 10⁻³⁴)²/(8 × 9.11 × 10⁻³¹ × 10⁻¹⁸) = 6.024 × 10⁻²⁰ Дж.",
-          "E₁ = 0.376 эВ; E₂ = 4E₁ = 1.504 эВ."
+          "E₁ = h²/(8mₑL²) = 6.024 × 10⁻²⁰ J = 0.376 eV.",
+          "The first excited state has n = 2, so E₂ = 4E₁ = 1.504 eV.",
+          "Therefore E₂/E₁ = 4."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron in a 1D infinite well of width L = 1 nm",
+        "goal": "Ground and first excited energies and their ratio",
+        "note": "The infinite-well ground state is n = 1, not n = 0.",
+        "equations": [
+          "E_n=\\frac{n^2h^2}{8m_eL^2}",
+          "E_1=\\frac{(6.626\\times10^{-34})^2}{8(9.11\\times10^{-31})(10^{-9})^2}=6.024\\times10^{-20}\\ \\mathrm{J}",
+          "E_1=0.376\\ \\mathrm{eV},\\quad E_2=4E_1=1.504\\ \\mathrm{eV}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       }
     ]
   },
@@ -1153,110 +1868,185 @@
         "title": "Crossword",
         "page": 35,
         "prompt": "Reference activity from the supplied worked-solutions document. The complete original exercise is not included in this PDF.",
-        "answer": "Термины приведены по смыслу; исходная сетка содержит несоответствия.",
+        "answer": "Terms are listed by meaning; exact grid completion is ambiguous.",
         "formula": "Quantum physics crossword reference",
         "steps": [
           "Across: 3 threshold frequency; 5 work function; 6 kinetic energy; 7 area; 9 uncertainty; 10 photon.",
           "Down: 1 temperature; 2 emissive power (radiant exitance); 4 photon density; 8 uncertainty.",
-          "В исходнике длины некоторых слов не соответствуют подсказкам. Полная сетка в PDF решений не приведена, поэтому точное заполнение неоднозначно."
+          "Some source word lengths and clues do not agree, and the complete original grid is not supplied."
         ],
-        "referenceOnly": true
+        "referenceOnly": true,
+        "given": "A quantum-physics crossword answer reference",
+        "goal": "Review the listed terms",
+        "note": "This is optional vocabulary reference, not a graded physics task.",
+        "method": "This is an optional source reference rather than a fully specified physics calculation. The available terms or key are preserved without inventing missing instructions.",
+        "unitCheck": "No new numerical answer is inferred from incomplete source material."
       },
       {
         "id": "12-2",
         "title": "1. Tungsten filament",
         "page": 35,
         "prompt": "The tungsten ﬁlament of a certain 100-W light bulb radiates 2 W of light. (The other 98 W is carried away by convection and conduction.) The ﬁlament has a surface area of 0.250 mm2 and an emissivity of 0.950. Find the ﬁlament’s temperature.",
-        "answer": "T ≈ 3491 К.",
+        "answer": "T ≈ 3491 K.",
         "formula": "P = εσAT⁴; T = (P/(εσA))^(1/4)",
         "steps": [
-          "Используем излучаемую мощность 2 Вт, а не полную мощность лампы 100 Вт: остальные 98 Вт теряются конвекцией и теплопроводностью.",
-          "A = 0.250 мм² = 2.50 × 10⁻⁷ м²; ε = 0.950; σ = 5.670 × 10⁻⁸ Вт/(м²·К⁴).",
-          "T = [2/(0.950 × 5.670 × 10⁻⁸ × 2.50 × 10⁻⁷)]^(1/4) ≈ 3491 К. Пренебрегаем излучением окружающей среды."
+          "Use radiated power 2 W, not the full electrical 100 W; the stated 98 W leaves by other mechanisms.",
+          "Convert area: 0.250 mm² = 2.50 × 10⁻⁷ m².",
+          "T = [P/(εσA)]^(1/4) = [2/(0.950 × 5.670 × 10⁻⁸ × 2.50 × 10⁻⁷)]^(1/4) ≈ 3491 K."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Radiated P = 2 W; total lamp power 100 W; ε = 0.950; A = 0.250 mm²",
+        "goal": "Filament temperature",
+        "note": "This uses the stated emitted-power model and neglects incoming background radiation.",
+        "equations": [
+          "A=0.250\\ \\mathrm{mm^2}=0.250(10^{-3})^2\\ \\mathrm{m^2}=2.50\\times10^{-7}\\ \\mathrm{m^2}",
+          "P=\\varepsilon\\sigma AT^4\\ \\Rightarrow\\ T=\\left(\\frac P{\\varepsilon\\sigma A}\\right)^{1/4}",
+          "T=\\left(\\frac{2}{0.950(5.670\\times10^{-8})(2.50\\times10^{-7})}\\right)^{1/4}",
+          "T=(1.485\\times10^{14})^{1/4}\\approx3491\\ \\mathrm{K}"
+        ],
+        "method": "Only the stated radiated power belongs in the Stefan–Boltzmann law. First convert the area into square metres, isolate T⁴, and then take the fourth root. This is not the square root and not a calculation using the lamp’s full electrical power.",
+        "unitCheck": "One mm² equals 10⁻⁶ m². P/(εσA) has units K⁴, so its fourth root is a temperature in K."
       },
       {
         "id": "12-3",
         "title": "2. Threshold wavelength",
         "page": 36,
         "prompt": "Calculate the maximum wavelength for the initiation of a photoelectric current in the following elements: aluminum (work function W = 4.28 eV), cesium (2.14 eV), nickel (5.15 eV), lead (4.25 eV).",
-        "answer": "Al: 289.72; Cs: 579.44; Ni: 240.78; Pb: 291.76 нм.",
-        "formula": "λ₀ = hc/W ≈ 1240/W нм",
+        "answer": "Al 289.72 nm; Cs 579.44 nm; Ni 240.78 nm; Pb 291.76 nm.",
+        "formula": "λ₀ = hc/W ≈ 1240/W nm",
         "steps": [
-          "Порог соответствует Kₘₐₓ = 0. При W в эВ используем hc ≈ 1240 эВ·нм.",
-          "Al: 1240/4.28 = 289.72 нм; Cs: 1240/2.14 = 579.44 нм.",
-          "Ni: 1240/5.15 = 240.78 нм; Pb: 1240/4.25 = 291.76 нм."
+          "At threshold, λ₀ = hc/W. Use hc ≈ 1240 eV·nm.",
+          "Al: 1240/4.28 = 289.72 nm; Cs: 1240/2.14 = 579.44 nm.",
+          "Ni: 1240/5.15 = 240.78 nm; Pb: 1240/4.25 = 291.76 nm."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Work functions Al 4.28 eV; Cs 2.14 eV; Ni 5.15 eV; Pb 4.25 eV",
+        "goal": "Maximum wavelengths for photoemission",
+        "note": "A larger work function requires a shorter threshold wavelength.",
+        "equations": [
+          "\\lambda_0=\\frac{hc}{W}",
+          "\\lambda_{\\mathrm{Al}}=\\frac{1240}{4.28}=289.72\\ \\mathrm{nm},\\quad \\lambda_{\\mathrm{Cs}}=\\frac{1240}{2.14}=579.44\\ \\mathrm{nm}",
+          "\\lambda_{\\mathrm{Ni}}=\\frac{1240}{5.15}=240.78\\ \\mathrm{nm},\\quad \\lambda_{\\mathrm{Pb}}=\\frac{1240}{4.25}=291.76\\ \\mathrm{nm}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "12-4",
         "title": "3. Tungsten photoeffect",
         "page": 36,
         "prompt": "The threshold wavelength for the photoelectric effect in tungsten is 270 nm. Calculate the work function of tungsten, and calculate the maximum kinetic energy that a photoelectron can have when radiation of 120 nm falls on tungsten.",
-        "answer": "W ≈ 4.593 эВ; Kₘₐₓ ≈ 5.741 эВ.",
+        "answer": "W ≈ 4.593 eV; Kmax ≈ 5.741 eV.",
         "formula": "W = hc/λ₀; Kₘₐₓ = hc/λ − W",
         "steps": [
-          "W ≈ 1240/270 = 4.593 эВ = 7.357 × 10⁻¹⁹ Дж.",
-          "Eγ = 1240/120 = 10.333 эВ.",
-          "Kₘₐₓ = 10.333 − 4.593 = 5.741 эВ ≈ 9.197 × 10⁻¹⁹ Дж."
+          "W = 1240/270 = 4.593 eV ≈ 7.357 × 10⁻¹⁹ J.",
+          "The incident photon has Eγ = 1240/120 = 10.333 eV.",
+          "Kmax = 10.333 − 4.593 = 5.741 eV ≈ 9.197 × 10⁻¹⁹ J."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Tungsten threshold λ₀ = 270 nm; incident λ = 120 nm",
+        "goal": "Work function and maximum electron kinetic energy",
+        "note": "Subtract the work function from incident photon energy, not from wavelength.",
+        "equations": [
+          "W=\\frac{1240}{270}=4.593\\ \\mathrm{eV}",
+          "E_\\gamma=\\frac{1240}{120}=10.333\\ \\mathrm{eV}",
+          "K_{\\max}=E_\\gamma-W=10.333-4.593=5.741\\ \\mathrm{eV}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "12-5",
         "title": "4. Photons per second",
         "page": 37,
         "prompt": "A light source emits radiation with the wavelength of 600 nm at a rate of 0.01 W. How many photons per second are emitted by that source?",
-        "answer": "3.018 × 10¹⁶ фотонов/с.",
+        "answer": "3.018 × 10¹⁶ photons per second.",
         "formula": "N/t = P/Eγ = Pλ/(hc)",
         "steps": [
-          "Eγ = hc/λ = 6.626 × 10⁻³⁴ × 3 × 10⁸/(600 × 10⁻⁹) = 3.313 × 10⁻¹⁹ Дж.",
-          "N/t = 0.01/(3.313 × 10⁻¹⁹) = 3.018 × 10¹⁶ фотонов/с."
+          "One photon has Eγ = hc/λ = 3.313 × 10⁻¹⁹ J.",
+          "Photon rate = P/Eγ = 0.010/(3.313 × 10⁻¹⁹) = 3.018 × 10¹⁶ s⁻¹."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "P = 0.010 W; wavelength 600 nm",
+        "goal": "Number of photons emitted per second",
+        "note": "Power is energy per second, so dividing by energy per photon gives photons per second.",
+        "equations": [
+          "E_\\gamma=\\frac{hc}{\\lambda}=\\frac{(6.626\\times10^{-34})(3.0\\times10^8)}{600\\times10^{-9}}=3.313\\times10^{-19}\\ \\mathrm{J}",
+          "\\frac Nt=\\frac P{E_\\gamma}=\\frac{0.010}{3.313\\times10^{-19}}=3.018\\times10^{16}\\ \\mathrm{s^{-1}}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "12-6",
         "title": "5. Photon density",
         "page": 37,
         "prompt": "The energy density of electromagnetic radiation in some region of space is 3.2 × 10⁻⁸ J/m3. Assume that the radiation has a wavelength 610 nm. What is the photon density?",
-        "answer": "n ≈ 9.82 × 10¹⁰ м⁻³.",
+        "answer": "n ≈ 9.82 × 10¹⁰ photons/m³.",
         "formula": "n = u/Eγ = uλ/(hc)",
         "steps": [
-          "u = 3.2 × 10⁻⁸ Дж/м³; λ = 610 × 10⁻⁹ м.",
-          "n = 3.2 × 10⁻⁸ × 610 × 10⁻⁹/(6.626 × 10⁻³⁴ × 3 × 10⁸)."
+          "Each photon has energy Eγ = hc/λ.",
+          "n = u/Eγ = uλ/(hc) = (3.2 × 10⁻⁸ × 610 × 10⁻⁹)/(6.626 × 10⁻³⁴ × 3 × 10⁸).",
+          "n ≈ 9.82 × 10¹⁰ m⁻³."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Energy density u = 3.2 × 10⁻⁸ J/m³; wavelength 610 nm",
+        "goal": "Photon number density",
+        "note": "Number density is not a photon emission rate.",
+        "equations": [
+          "n=\\frac u{E_\\gamma}=\\frac{u\\lambda}{hc}",
+          "n=\\frac{(3.2\\times10^{-8})(610\\times10^{-9})}{(6.626\\times10^{-34})(3.0\\times10^8)}=9.82\\times10^{10}\\ \\mathrm{m^{-3}}"
+        ],
+        "method": "Treat the radiation as photons with energy hc/λ. If electrons are emitted, use energy conservation: photon energy first supplies the work function, and the remainder can become electron kinetic energy. Momentum, energy-equivalent mass and photon rate follow from the same photon energy.",
+        "unitCheck": "With hc = 1240 eV·nm, use wavelength in nm to get eV. With h in J·s, use SI lengths. Convert eV to J before using a mass in kg."
       },
       {
         "id": "12-7",
         "title": "6. Confined electron",
         "page": 37,
         "prompt": "An electron is localized inside a cubic region of sides 1.5 nm. What is the uncertainty in its kinetic energy?",
-        "answer": "1D-оценка: 0.00424 эВ; 3D-оценка: 0.0127 эВ.",
+        "answer": "1D estimate 0.00424 eV; isotropic 3D estimate 0.0127 eV.",
         "formula": "Δpₘᵢₙ = ℏ/(2Δx); Kₑₛₜ ≈ (Δp)²/(2mₑ)",
         "steps": [
-          "Для Δx = 1.5 × 10⁻⁹ м: Δpₘᵢₙ = 3.517 × 10⁻²⁶ кг·м/с.",
-          "Оценка характерной энергии в одном направлении: Kₑₛₜ = 6.79 × 10⁻²² Дж = 0.00424 эВ.",
-          "Для трёх одинаковых независимых направлений оценка равна 3Kₑₛₜ = 0.0127 эВ. Это не точная неопределённость кинетической энергии: для неё нужно знать состояние. Число 0.050365 эВ из исходного ключа не следует из приведённой формулы."
+          "Δpmin ≈ ℏ/(2Δx) = 3.517 × 10⁻²⁶ kg·m/s.",
+          "A one-direction characteristic energy estimate is (Δp)²/(2mₑ) = 6.79 × 10⁻²² J = 0.00424 eV.",
+          "Three equal independent directions give the rough estimate 3K = 0.0127 eV. Exact kinetic-energy uncertainty requires the quantum state."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron localized on scale Δx = 1.5 nm",
+        "goal": "A confinement kinetic-energy estimate",
+        "note": "The source key's 0.050365 eV does not follow from the stated formula. An energy scale estimate is not an exact uncertainty.",
+        "equations": [
+          "\\Delta p_{\\min}=\\frac{\\hbar}{2\\Delta x}=\\frac{1.055\\times10^{-34}}{2(1.5\\times10^{-9})}=3.517\\times10^{-26}\\ \\mathrm{kg\\,m/s}",
+          "K_{\\mathrm{1D}}\\approx\\frac{(\\Delta p)^2}{2m_e}=6.79\\times10^{-22}\\ \\mathrm{J}=0.00424\\ \\mathrm{eV}",
+          "K_{\\mathrm{3D}}\\approx3K_{\\mathrm{1D}}=0.0127\\ \\mathrm{eV}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       },
       {
         "id": "12-8",
         "title": "7. Velocity uncertainty",
         "page": 38,
         "prompt": "The speed of an electron emitted from an atom is measured to a precision of ±0.08 cm/s. What is the smallest uncertainty possible in the electron's position?",
-        "answer": "Δxₘᵢₙ ≈ 7.24 см.",
+        "answer": "Δxmin ≈ 7.24 cm.",
         "formula": "Δxₘᵢₙ = ℏ/(2mₑΔv)",
         "steps": [
-          "Δv = 0.08 см/с = 8 × 10⁻⁴ м/с.",
-          "Δxₘᵢₙ = 1.055 × 10⁻³⁴/(2 × 9.11 × 10⁻³¹ × 8 × 10⁻⁴) = 0.07238 м.",
-          "Число 14.473 см из исходного ключа получается при использовании ℏ вместо ℏ/2."
+          "Convert Δv = 0.08 cm/s = 8 × 10⁻⁴ m/s.",
+          "Δxmin = ℏ/(2mₑΔv) = 1.055 × 10⁻³⁴/(2 × 9.11 × 10⁻³¹ × 8 × 10⁻⁴) = 0.07238 m.",
+          "That is 7.24 cm; the source key's 14.473 cm uses ℏ instead of ℏ/2."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Electron speed uncertainty ±0.08 cm/s",
+        "goal": "Smallest position uncertainty using the source convention",
+        "note": "The calculation treats the quoted precision as Δv; a different statistical interpretation would need to be specified.",
+        "equations": [
+          "\\Delta v=0.08\\ \\mathrm{cm/s}=8.0\\times10^{-4}\\ \\mathrm{m/s}",
+          "\\Delta x_{\\min}=\\frac{\\hbar}{2m_e\\Delta v}",
+          "\\Delta x_{\\min}=\\frac{1.055\\times10^{-34}}{2(9.11\\times10^{-31})(8.0\\times10^{-4})}=0.07238\\ \\mathrm{m}=7.24\\ \\mathrm{cm}"
+        ],
+        "method": "Choose the relationship from the physical constraint: de Broglie wavelength for momentum, the uncertainty bound for state spreads, or the infinite-well spectrum for ideal confinement. When a bound is used, equality gives a minimum estimate rather than the value for every possible state.",
+        "unitCheck": "Use the particle’s actual mass, SI length and energy units. h/p is a length, and h²/(mL²) is an energy."
       }
     ]
   },
@@ -1269,112 +2059,196 @@
         "id": "13-1",
         "title": "1. Nuclear composition",
         "page": 39,
-        "prompt": "How many neutrons and how many protons do the following nuclides have: ⁹Be, ¹³C, 22Na , 31P , 57Fe , 72Ge, 107Ag , 131Cs, 208Pb, 241Am?",
-        "answer": "Пары (протоны, нейтроны) перечислены в решении.",
+        "prompt": "Find the proton and neutron numbers of Be-9, C-13, Na-22, P-31, Fe-57, Ge-72, Ag-107, Cs-131, Pb-208 and Am-241.",
+        "answer": "The pairs above are (protons, neutrons).",
         "formula": "N = A − Z",
         "steps": [
-          "Z — атомный номер, то есть число протонов. Число нейтронов N = A − Z.",
-          "Be-9: (4,5); C-13: (6,7); Na-22: (11,11); P-31: (15,16); Fe-57: (26,31).",
-          "Ge-72: (32,40); Ag-107: (47,60); Cs-131: (55,76); Pb-208: (82,126); Am-241: (95,146)."
+          "Use atomic number Z for protons and N = A − Z for neutrons.",
+          "Be: (4,5); C: (6,7); Na: (11,11); P: (15,16); Fe: (26,31).",
+          "Ge: (32,40); Ag: (47,60); Cs: (55,76); Pb: (82,126); Am: (95,146)."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Nuclides Be-9, C-13, Na-22, P-31, Fe-57, Ge-72, Ag-107, Cs-131, Pb-208, Am-241",
+        "goal": "Proton and neutron numbers for each nuclide",
+        "note": "The isotope's superscript gives A, not Z.",
+        "equations": [
+          "N=A-Z",
+          "N_{\\mathrm{Be}}=9-4=5,\\quad N_{\\mathrm{C}}=13-6=7,\\quad N_{\\mathrm{Na}}=22-11=11",
+          "N_{\\mathrm{P}}=16,\\ N_{\\mathrm{Fe}}=31,\\ N_{\\mathrm{Ge}}=40,\\ N_{\\mathrm{Ag}}=60",
+          "N_{\\mathrm{Cs}}=76,\\ N_{\\mathrm{Pb}}=126,\\ N_{\\mathrm{Am}}=146"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-2",
         "title": "2. Closest approach",
         "page": 39,
         "prompt": "An α − particle with (nonrelativistic) speed V is approaching the center of a nucleus of radius R and charge + Ze. Calculate the distance of the closest approach. Assume that the nucleus is much heavier than the α − particle. For what value of V wi1l the distance of closest approach equal R?",
-        "answer": "rₘᵢₙ = 4kZe²/(mV²); V = √(4kZe²/(mR)).",
+        "answer": "rmin = 4kZe²/(mV²); V = √(4kZe²/(mR)).",
         "formula": "½mV² = k(2e)(Ze)/rₘᵢₙ",
         "steps": [
-          "Для лобового приближения к тяжёлому неподвижному ядру начальная кинетическая энергия α-частицы превращается в кулоновскую потенциальную.",
-          "rₘᵢₙ = 4kZe²/(mV²).",
-          "Полагая rₘᵢₙ = R, получаем V = √(4kZe²/(mR)). Приближение справедливо для нерелятивистского движения вне области сильного взаимодействия."
+          "For a head-on approach, equate initial kinetic energy and Coulomb potential at the turning point: ½mV² = k(2e)(Ze)/rmin.",
+          "Solving gives rmin = 4kZe²/(mV²).",
+          "Set rmin = R and solve V = √(4kZe²/(mR))."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Alpha particle charge 2e, mass m and initial speed V; heavy nucleus charge Ze and radius R",
+        "goal": "Closest approach and speed needed to reach radius R",
+        "note": "Assume nonrelativistic motion, negligible nuclear recoil and Coulomb interaction outside the nuclear region.",
+        "equations": [
+          "\\frac{mV^2}{2}=\\frac{k(2e)(Ze)}{r_{\\min}}",
+          "mV^2r_{\\min}=4kZe^2\\ \\Rightarrow\\ r_{\\min}=\\frac{4kZe^2}{mV^2}",
+          "r_{\\min}=R\\ \\Rightarrow\\ V=\\sqrt{\\frac{4kZe^2}{mR}}"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-3",
         "title": "3. Magic numbers",
         "page": 40,
         "prompt": "Use the shell model to determine whether the following nuclides have a closed shell (magic number) for either neutrons or protons: 15N, 39K, 40Ca, 56Fe, 140Ce. Does your answer correlate to whether the respective nucleus is tightly bound?",
-        "answer": "N: нейтроны; K: нейтроны; Ca: обе; Fe: ни одна; Ce: нейтроны.",
+        "answer": "N: neutron closure; K: neutron; Ca: both; Fe: neither; Ce: neutron.",
         "formula": "Magic numbers: 2, 8, 20, 28, 50, 82, 126",
         "steps": [
-          "N-15: Z = 7, N = 8 — замкнутая нейтронная оболочка. K-39: Z = 19, N = 20 — также нейтронная.",
-          "Ca-40: Z = N = 20 — обе оболочки замкнуты. Fe-56: Z = 26, N = 30 — ни одна. Ce-140: Z = 58, N = 82 — нейтронная.",
-          "Замкнутые оболочки повышают устойчивость, но энергия связи зависит и от других факторов."
+          "Magic numbers include 2, 8, 20, 28, 50, 82 and 126. Find N = A − Z for each nuclide.",
+          "N-15 has N = 8; K-39 has N = 20; Ce-140 has N = 82, so their neutron shells close.",
+          "Ca-40 has Z = N = 20 and is doubly magic. Fe-56 has Z = 26 and N = 30, neither magic."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "N-15, K-39, Ca-40, Fe-56 and Ce-140",
+        "goal": "Which proton or neutron numbers close a nuclear shell",
+        "note": "Shell closure favours stability, but it is not the only contribution to binding energy.",
+        "equations": [
+          "N=A-Z",
+          "{}^{15}\\mathrm{N}:N=8;\\quad{}^{39}\\mathrm{K}:N=20;\\quad{}^{40}\\mathrm{Ca}:Z=N=20",
+          "{}^{56}\\mathrm{Fe}:Z=26,N=30;\\quad{}^{140}\\mathrm{Ce}:N=82"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-4",
         "title": "4. Nuclear vs Coulomb force",
         "page": 40,
         "prompt": "Assume that the two protons inside a He nucleus are approximately 4 fm apart. (a) Calculate the Coulomb force between them. (b) Use the binding energy of 4He (28.3 MeV) to estimate the nuclear force. (c) Find the ratio of the two forces.",
-        "answer": "Fᶜ ≈ 14.42 Н; Fᴺ ≈ 1133 Н; отношение ≈ 78.6.",
+        "answer": "Fᶜ ≈ 14.42 N; estimated Fᴺ ≈ 1133 N; ratio ≈ 78.6.",
         "formula": "Fᶜ = ke²/r²; Fᴺ ≈ Eᵦ/r",
         "steps": [
-          "r = 4 × 10⁻¹⁵ м: Fᶜ = 8.988 × 10⁹ × (1.602 × 10⁻¹⁹)²/r² = 14.42 Н.",
-          "Eᵦ = 28.3 × 10⁶ × 1.602 × 10⁻¹⁹ = 4.534 × 10⁻¹² Дж. Оценка Fᴺ ≈ Eᵦ/r = 1133 Н.",
-          "Fᴺ/Fᶜ ≈ 78.6. Это оценка по характерному масштабу энергии, а не точный закон ядерной силы. В исходном ключе дополнительное деление Eᵦ на 2 даёт 566.7 Н и 39.3, но оно явно не оговорено."
+          "Convert r = 4 × 10⁻¹⁵ m. Fᶜ = ke²/r² ≈ 14.42 N.",
+          "Eᵦ = 28.3 × 10⁶ × 1.602 × 10⁻¹⁹ = 4.534 × 10⁻¹² J. Estimate Fᴺ ≈ Eᵦ/r ≈ 1133 N.",
+          "Fᴺ/Fᶜ ≈ 78.6. The source key's 566.7 N and 39.3 include an additional division of Eᵦ by two that is not stated in the problem."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Two protons separated by r = 4 fm; helium-4 binding energy 28.3 MeV",
+        "goal": "Coulomb force, nuclear-force scale and ratio",
+        "note": "Eᵦ/r is only a rough force scale, not a precise nuclear force law.",
+        "equations": [
+          "F_C=\\frac{ke^2}{r^2}=\\frac{(8.988\\times10^9)(1.602\\times10^{-19})^2}{(4.0\\times10^{-15})^2}=14.42\\ \\mathrm{N}",
+          "E_b=28.3(10^6)(1.602\\times10^{-19})=4.534\\times10^{-12}\\ \\mathrm{J}",
+          "F_N\\approx\\frac{E_b}{r}=\\frac{4.534\\times10^{-12}}{4.0\\times10^{-15}}=1133\\ \\mathrm{N}",
+          "\\frac{F_N}{F_C}\\approx\\frac{1133}{14.42}=78.6"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-5",
         "title": "5. Nuclear excitation",
         "page": 41,
         "prompt": "The energy of the first excited state of the nucleus 70Ge is 1.04 MeV. Calculate the frequency and wavelength of a photon needed to excite this state from germanium atoms at rest. (b) Do the same for the nuclide 181Ta, whose first excited state has an energy of 0.0062 MeV.",
-        "answer": "Ge: 2.515 × 10²⁰ Гц, 1.193 пм; Ta: 1.499 × 10¹⁸ Гц, 0.200 нм.",
+        "answer": "Ge: 2.515 × 10²⁰ Hz and 1.193 pm; Ta: 1.499 × 10¹⁸ Hz and 0.200 nm.",
         "formula": "f = E/h; λ = hc/E",
         "steps": [
-          "Для Ge: E = 1.04 МэВ = 1.666 × 10⁻¹³ Дж; f = 2.515 × 10²⁰ Гц; λ = 1.193 × 10⁻¹² м.",
-          "Для Ta: E = 0.0062 МэВ = 6200 эВ = 9.932 × 10⁻¹⁶ Дж; f = 1.499 × 10¹⁸ Гц; λ = 2.00 × 10⁻¹⁰ м.",
-          "Отдачей атома пренебрегаем."
+          "For Ge, E = 1.666 × 10⁻¹³ J; f = E/h = 2.515 × 10²⁰ Hz; λ = c/f = 1.193 × 10⁻¹² m.",
+          "For Ta, E = 9.932 × 10⁻¹⁶ J; f = 1.499 × 10¹⁸ Hz; λ = 2.00 × 10⁻¹⁰ m.",
+          "These values neglect atomic recoil."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Ge-70 excitation 1.04 MeV; Ta-181 excitation 0.0062 MeV",
+        "goal": "Exciting photon frequencies and wavelengths",
+        "note": "Convert MeV to joules before dividing by SI h.",
+        "equations": [
+          "E_{\\mathrm{Ge}}=1.04\\times10^6(1.602\\times10^{-19})=1.666\\times10^{-13}\\ \\mathrm{J}",
+          "f_{\\mathrm{Ge}}=\\frac E h=2.515\\times10^{20}\\ \\mathrm{Hz},\\quad \\lambda_{\\mathrm{Ge}}=\\frac c f=1.193\\ \\mathrm{pm}",
+          "E_{\\mathrm{Ta}}=6200(1.602\\times10^{-19})=9.932\\times10^{-16}\\ \\mathrm{J}",
+          "f_{\\mathrm{Ta}}=1.499\\times10^{18}\\ \\mathrm{Hz},\\quad \\lambda_{\\mathrm{Ta}}=0.200\\ \\mathrm{nm}"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-6",
         "title": "6. Mass loss",
         "page": 41,
         "prompt": "The cobalt nucleus () emits gamma rays of approximately 1.2 MeV. How much mass is lost by the nucleus when it emits a gamma ray of this energy? Answer in atomic mass units.",
-        "answer": "Δm ≈ 0.001288 а.е.м.",
-        "formula": "Δm = E/c²; 1 u·c² ≈ 931.5 МэВ",
+        "answer": "Δm ≈ 0.001288 u.",
+        "formula": "Δm = E/c²; 1 u·c² ≈ 931.5 МeV",
         "steps": [
-          "Δm = 1.2/931.5 u = 0.001288 u.",
-          "Вычисление пренебрегает поправкой на отдачу ядра."
+          "Use E = Δmc² and 1 u·c² = 931.5 MeV.",
+          "Δm = 1.2/931.5 u = 0.001288 u."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Emitted gamma-ray energy E = 1.2 MeV",
+        "goal": "Lost mass in atomic mass units",
+        "note": "The estimate neglects recoil energy.",
+        "equations": [
+          "\\Delta m=\\frac E{c^2}=\\frac{1.2\\ \\mathrm{MeV}}{931.5\\ \\mathrm{MeV/u}}=0.001288\\ \\mathrm{u}"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-7",
         "title": "7. Nucleon confinement",
         "page": 42,
         "prompt": "Nucleons are not static, but move within nuclei. The approximate energy of a nucleon inside a nucleus is about 20 MeV. Use this kinetic energy and the uncertainty principle to estimate the dimensions of a sphere that might contain the nucleon. Is this size approximately equal to that of a nucleus? Interpret your result.",
-        "answer": "Размер порядка 1 фм; при указанной 3D-оценке ≈ 1.76 фм.",
+        "answer": "Size of order 1 fm; about 1.76 fm for the stated isotropic estimate.",
         "formula": "p ≈ √(2mK); Δx ≈ ℏ/(2p)",
         "steps": [
-          "K = 20 МэВ = 3.204 × 10⁻¹² Дж; m ≈ 1.674 × 10⁻²⁷ кг.",
-          "p ≈ 1.036 × 10⁻¹⁹ кг·м/с. При оценке Δp ≈ p получаем Δx ≈ 0.509 фм и диаметр 2Δx ≈ 1.02 фм.",
-          "Изотропная 3D-оценка Δpₓ ≈ p/√3 даёт диаметр 2√3 × ℏ/(2p) ≈ 1.76 фм. Это ядерный масштаб; точное значение зависит от модели состояния."
+          "K = 3.204 × 10⁻¹² J. Estimate p = √(2mK) ≈ 1.036 × 10⁻¹⁹ kg·m/s.",
+          "If Δp ≈ p, then Δx ≈ ℏ/(2p) = 0.509 fm, giving diameter 2Δx ≈ 1.02 fm.",
+          "An isotropic estimate with Δpₓ ≈ p/√3 gives diameter ≈ 1.76 fm. Both are nuclear-scale estimates rather than a uniquely determined sphere size."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "Nucleon kinetic energy K = 20 MeV; m ≈ 1.674 × 10⁻²⁷ kg",
+        "goal": "A confinement-size estimate",
+        "note": "The numeric factor depends on how momentum spread and geometrical size are modelled.",
+        "equations": [
+          "K=20\\times10^6(1.602\\times10^{-19})=3.204\\times10^{-12}\\ \\mathrm{J}",
+          "p\\approx\\sqrt{2mK}=1.036\\times10^{-19}\\ \\mathrm{kg\\,m/s}",
+          "\\Delta x\\approx\\frac{\\hbar}{2p}=0.509\\ \\mathrm{fm},\\quad d\\approx2\\Delta x=1.02\\ \\mathrm{fm}",
+          "d_{\\mathrm{isotropic}}\\approx\\frac{\\sqrt3\\,\\hbar}{p}=1.76\\ \\mathrm{fm}"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       },
       {
         "id": "13-8",
         "title": "8. Uranium activity",
         "page": 42,
         "prompt": "What is the activity of a 0.03-kg sample of 235U? The half-life of 235U is 7.04 × 10⁸ yr. The molar mass of 235U is 235.04393 g/mole. (a) answer in Bq (b) answer in Ci",
-        "answer": "≈ 2.40 МБк; ≈ 64.8 мкКи.",
+        "answer": "Approximately 2.40 MBq = 64.8 μCi = 0.0648 mCi.",
         "formula": "N = (m/M)Nᴬ; λ = ln2/T½; activity = λN",
         "steps": [
-          "m = 30 г; M = 235.04393 г/моль. N = 7.686 × 10²² ядер.",
-          "T½ = 7.04 × 10⁸ × 3.156 × 10⁷ = 2.222 × 10¹⁶ с; λ = 3.119 × 10⁻¹⁷ с⁻¹.",
-          "Активность = 2.397 × 10⁶ Бк. Делим на 3.7 × 10¹⁰ Бк/Ки: 6.48 × 10⁻⁵ Ки = 0.0648 мКи = 64.8 мкКи. Значение 64.8586 мКи в исходном ключе завышено в 1000 раз."
+          "N = (30/235.04393) × 6.022 × 10²³ = 7.686 × 10²² nuclei.",
+          "T½ ≈ 7.04 × 10⁸ × 3.156 × 10⁷ = 2.222 × 10¹⁶ s. λ = ln2/T½ ≈ 3.119 × 10⁻¹⁷ s⁻¹.",
+          "Activity = λN ≈ 2.397 × 10⁶ Bq. Divide by 3.7 × 10¹⁰ Bq/Ci: 6.48 × 10⁻⁵ Ci = 64.8 μCi."
         ],
-        "referenceOnly": false
+        "referenceOnly": false,
+        "given": "U-235 sample mass 30 g; molar mass 235.04393 g/mol; half-life 7.04 × 10⁸ yr",
+        "goal": "Activity in Bq and Ci",
+        "note": "The source key's 64.8586 mCi is a factor of 1000 too large.",
+        "equations": [
+          "N=\\frac mM N_A=\\frac{30}{235.04393}(6.022\\times10^{23})=7.686\\times10^{22}",
+          "T_{1/2}=(7.04\\times10^8)(3.156\\times10^7)=2.222\\times10^{16}\\ \\mathrm{s}",
+          "\\lambda=\\frac{\\ln2}{T_{1/2}}=3.119\\times10^{-17}\\ \\mathrm{s^{-1}}",
+          "\\mathcal{A}=\\lambda N=2.397\\times10^6\\ \\mathrm{Bq}",
+          "\\mathcal{A}=\\frac{2.397\\times10^6}{3.7\\times10^{10}}=6.48\\times10^{-5}\\ \\mathrm{Ci}=64.8\\ \\mu\\mathrm{Ci}"
+        ],
+        "method": "Identify whether the task concerns nucleon counting, energy conservation, Coulomb approach or radioactive decay. State the approximation before substitution. Nuclear-size and force estimates are model-dependent; exact particle counts and conservation rules are not.",
+        "unitCheck": "Keep fm, MeV and u distinct. Convert half-life to seconds for Bq; multiply a mass difference in u by 931.5 MeV/u for energy."
       }
     ]
   }

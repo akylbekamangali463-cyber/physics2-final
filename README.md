@@ -1,6 +1,6 @@
 # Physics II · Study & Practice
 
-Physics 2 practice site with **300 multiple-choice questions** from 15 lectures, answer explanations, mistake review, animated lecture covers and four switchable themes. Opens immediately without registration. Guest progress and current tests stay in this browser, with no progress API requests. Optional email/password accounts at `/account` provide per-account progress sync. Guest and account progress remain separate; clearing browser data removes guest progress.
+Physics 2 practice site with **300 multiple-choice questions** from 15 lectures, answer explanations, mistake review, animated lecture covers and three reading themes. Opens immediately without registration. Guest progress and current tests stay in this browser, with no progress API requests. Optional email/password accounts at `/account` provide per-account progress sync. Guest and account progress remain separate; clearing browser data removes guest progress.
 
 ## Project files
 
@@ -56,8 +56,20 @@ The `#materials` section includes 42-page practice solutions and 14-page annotat
 
 ## Native worked practices
 
-`data/practice.json` holds 89 problems and reference activities from all ten practices, with English conditions, normalized formulas and Russian worked steps. `web/js/practice.js` renders these as readable cards with solution reveals, search, topic navigation and browser-local review marks. Old `#document/solutions/PAGE` links select the corresponding practice. Source ambiguities and incomplete puzzle references are explicitly retained. PDFs remain optional references.
+`data/practice.json` holds 89 problems and reference activities from all ten practices, with English conditions, normalized formulas and English worked steps. `web/js/practice.js` renders these as readable cards with solution reveals, search, topic navigation and browser-local review marks. Old `#document/solutions/PAGE` links select the corresponding practice. Source ambiguities and incomplete puzzle references are explicitly retained. PDFs remain optional references.
 
 ## Observatory Studio appearance
 
-`web/studio.css` provides the compact responsive navigation, editorial hero, practice rail and aligned lecture cards across the four existing themes. Lecture artwork adds topic-specific vector pulses on click; `web/js/studio.js` adds restrained pointer parallax on the hero. Decorative motion respects the motion toggle and reduced-motion preference.
+`web/studio.css` provides the compact responsive navigation, editorial hero, practice rail and aligned lecture cards across Gold, Paper and Slate Focus themes. Lecture artwork adds topic-specific vector pulses on click; `web/js/studio.js` adds restrained pointer parallax on the hero. Decorative motion respects the motion toggle and reduced-motion preference.
+
+## Guided course and preparation modes
+
+The learning path has 15 units, 45 theory readings, 15 worked examples, 15 independent exercises and five-question checkpoints. A unit is complete after its five reading/example/practice steps are marked and a checkpoint score of at least 4/5 is recorded. Course reading marks, working notes, practice review marks and final-ticket answers remain local to the browser, scoped to the signed-in account or guest. Lecture-question records still sync for signed-in accounts.
+
+Mock exams use 20 questions spanning all 15 units, a persisted 30-minute wall-clock deadline, editable answers and explanations revealed only after submission. Exam completion updates lecture-question records once. It is a practice simulation, not an official exam prediction.
+
+The bank retains 300 questions: 60 were refreshed with core application questions and new IDs; unchanged question IDs preserve their answer history. Historical retired-question database rows are retained but excluded from current progress. `data/question-updates.json` records the replacements.
+
+The worked practices include 83 physics problems with detailed Given/Find/method/working/answer/check sections and 250 native MathML equations. Six incomplete puzzles or reference keys are optional and excluded from the main physics route. Original PDFs remain available as source references.
+
+Run `npm test` for authentication, per-account progress, question revisions, guided-course progression, exam timing/resumption and full mathematical working checks. No new database migration is required for this update.

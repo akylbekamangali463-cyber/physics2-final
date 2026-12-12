@@ -6,7 +6,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "pretest": "npm run build",
-    "test": "node --test scripts/auth-progress.test.mjs",
+    "test": "node --test scripts/*.test.mjs",
     "deploy": "npm run build && wrangler deploy",
     "db:migrate": "wrangler d1 migrations apply physics2-final-db --remote"
   },

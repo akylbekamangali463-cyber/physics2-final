@@ -1,1 +1,1 @@
-try{const t=localStorage.getItem('physics2-theme');document.body.dataset.theme=['gold','classic','ocean','violet'].includes(t)?t:'gold'}catch{document.body.dataset.theme='gold'}
+try{const previous=localStorage.getItem('physics2-theme'),t=({classic:'paper',ocean:'slate',violet:'slate'})[previous]||previous;document.body.dataset.theme=['gold','paper','slate'].includes(t)?t:'paper'}catch{document.body.dataset.theme='paper'}

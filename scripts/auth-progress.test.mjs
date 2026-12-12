@@ -27,7 +27,7 @@ test('guest answers persist across reloads without progress API calls',async()=>
   const window={PHYSICS_ACCOUNT:{id:'guest',isGuest:true},addEventListener(){},scrollTo(){}};
   const context=createContext({window,document:{getElementById:element,querySelectorAll:()=>[],addEventListener(){},activeElement:{tagName:'BODY'}},localStorage:{getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)},location:{hash:'#home'},addEventListener(){},setTimeout,clearTimeout,fetch:async()=>{requests++;throw Error('Guest must not sync')},AbortSignal});
   const source=readFileSync(new URL('../web/js/app.js',import.meta.url),'utf8').replace('__QUESTION_BANK__',readFileSync(new URL('../data/questions.json',import.meta.url),'utf8'));
-  runInContext(readFileSync(new URL('../web/js/practice.js',import.meta.url),'utf8').replace('__PRACTICE_BANK__',readFileSync(new URL('../data/practice.json',import.meta.url),'utf8')),context);runInContext(readFileSync(new URL('../web/js/final-review.js',import.meta.url),'utf8'),context);runInContext(source,context);return context;
+  runInContext(readFileSync(new URL('../web/js/math.js',import.meta.url),'utf8'),context);runInContext(readFileSync(new URL('../web/js/practice.js',import.meta.url),'utf8').replace('__PRACTICE_BANK__',readFileSync(new URL('../data/practice.json',import.meta.url),'utf8')),context);runInContext(readFileSync(new URL('../web/js/final-review.js',import.meta.url),'utf8'),context);runInContext(source,context);return context;
  }
  const first=boot();await new Promise(resolve=>setImmediate(resolve));
  runInContext("start(lectures[0].questions,'Guest test','lecture');choose(0)",first);
@@ -56,3 +56,16 @@ test('guest answers persist across reloads without progress API calls',async()=>
  assert.match(runInContext("document.getElementById('app').innerHTML",second),/Bohr model/);
 });
 
+
+test('current question IDs are accepted and retired IDs are rejected without deleting historical rows',async()=>{
+ const current=await send('/api/progress',{cookie:bobCookie,method:'PUT',body:{records:{'1-21':{correct:true,attempts:1,updated:Date.now()}}}});assert.equal(current.status,200);
+ const retired=await send('/api/progress',{cookie:bobCookie,method:'PUT',body:{records:{'1-2':{correct:true,attempts:1,updated:Date.now()}}}});assert.equal(retired.status,400);
+ const user=(await(await send('/api/me',{cookie:bobCookie})).json()).user;
+ db.prepare('INSERT INTO user_progress VALUES (?, ?, ?, ?, ?)').run(user.id,'1-2',1,1,Date.now());
+ const records=(await(await send('/api/progress',{cookie:bobCookie})).json()).records;assert.ok(records['1-21']);assert.equal(records['1-2'],undefined);
+});
+test('public theory remains available if session lookup storage is temporarily unavailable',async()=>{
+ const failingDB={prepare(){throw Error('Test database offline')}};
+ const r=await worker.fetch(new Request('https://physics.example/',{headers:{Cookie:bobCookie}}),{DB:failingDB});assert.equal(r.status,200);assert.match(await r.text(),/isGuest":true/);
+ const api=await worker.fetch(new Request('https://physics.example/api/me',{headers:{Cookie:bobCookie}}),{DB:failingDB});assert.equal(api.status,503);
+});

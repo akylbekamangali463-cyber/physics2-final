@@ -1,0 +1,245 @@
+{
+  "revision": "2026-12-course",
+  "replaced": [
+    {
+      "previous": "1-2",
+      "current": "1-21"
+    },
+    {
+      "previous": "1-7",
+      "current": "1-22"
+    },
+    {
+      "previous": "1-17",
+      "current": "1-23"
+    },
+    {
+      "previous": "1-20",
+      "current": "1-24"
+    },
+    {
+      "previous": "2-7",
+      "current": "2-21"
+    },
+    {
+      "previous": "2-11",
+      "current": "2-22"
+    },
+    {
+      "previous": "2-13",
+      "current": "2-23"
+    },
+    {
+      "previous": "2-20",
+      "current": "2-24"
+    },
+    {
+      "previous": "3-12",
+      "current": "3-21"
+    },
+    {
+      "previous": "3-15",
+      "current": "3-22"
+    },
+    {
+      "previous": "3-19",
+      "current": "3-23"
+    },
+    {
+      "previous": "3-20",
+      "current": "3-24"
+    },
+    {
+      "previous": "4-8",
+      "current": "4-21"
+    },
+    {
+      "previous": "4-11",
+      "current": "4-22"
+    },
+    {
+      "previous": "4-14",
+      "current": "4-23"
+    },
+    {
+      "previous": "4-15",
+      "current": "4-24"
+    },
+    {
+      "previous": "5-4",
+      "current": "5-21"
+    },
+    {
+      "previous": "5-9",
+      "current": "5-22"
+    },
+    {
+      "previous": "5-16",
+      "current": "5-23"
+    },
+    {
+      "previous": "5-19",
+      "current": "5-24"
+    },
+    {
+      "previous": "6-6",
+      "current": "6-21"
+    },
+    {
+      "previous": "6-9",
+      "current": "6-22"
+    },
+    {
+      "previous": "6-16",
+      "current": "6-23"
+    },
+    {
+      "previous": "6-17",
+      "current": "6-24"
+    },
+    {
+      "previous": "7-2",
+      "current": "7-21"
+    },
+    {
+      "previous": "7-6",
+      "current": "7-22"
+    },
+    {
+      "previous": "7-17",
+      "current": "7-23"
+    },
+    {
+      "previous": "7-20",
+      "current": "7-24"
+    },
+    {
+      "previous": "8-4",
+      "current": "8-21"
+    },
+    {
+      "previous": "8-8",
+      "current": "8-22"
+    },
+    {
+      "previous": "8-15",
+      "current": "8-23"
+    },
+    {
+      "previous": "8-20",
+      "current": "8-24"
+    },
+    {
+      "previous": "9-3",
+      "current": "9-21"
+    },
+    {
+      "previous": "9-5",
+      "current": "9-22"
+    },
+    {
+      "previous": "9-14",
+      "current": "9-23"
+    },
+    {
+      "previous": "9-19",
+      "current": "9-24"
+    },
+    {
+      "previous": "10-3",
+      "current": "10-21"
+    },
+    {
+      "previous": "10-7",
+      "current": "10-22"
+    },
+    {
+      "previous": "10-8",
+      "current": "10-23"
+    },
+    {
+      "previous": "10-20",
+      "current": "10-24"
+    },
+    {
+      "previous": "11-4",
+      "current": "11-21"
+    },
+    {
+      "previous": "11-10",
+      "current": "11-22"
+    },
+    {
+      "previous": "11-11",
+      "current": "11-23"
+    },
+    {
+      "previous": "11-19",
+      "current": "11-24"
+    },
+    {
+      "previous": "12-5",
+      "current": "12-21"
+    },
+    {
+      "previous": "12-10",
+      "current": "12-22"
+    },
+    {
+      "previous": "12-18",
+      "current": "12-23"
+    },
+    {
+      "previous": "12-20",
+      "current": "12-24"
+    },
+    {
+      "previous": "13-1",
+      "current": "13-21"
+    },
+    {
+      "previous": "13-12",
+      "current": "13-22"
+    },
+    {
+      "previous": "13-18",
+      "current": "13-23"
+    },
+    {
+      "previous": "13-20",
+      "current": "13-24"
+    },
+    {
+      "previous": "14-4",
+      "current": "14-21"
+    },
+    {
+      "previous": "14-10",
+      "current": "14-22"
+    },
+    {
+      "previous": "14-14",
+      "current": "14-23"
+    },
+    {
+      "previous": "14-20",
+      "current": "14-24"
+    },
+    {
+      "previous": "15-3",
+      "current": "15-21"
+    },
+    {
+      "previous": "15-7",
+      "current": "15-22"
+    },
+    {
+      "previous": "15-12",
+      "current": "15-23"
+    },
+    {
+      "previous": "15-20",
+      "current": "15-24"
+    }
+  ]
+}
