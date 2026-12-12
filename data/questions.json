@@ -74,9 +74,9 @@
         "question": "Where is the speed of a harmonic oscillator greatest?",
         "answer": "At equilibrium",
         "distractors": [
-          "At either turning point",
-          "At maximum potential energy",
-          "At maximum displacement"
+          "At x = ±A",
+          "At x = ±A/2",
+          "At x = ±A/√2"
         ],
         "explanation": "At equilibrium the potential energy is minimum and kinetic energy is maximum.",
         "skill": "core concept",
@@ -191,9 +191,9 @@
         "question": "What is the displacement–velocity phase difference in SHM?",
         "answer": "π/2 radians",
         "distractors": [
-          "0 radians",
-          "π radians",
-          "2π radians"
+          "0",
+          "π",
+          "π/4"
         ],
         "explanation": "Displacement and velocity follow cosine and negative sine, a quarter-cycle apart.",
         "skill": "core concept",
@@ -230,9 +230,9 @@
         "question": "What is resonance in a weakly damped driven oscillator?",
         "answer": "A large response when driving frequency is near natural frequency",
         "distractors": [
-          "Zero motion at every frequency",
-          "Motion only at zero frequency",
-          "A response independent of frequency"
+          "The largest response occurs when the driving frequency is twice the natural frequency",
+          "The largest response occurs at half the natural frequency",
+          "The amplitude decreases steadily as the driving frequency approaches the natural frequency"
         ],
         "explanation": "Near resonance, repeated driving transfers energy efficiently into the oscillation.",
         "skill": "core concept",
@@ -243,9 +243,9 @@
         "question": "What does a larger quality factor Q usually indicate?",
         "answer": "Weaker damping and a narrower resonance peak",
         "distractors": [
-          "Stronger damping and a broader peak",
-          "No restoring force",
-          "A smaller natural frequency in all systems"
+          "Greater energy loss per cycle and a broader resonance peak",
+          "A smaller ratio of stored energy to energy lost per cycle",
+          "A broader frequency range with a weaker resonant response"
         ],
         "explanation": "High-Q oscillators lose a smaller fraction of their stored energy each cycle.",
         "skill": "core concept",
@@ -276,9 +276,9 @@
         "question": "What does a travelling wave primarily transport?",
         "answer": "Energy",
         "distractors": [
-          "A permanent bulk flow of all medium particles",
-          "Only electric charge",
-          "Only rest mass"
+          "A net transport of the medium with the wave at the wave speed",
+          "A transfer of energy only when the medium flows in the propagation direction",
+          "A transfer of individual particles from the source to the receiver"
         ],
         "explanation": "Medium particles generally oscillate locally while energy propagates.",
         "skill": "core concept",
@@ -302,9 +302,9 @@
         "question": "In a transverse wave, how do particles oscillate?",
         "answer": "Perpendicular to wave propagation",
         "distractors": [
-          "Parallel to wave propagation",
-          "Only in circles",
-          "Without any displacement"
+          "Parallel to the propagation direction",
+          "At a fixed 45° angle to the propagation direction",
+          "Along the propagation direction with alternating compression and rarefaction"
         ],
         "explanation": "Transverse describes displacement perpendicular to the direction of travel.",
         "skill": "core concept",
@@ -315,9 +315,9 @@
         "question": "In a longitudinal sound wave, how do air particles oscillate?",
         "answer": "Parallel to wave propagation",
         "distractors": [
-          "Perpendicular to propagation",
-          "Only vertically",
-          "Only along circular paths"
+          "Perpendicular to the propagation direction",
+          "At a fixed 45° angle to the propagation direction",
+          "In transverse loops perpendicular to the wavevector"
         ],
         "explanation": "Compressions and rarefactions arise from back-and-forth motion along the propagation direction.",
         "skill": "core concept",
@@ -445,9 +445,9 @@
         "question": "How does a pulse reflect from an ideal fixed end?",
         "answer": "It is inverted",
         "distractors": [
-          "It keeps its orientation",
-          "It disappears without reflection",
-          "It doubles its speed"
+          "It reflects without inversion",
+          "It reflects with a phase change of π/2",
+          "It reflects with a phase change of 2π relative to the incident displacement"
         ],
         "explanation": "The fixed boundary requires zero displacement, producing a phase reversal.",
         "skill": "core concept",
@@ -458,9 +458,9 @@
         "question": "How does a displacement pulse reflect from an ideal free end?",
         "answer": "Without inversion",
         "distractors": [
-          "With inversion",
-          "With zero wavelength",
-          "As an electromagnetic wave"
+          "It reflects with an inverted displacement",
+          "It reflects with a phase change of π/2",
+          "It reflects with a smaller wavelength because the end is free"
         ],
         "explanation": "A free end can move, so the reflected displacement pulse retains its orientation.",
         "skill": "core concept",
@@ -810,9 +810,9 @@
         "question": "When is the ray approximation most appropriate?",
         "answer": "When wavelength is much smaller than relevant apertures",
         "distractors": [
-          "When wavelength exceeds every object size",
-          "Only for X-rays",
-          "Only inside glass"
+          "When the wavelength is comparable to the aperture and diffraction dominates",
+          "When the wavelength is much larger than the optical components",
+          "When interference between neighboring rays determines the observed pattern"
         ],
         "explanation": "Diffraction is relatively small when the wavelength is much smaller than the geometric dimensions.",
         "skill": "core concept",
@@ -876,8 +876,8 @@
         "answer": "Toward the normal",
         "distractors": [
           "Away from the normal",
-          "Always through 90°",
-          "Without any change in direction"
+          "It continues at the incident angle regardless of refractive index",
+          "Toward the interface until the refracted angle is 90°"
         ],
         "explanation": "Increasing n reduces sin θ according to Snell's law.",
         "skill": "core concept",
@@ -953,9 +953,9 @@
         "question": "What is dispersion?",
         "answer": "Refractive index depends on wavelength",
         "distractors": [
-          "Frequency changes at every boundary",
-          "Light loses all energy in glass",
-          "All colours always travel equally fast in matter"
+          "Refractive index is the same for every wavelength",
+          "Different colours acquire different frequencies when entering glass",
+          "The direction of refraction is independent of wavelength even when refractive index varies"
         ],
         "explanation": "Different wavelengths can refract through different angles, separating colours.",
         "skill": "core concept",
@@ -966,9 +966,9 @@
         "question": "What does Huygens's principle say?",
         "answer": "Each wavefront point acts as a source of secondary wavelets",
         "distractors": [
-          "Light always follows circular rays",
-          "Only particles can produce light",
-          "Wave speed is independent of medium"
+          "Each wavefront point sends out rays only along the original propagation direction",
+          "Only the original source contributes to the later wavefront",
+          "The later wavefront is found by adding intensities of independent rays without considering phase"
         ],
         "explanation": "The next wavefront is the envelope of secondary wavelets.",
         "skill": "core concept",
@@ -1057,9 +1057,9 @@
         "question": "With the real-is-positive distance convention, what is lateral magnification?",
         "answer": "M = −q/p",
         "distractors": [
-          "M = p/q",
-          "M = p + q",
-          "M = fq"
+          "q/p",
+          "−p/q",
+          "p/q"
         ],
         "explanation": "The distance ratio gives image scale; the minus sign indicates inversion for a real image.",
         "skill": "core concept",
@@ -1077,9 +1077,9 @@
         "question": "What does constructive interference require for two waves?",
         "answer": "A phase difference equal to an integer multiple of 2π",
         "distractors": [
-          "A phase difference of π only",
-          "Different frequencies in every case",
-          "Zero amplitude in both waves"
+          "The phase difference is an odd multiple of π",
+          "The phase difference is an odd multiple of π/2",
+          "The path difference is an odd multiple of half a wavelength"
         ],
         "explanation": "In-phase contributions reinforce each other.",
         "skill": "core concept",
@@ -1168,9 +1168,9 @@
         "question": "If wavelength increases with L and d fixed, what happens to fringe spacing?",
         "answer": "It increases",
         "distractors": [
-          "It decreases",
-          "It remains constant",
-          "Every fringe disappears"
+          "The fringe spacing decreases in inverse proportion to screen distance",
+          "The fringe spacing stays fixed because wavelength is unchanged",
+          "The fringe spacing increases in proportion to the square root of screen distance"
         ],
         "explanation": "Δy = λL/d grows linearly with wavelength.",
         "skill": "core concept",
@@ -1194,9 +1194,9 @@
         "question": "What is diffraction?",
         "answer": "Wave spreading around obstacles or through apertures",
         "distractors": [
-          "Only reflection from smooth surfaces",
-          "Only absorption of photons",
-          "Conversion of light into sound"
+          "A change in wave direction caused only by refraction into a second medium",
+          "A superposition pattern caused only by two separate coherent sources",
+          "A change in wave frequency as light passes an aperture"
         ],
         "explanation": "Different parts of a wavefront interfere and produce spreading and intensity patterns.",
         "skill": "core concept",
@@ -1259,9 +1259,9 @@
         "question": "What characterizes Fraunhofer diffraction?",
         "answer": "Far-field diffraction or equivalent lens arrangement",
         "distractors": [
-          "Only near-field curved wavefronts",
-          "No interference between slit regions",
-          "An aperture with zero width"
+          "Diffraction in the near field with appreciable wavefront curvature",
+          "Diffraction that requires the slit width to be much larger than the screen distance",
+          "A pattern determined by geometrical shadows with diffraction neglected"
         ],
         "explanation": "Plane-wave and far-field approximations simplify the path differences.",
         "skill": "core concept",
@@ -1526,9 +1526,9 @@
         "question": "What is birefringence?",
         "answer": "Polarization-dependent refractive indices in an anisotropic material",
         "distractors": [
-          "Identical speed for all polarizations in every crystal",
-          "Complete absorption of all light",
-          "Two different source frequencies"
+          "Two polarization components have the same refractive index but different frequencies",
+          "The two rays arise from different source wavelengths rather than polarization",
+          "Two polarization components have different absorption but identical propagation speed"
         ],
         "explanation": "In a birefringent medium, different polarization modes can propagate with different phase speeds.",
         "skill": "core concept",
@@ -1578,9 +1578,9 @@
         "question": "Why does the daytime sky appear blue?",
         "answer": "Shorter visible wavelengths are scattered more strongly",
         "distractors": [
-          "Air molecules emit only blue photons",
-          "Red light cannot enter the atmosphere",
-          "The atmosphere totally reflects blue light"
+          "Blue light is absorbed less strongly, with no role for scattering",
+          "Atmospheric molecules generate blue light by thermal emission",
+          "Blue light is produced by frequency conversion of red sunlight in air"
         ],
         "explanation": "Rayleigh scattering sends blue sunlight into many viewing directions more effectively than red.",
         "skill": "core concept",
@@ -1591,9 +1591,9 @@
         "question": "Why can the Sun appear red near sunset?",
         "answer": "The long atmospheric path scatters much of the blue out of the direct beam",
         "distractors": [
-          "Red light travels faster in vacuum",
-          "The Sun emits only red light at sunset",
-          "Blue photons turn into red photons in every collision"
+          "Red light is scattered out of the direct beam more strongly than blue",
+          "The Sun emits a lower characteristic frequency when it approaches the horizon",
+          "The atmosphere shifts each blue photon into a red photon"
         ],
         "explanation": "After a long path through air, direct sunlight is relatively depleted in shorter wavelengths.",
         "skill": "core concept",
@@ -1754,9 +1754,9 @@
         "question": "What is the work function W?",
         "answer": "Minimum energy needed to liberate an electron from the material",
         "distractors": [
-          "Maximum energy of every incident photon",
-          "The electric current through the metal",
-          "The speed of the emitted electron"
+          "The maximum kinetic energy of an emitted electron",
+          "The energy of a photon at any frequency above threshold",
+          "The energy gained by an electron crossing the stopping potential"
         ],
         "explanation": "An electron must overcome this energy requirement before emerging.",
         "skill": "core concept",
@@ -1806,9 +1806,9 @@
         "question": "At fixed frequency above threshold, increasing intensity mainly increases what?",
         "answer": "The emitted photoelectron rate",
         "distractors": [
-          "Maximum photoelectron kinetic energy",
-          "Threshold frequency",
-          "Planck's constant"
+          "The maximum kinetic energy of each emitted electron",
+          "The threshold frequency of the metal",
+          "The stopping potential required for the fastest electrons"
         ],
         "explanation": "More photons per unit time can release more electrons; individual photon energy stays fixed.",
         "skill": "core concept",
@@ -1995,9 +1995,9 @@
         "question": "What occurs when an atom absorbs a matching photon?",
         "answer": "An electron can move to a higher-energy state",
         "distractors": [
-          "The electron must move to a lower state",
-          "The nucleus always splits",
-          "The photon energy remains in a free photon unchanged"
+          "The electron moves to a lower allowed energy state",
+          "The photon can supply any energy while leaving the electron in an arbitrary bound state",
+          "The photon is absorbed even when its energy does not match an allowed transition"
         ],
         "explanation": "Absorption supplies an energy equal to the difference between allowed levels.",
         "skill": "core concept",
@@ -2223,9 +2223,9 @@
         "question": "What does the Schrödinger equation determine?",
         "answer": "Evolution of a quantum wavefunction",
         "distractors": [
-          "Only the classical path of a planet",
-          "Only radioactive half-lives",
-          "The speed of light in every medium"
+          "A unique classical trajectory for each individual electron",
+          "Only the stationary probability density, with no phase information",
+          "The probability of measurement outcomes without specifying the quantum state"
         ],
         "explanation": "It is the dynamical equation for the nonrelativistic quantum state.",
         "skill": "core concept",
@@ -2412,9 +2412,9 @@
         "question": "What did the Stern–Gerlach beam splitting demonstrate?",
         "answer": "Quantized angular-momentum projections",
         "distractors": [
-          "A continuous range of all projections only",
-          "The absence of electron magnetism",
-          "Classical trajectories for all electrons"
+          "A continuous distribution of angular-momentum projections",
+          "Different deflections caused only by different atomic masses",
+          "A classical magnetic moment that can have any projection on the field axis"
         ],
         "explanation": "The silver beam separated into discrete components instead of a continuous classical distribution.",
         "skill": "core concept",
@@ -2477,9 +2477,9 @@
         "question": "Which particles obey the Pauli exclusion principle?",
         "answer": "Identical fermions",
         "distractors": [
-          "All bosons only",
-          "Only photons",
-          "All classical waves"
+          "Identical bosons",
+          "All identical particles irrespective of spin",
+          "Distinguishable particles in any classical gas"
         ],
         "explanation": "Identical half-integer-spin particles cannot occupy the same complete single-particle state.",
         "skill": "core concept",
@@ -2516,9 +2516,9 @@
         "question": "What spin values characterize fermions?",
         "answer": "Half-integer values",
         "distractors": [
-          "Only zero",
-          "Only integer values",
-          "Only 2"
+          "Integer values including zero",
+          "Any continuous real value",
+          "Integer values excluding zero"
         ],
         "explanation": "Half-integer spin values include 1/2 and 3/2.",
         "skill": "core concept",
@@ -2529,9 +2529,9 @@
         "question": "What distinguishes bosons from fermions in state occupation?",
         "answer": "Many bosons may occupy the same complete state",
         "distractors": [
-          "Bosons always obey electron exclusion rules",
-          "Only one boson can occupy any energy level",
-          "Bosons have no quantum states"
+          "At most one boson can occupy a complete quantum state",
+          "Bosons must fill distinct spatial orbitals before pairing",
+          "Bosons follow the same complete-state occupation restriction as identical fermions"
         ],
         "explanation": "Integer-spin particles are not subject to the Pauli restriction.",
         "skill": "core concept",
@@ -2581,9 +2581,9 @@
         "question": "Which electrons most strongly determine ordinary chemical bonding?",
         "answer": "Valence electrons",
         "distractors": [
-          "Only nuclear electrons",
-          "Only neutrons",
-          "Only electrons in every completely closed inner shell"
+          "Electrons in completely filled inner shells",
+          "Core electrons closest to the nucleus",
+          "All atomic electrons contribute equally regardless of their energy and orbital"
         ],
         "explanation": "Outer electrons are the ones most available to interact with neighbouring atoms.",
         "skill": "core concept",
@@ -2607,9 +2607,9 @@
         "question": "Which additional motions contribute to molecular spectra?",
         "answer": "Vibrations and rotations",
         "distractors": [
-          "Only nuclear fission",
-          "Only translation of the laboratory",
-          "Only gravitational collapse"
+          "Only electronic transitions, with no nuclear motion",
+          "Only the center-of-mass translation of an isolated molecule",
+          "Only spin transitions of individual free electrons"
         ],
         "explanation": "Molecules have quantized internal vibrational and rotational degrees of freedom.",
         "skill": "core concept",
@@ -2862,8 +2862,8 @@
         "answer": "Kβ is higher",
         "distractors": [
           "Kα is higher",
-          "They must be identical",
-          "Both are zero"
+          "They are identical because both transitions end in the K shell",
+          "Their ordering reverses when tube current increases"
         ],
         "explanation": "The M-to-K transition releases more energy than the L-to-K transition.",
         "skill": "core concept",
@@ -2874,9 +2874,9 @@
         "question": "Why is there an excitation threshold for K-series characteristic emission?",
         "answer": "An incident electron must have enough energy to create a K-shell vacancy",
         "distractors": [
-          "Every photon must have less than zero energy",
-          "The target must first change atomic number",
-          "The tube current must be exactly zero"
+          "Any electron energy can create a K-shell vacancy if the current is high enough",
+          "The electron must only exceed the outer-shell binding energy",
+          "The threshold is set by tube current rather than electron kinetic energy"
         ],
         "explanation": "Inner-shell ionization requires overcoming the K-shell electron binding energy.",
         "skill": "core concept",
@@ -3265,9 +3265,9 @@
         "question": "What interaction mainly causes Rutherford alpha deflections?",
         "answer": "Electrostatic repulsion from the positive nucleus",
         "distractors": [
-          "Gravitational attraction from electrons",
-          "Magnetic attraction to neutrons only",
-          "Friction in empty space"
+          "Attraction of the alpha particle to atomic electrons",
+          "The short-range nuclear force acting throughout the atom",
+          "Repeated small collisions with electrons causing every large deflection"
         ],
         "explanation": "Both the alpha particle and target nucleus are positively charged.",
         "skill": "core concept",
@@ -3382,9 +3382,9 @@
         "question": "What does the radius law imply about average nuclear density?",
         "answer": "It is approximately independent of A",
         "distractors": [
-          "It is proportional to A³",
-          "It becomes zero for heavy nuclei",
-          "It equals ordinary gas density"
+          "It increases in direct proportion to A",
+          "It decreases in inverse proportion to A",
+          "It increases in proportion to A²"
         ],
         "explanation": "Mass and volume both grow approximately in proportion to A.",
         "skill": "core concept",
@@ -3421,9 +3421,9 @@
         "question": "What does the nuclear shell model emphasize?",
         "answer": "Discrete nucleon levels and shell closures",
         "distractors": [
-          "A continuous electron fluid only",
-          "The absence of quantum states",
-          "Only the crystal lattice"
+          "A uniform bulk fluid with no discrete single-particle levels",
+          "Only the average surface and volume energies of the nucleus",
+          "Electron shells around the nucleus rather than nucleon states"
         ],
         "explanation": "Nucleons occupy quantized levels; filled shells help explain enhanced stability.",
         "skill": "core concept",
@@ -3447,9 +3447,9 @@
         "question": "What does the liquid-drop model help describe?",
         "answer": "Bulk nuclear binding and fission tendencies",
         "distractors": [
-          "Only electron spin splitting",
-          "Only optical refraction",
-          "Only molecular rotations"
+          "Exact magic numbers from individual nucleon orbitals alone",
+          "The detailed electron energy levels of an isolated atom",
+          "Only the discrete spin projections of a single nucleon"
         ],
         "explanation": "Volume, surface, Coulomb and other terms capture average nuclear-binding trends.",
         "skill": "core concept",
@@ -3480,9 +3480,9 @@
         "question": "What is radioactivity?",
         "answer": "Spontaneous transformation of unstable nuclei with radiation emission",
         "distractors": [
-          "Chemical burning only",
-          "Electron reflection from mirrors",
-          "Any periodic vibration"
+          "A change in electron arrangement with no nuclear transformation",
+          "A nuclear transformation that always requires an incoming projectile",
+          "A periodic reversible change between the same two nuclear states"
         ],
         "explanation": "Unstable nuclear states can transform while emitting particles or photons.",
         "skill": "core concept",
@@ -3800,8 +3800,8 @@
         "answer": "They are smaller",
         "distractors": [
           "They are larger",
-          "They are always identical",
-          "They must all be zero"
+          "They are equal because total mass must be conserved separately from energy",
+          "Their sum depends only on the number of emitted neutrons"
         ],
         "explanation": "The rest-mass decrease supplies kinetic energy and radiation.",
         "skill": "core concept",
@@ -3864,9 +3864,9 @@
         "question": "What commonly initiates induced uranium-235 fission?",
         "answer": "Neutron absorption",
         "distractors": [
-          "A visible-light reflection",
-          "Cooling below absolute zero",
-          "Emission of a molecular vibration"
+          "Absorption of an electron by an outer atomic shell",
+          "Emission of a neutron before the nucleus absorbs any particle",
+          "Excitation of an atomic electron by a low-energy photon"
         ],
         "explanation": "Neutron capture can form excited uranium-236, which can split.",
         "skill": "core concept",
@@ -3877,9 +3877,9 @@
         "question": "What makes a fission chain reaction possible?",
         "answer": "Emitted neutrons can induce additional fissions",
         "distractors": [
-          "Every fragment is an electron",
-          "Photons always turn into uranium",
-          "The products all recombine immediately"
+          "The kinetic energy of fragments directly splits every nearby nucleus",
+          "Emitted electrons induce the next generation of fissions",
+          "All released neutrons must escape before the next fission can occur"
         ],
         "explanation": "Some fission neutrons trigger further events, continuing the sequence.",
         "skill": "core concept",
@@ -3903,9 +3903,9 @@
         "question": "What can allow spontaneous fission through an energy barrier?",
         "answer": "Quantum tunnelling",
         "distractors": [
-          "A violation of charge conservation",
-          "Classical motion requiring zero energy",
-          "Absorption of visible light in every case"
+          "Classical motion over a barrier even when the available energy is below its height",
+          "Removal of the Coulomb interaction between charged fragments",
+          "A change of nuclear charge with no accompanying nuclear rearrangement"
         ],
         "explanation": "Quantum barrier penetration permits decay even without classical over-barrier motion.",
         "skill": "core concept",
@@ -3929,9 +3929,9 @@
         "question": "What obstacle must positively charged nuclei overcome to fuse?",
         "answer": "Coulomb repulsion",
         "distractors": [
-          "Magnetic monopole attraction",
-          "Only air resistance",
-          "Pauli exclusion between photons"
+          "Attraction due to the short-range nuclear force at large separations",
+          "Electrostatic attraction between the two positive nuclei",
+          "A requirement that both nuclei lose all their electrons before any collision"
         ],
         "explanation": "Nuclei must approach closely enough for the short-range nuclear interaction to act.",
         "skill": "core concept",
@@ -3968,9 +3968,9 @@
         "question": "What are the main products of deuterium–tritium fusion?",
         "answer": "Helium-4 and a neutron",
         "distractors": [
-          "Two protons only",
-          "Carbon-12 and an electron",
-          "Uranium-235 and a photon"
+          "Helium-3 and two neutrons",
+          "Helium-4 and a proton",
+          "Tritium and two protons"
         ],
         "explanation": "The D–T reaction conserves five nucleons and charge, producing an alpha particle and neutron.",
         "skill": "core concept",

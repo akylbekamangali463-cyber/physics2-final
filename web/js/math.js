@@ -14,7 +14,7 @@ window.PhysicsMath=(()=>{
     pos++;const m=/^[A-Za-z]+/.exec(source.slice(pos));const command=m?m[0]:source[pos++]||'';if(m)pos+=command.length;
     if(command==='frac'){const n=argument(),d=argument();return '<mfrac><mrow>'+n+'</mrow><mrow>'+d+'</mrow></mfrac>'}
     if(command==='sqrt')return '<msqrt><mrow>'+argument()+'</mrow></msqrt>';
-    if(command==='mathrm'||command==='mathcal')return '<mstyle mathvariant="'+(command==='mathrm'?'normal':'script')+'"><mrow>'+argument()+'</mrow></mstyle>';
+    if(command==='mathrm'||command==='mathcal'){const variant=command==='mathrm'?'normal':'script';return '<mrow>'+argument().replace(/<mi>/g,'<mi mathvariant="'+variant+'">')+'</mrow>'}
     if(command==='left'||command==='right')return '';
     if(['quad',',',';',' '].includes(command))return '<mspace width="'+(command==='quad'?'1em':'0.2em')+'"/>';
     if(['cos','sin','tan','arctan','ln','max','min'].includes(command))return '<mi mathvariant="normal">'+command+'</mi>';
