@@ -1894,10 +1894,10 @@
       ],
       "prompt": "A series RLC circuit has R = 30 Ω, L = 0.20 H and C = 50 μF. A 50 Hz, 120 V RMS source drives it. Find XL, XC, Z, Irms, phase angle and average resistor power.",
       "choices": [
-        "XL and XC cancel at every frequency; φ = 0° exactly",
+        "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 156.494 Ω; Irms ≈ 0.7668 A; φ ≈ -1.585°; P ≈ 17.64 W",
         "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 30.011 Ω; Irms ≈ 3.9985 A; φ ≈ -1.585°; P ≈ 479.63 W",
-        "Z ≈ R + XL + XC; Irms ≈ 0.77 A",
-        "Irms ≈ 120√2/30 = 5.66 A RMS; P ≈ 960 W"
+        "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 30.011 Ω; Irms ≈ 5.6547 A; φ ≈ -1.585°; P ≈ 959.27 W",
+        "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 30.011 Ω; Irms ≈ 3.9985 A; φ ≈ 1.585°; P ≈ 479.63 W"
       ],
       "answer": 1,
       "steps": [
@@ -1931,9 +1931,9 @@
       ],
       "prompt": "A series RLC circuit has R = 30 Ω, L = 0.10 H and C = 100 μF. A 50 Hz, 120 V RMS source drives it. Find XL, XC, Z, Irms, phase angle and average resistor power.",
       "choices": [
-        "Z ≈ R + XL + XC; Irms ≈ 0.77 A",
-        "Irms ≈ 120√2/30 = 5.66 A RMS; P ≈ 960 W",
-        "XL and XC cancel at every frequency; φ = 0° exactly",
+        "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 93.247 Ω; Irms ≈ 1.2869 A; φ ≈ -0.793°; P ≈ 49.68 W",
+        "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 30.003 Ω; Irms ≈ 5.6563 A; φ ≈ -0.793°; P ≈ 959.82 W",
+        "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 30.003 Ω; Irms ≈ 3.9996 A; φ ≈ 0.793°; P ≈ 479.91 W",
         "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 30.003 Ω; Irms ≈ 3.9996 A; φ ≈ -0.793°; P ≈ 479.91 W"
       ],
       "answer": 3,
