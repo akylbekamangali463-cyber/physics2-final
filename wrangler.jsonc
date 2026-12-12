@@ -14,5 +14,9 @@
       "database_name": "physics2-final-db",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
 }

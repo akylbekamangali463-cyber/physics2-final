@@ -43,3 +43,7 @@ This repository contains **no production accounts, password hashes, sessions or 
 - https://developers.cloudflare.com/workers/configuration/secrets/
 - https://developers.cloudflare.com/d1/get-started/
 
+
+## Practice & Finals
+
+The `#materials` section includes 42-page practice solutions and 14-page annotated exam notes. The source documents are served from `public/materials/` using Workers Static Assets and can be read or downloaded without an account. The image-heavy exam PDF is optimized for web delivery; the source notes and solutions are reference documents, not automatically graded questions. Edit document titles and page indexes in `web/js/app.js`.

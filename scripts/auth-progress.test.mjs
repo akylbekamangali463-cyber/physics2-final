@@ -37,4 +37,12 @@ test('guest answers persist across reloads without progress API calls',async()=>
  assert.equal(runInContext('session.answers.length',second),1);
  runInContext('flushCloudProgress()',second);
  assert.equal(requests,0);
+ runInContext("location.hash='#materials';route()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/Worked solutions/);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/document\/solutions\/39/);
+ runInContext("location.hash='#document/final/14';route()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/final-notes.pdf#page=14/);
+ runInContext("location.hash='#document/final/999';route()",second);
+ assert.match(runInContext("document.getElementById('app').innerHTML",second),/final-notes.pdf#page=1/);
 });
+
