@@ -1,7 +1,7 @@
 window.PhysicsMath=(()=>{
  const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const symbols={omega:'ω',Omega:'Ω',pi:'π',phi:'φ',lambda:'λ',Delta:'Δ',mu:'μ',sigma:'σ',varepsilon:'ε',epsilon:'ε',hbar:'ℏ',ell:'ℓ',gamma:'γ',theta:'θ',nu:'ν',alpha:'α',beta:'β',tau:'τ',times:'×',cdot:'·',approx:'≈',Rightarrow:'⇒',rightarrow:'→',pm:'±',circ:'°',lvert:'|',rvert:'|',ldots:'…',AA:'Å'};
- const operators=new Set(['times','cdot','approx','Rightarrow','rightarrow','pm','lvert','rvert','circ']);
+ const symbols={geq:'≥',leq:'≤',omega:'ω',Omega:'Ω',pi:'π',phi:'φ',lambda:'λ',Delta:'Δ',mu:'μ',sigma:'σ',varepsilon:'ε',epsilon:'ε',hbar:'ℏ',ell:'ℓ',gamma:'γ',theta:'θ',nu:'ν',alpha:'α',beta:'β',tau:'τ',times:'×',cdot:'·',approx:'≈',Rightarrow:'⇒',rightarrow:'→',pm:'±',circ:'°',lvert:'|',rvert:'|',ldots:'…',AA:'Å'};
+ const operators=new Set(['geq','leq','times','cdot','approx','Rightarrow','rightarrow','pm','lvert','rvert','circ']);
  function math(source){
   if(typeof source!=='string'||source.length>6000)return '';
   let pos=0,depth=0;
@@ -42,4 +42,5 @@ window.PhysicsMath=(()=>{
  }
  return {math};
 })();
+
 

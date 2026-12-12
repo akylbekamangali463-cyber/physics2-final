@@ -1,0 +1,2601 @@
+{
+  "sources": [
+    {
+      "id": "ticket-1",
+      "title": "Endterm · Ticket 1"
+    },
+    {
+      "id": "ticket-2",
+      "title": "Endterm · Ticket 2"
+    },
+    {
+      "id": "ticket-3",
+      "title": "Endterm · Ticket 3"
+    },
+    {
+      "id": "ticket-4-photo",
+      "title": "Endterm · Ticket 4 (photo)"
+    },
+    {
+      "id": "extra-practice",
+      "title": "Additional practice sheet"
+    },
+    {
+      "id": "ticket-4-typed",
+      "title": "Endterm · Ticket 4 (typed variant)"
+    },
+    {
+      "id": "ticket-5",
+      "title": "Endterm · Ticket 5"
+    },
+    {
+      "id": "quiz-1",
+      "title": "Quiz 1 · Oscillations and circuits"
+    }
+  ],
+  "topics": {
+    "shm": {
+      "title": "Oscillations: read the equation before calculating",
+      "unit": 1,
+      "step": 0,
+      "formula": "ω = 2π/T = 2πf; v = −Aω sin(ωt + φ); |v| = ω√(A² − x²); E = ½mω²A²",
+      "paragraphs": [
+        "The amplitude is the coefficient of sine or cosine. The coefficient multiplying time is angular frequency in radians per second, not frequency in hertz. Initial phase tells you the starting point in the cycle. For a linear ideal oscillator the phase does not change the total energy.",
+        "Displacement, velocity and acceleration describe different things. To obtain speed at a specified position, use conservation of energy to eliminate time. A position alone generally allows two velocity signs. Convert centimetres or millimetres into metres before using the energy formula."
+      ],
+      "terms": [
+        {
+          "term": "Amplitude A",
+          "meaning": "Maximum displacement from equilibrium."
+        },
+        {
+          "term": "Angular frequency ω",
+          "meaning": "Rate of change of phase, in rad/s."
+        },
+        {
+          "term": "Phase φ",
+          "meaning": "Position within the oscillation cycle, measured in radians."
+        }
+      ]
+    },
+    "lc": {
+      "title": "LC circuits: energy exchange and resonance",
+      "unit": 3,
+      "step": 2,
+      "formula": "ω₀ = 1/√(LC); f₀ = ω₀/(2π); λvac = c/f₀; E = ½LImax² = ½CUmax²",
+      "paragraphs": [
+        "An ideal LC circuit repeatedly transfers energy between the capacitor electric field and the inductor magnetic field. At maximum capacitor charge the current is zero. A quarter-cycle later the capacitor is discharged and current magnitude is greatest.",
+        "For wavelength questions first determine the circuit frequency, then use the vacuum wave speed. This wavelength belongs to electromagnetic radiation at that frequency, not to an oscillation moving along the coil. A dielectric changes capacitance through C = ε₀εrS/d and therefore changes resonance."
+      ],
+      "terms": [
+        {
+          "term": "Inductance L",
+          "meaning": "Magnetic energy storage coefficient, in henry (H)."
+        },
+        {
+          "term": "Capacitance C",
+          "meaning": "Charge stored per volt, in farad (F)."
+        },
+        {
+          "term": "Resonance",
+          "meaning": "The natural frequency set by L and C in the ideal model."
+        }
+      ]
+    },
+    "ac": {
+      "title": "AC circuits: separate RMS, peak and phase",
+      "unit": 3,
+      "step": 1,
+      "formula": "XL = 2πfL; XC = 1/(2πfC); Z = √[R² + (XL − XC)²]; Irms = Vrms/Z; Imax = √2 Irms",
+      "paragraphs": [
+        "In a series circuit the current is common to R, L and C, while their voltage drops peak at different times. Subtract capacitive reactance from inductive reactance before combining it with resistance. Adding R, XL and XC as ordinary positive numbers gives the wrong impedance.",
+        "For sinusoidal current, RMS equals peak divided by √2. A resistor dissipates average power Irms²R = Imax²R/2. The phase convention used here is φ = phase of source voltage minus phase of current: a negative angle means current leads voltage."
+      ],
+      "terms": [
+        {
+          "term": "Reactance",
+          "meaning": "Frequency-dependent opposition associated with energy storage, in Ω."
+        },
+        {
+          "term": "Impedance Z",
+          "meaning": "Magnitude of total AC opposition, in Ω."
+        },
+        {
+          "term": "RMS",
+          "meaning": "The equivalent DC heating value for a resistor."
+        }
+      ]
+    },
+    "images": {
+      "title": "Mirrors and lenses: use one sign convention",
+      "unit": 4,
+      "step": 2,
+      "formula": "1/f = 1/do + 1/di; M = −di/do; Rmirror = 2f; optical power = 1/f (f in m)",
+      "paragraphs": [
+        "Use the real-is-positive convention: a real object has positive do, a real image positive di, a converging lens or concave mirror positive f, and a diverging lens negative f. Negative magnification means an inverted image. Magnification magnitude below one means a reduced image.",
+        "For a concave mirror, draw a ray parallel to the axis reflecting through the focus and another through the centre of curvature retracing its line. If reflected rays diverge, extend them behind the mirror to locate the virtual image. Object–image separation is a geometric distance, not automatically do + di."
+      ],
+      "terms": [
+        {
+          "term": "Real image",
+          "meaning": "Rays actually meet; a screen can intercept them."
+        },
+        {
+          "term": "Virtual image",
+          "meaning": "Only backward extensions meet."
+        },
+        {
+          "term": "Dioptre (D)",
+          "meaning": "Optical power unit m⁻¹."
+        }
+      ]
+    },
+    "rings": {
+      "title": "Newton’s rings: decide reflection or transmission first",
+      "unit": 5,
+      "step": 2,
+      "formula": "r² ≈ 2Rt; reflected dark: rₘ² = mλR/nfilm; transmitted bright: rₘ² = mλR/nfilm",
+      "paragraphs": [
+        "The thin gap between a curved lens and a plane plate gets thicker with radius. Light reflected at the two gap boundaries interferes. For the usual glass–air–glass arrangement, one reflection reverses phase, making the reflected centre dark and the transmitted centre bright.",
+        "The same order m occurs in the corresponding reflected dark and transmitted bright rings. The centre is m = 0. A ring numbered as the first bright ring away from the transmitted centre has m = 1. Convert diameter to radius before using a radius-squared equation."
+      ],
+      "terms": [
+        {
+          "term": "Order m",
+          "meaning": "An integer labeling the optical path condition."
+        },
+        {
+          "term": "Film index nfilm",
+          "meaning": "Refractive index inside the thin gap."
+        },
+        {
+          "term": "Curvature R",
+          "meaning": "Radius of curvature of the lens surface, not ring radius."
+        }
+      ]
+    },
+    "young": {
+      "title": "Young’s experiment: distinguish order and spacing",
+      "unit": 5,
+      "step": 1,
+      "formula": "Δy = λL/d; ym = mλL/d; λ = Δy d/L",
+      "paragraphs": [
+        "Two coherent slits create regularly spaced bright fringes in the small-angle approximation. The central bright fringe is m = 0. The first three bright fringes on one side are therefore at Δy, 2Δy and 3Δy, not at zero, Δy and 2Δy.",
+        "Fringe spacing grows with wavelength and screen distance, and shrinks when the slits are farther apart. Keep all lengths in a common unit system before substituting. The path difference for an in-phase bright fringe is an integer number of wavelengths."
+      ],
+      "terms": [
+        {
+          "term": "Slit separation d",
+          "meaning": "Distance between the two slit centres."
+        },
+        {
+          "term": "Fringe spacing Δy",
+          "meaning": "Distance between adjacent bright fringes."
+        },
+        {
+          "term": "Coherence",
+          "meaning": "A stable relative phase relationship."
+        }
+      ]
+    },
+    "rays": {
+      "title": "Refraction, reflection and Brewster’s angle",
+      "unit": 4,
+      "step": 0,
+      "formula": "n = c/v; n₁ sinθ₁ = n₂ sinθ₂; θreflection = θincidence; tanθB = n₂/n₁",
+      "paragraphs": [
+        "The normal is perpendicular to the interface. Measure incidence, reflection and refraction angles from this normal. At a stationary interface light frequency stays constant, while speed and wavelength can change.",
+        "Brewster’s angle concerns polarization of the reflected beam at an ideal dielectric interface. When the incident medium is air, its index is approximately one, giving n ≈ tanθB for the second medium. Do not confuse this with the critical-angle condition for total internal reflection."
+      ],
+      "terms": [
+        {
+          "term": "Refractive index n",
+          "meaning": "Ratio of vacuum light speed to phase speed in the medium."
+        },
+        {
+          "term": "Normal",
+          "meaning": "Line perpendicular to the surface."
+        },
+        {
+          "term": "Brewster angle",
+          "meaning": "Incidence angle for completely polarized reflected light in the ideal model."
+        }
+      ]
+    },
+    "photo": {
+      "title": "Photoelectric effect: one photon, one energy budget",
+      "unit": 7,
+      "step": 1,
+      "formula": "Eγ = hc/λ; W = hc/λthreshold; Kmax = Eγ − W; eVstop = Kmax",
+      "paragraphs": [
+        "A photon must provide the work function before an electron can emerge. Any remaining photon energy sets the largest possible electron kinetic energy. Threshold wavelength is the longest wavelength capable of single-photon emission.",
+        "When work function is given in eV, convert photon energy into eV as well. A kinetic energy of 1 eV corresponds to a stopping-potential magnitude of 1 V for an electron. To find maximum speed in the nonrelativistic regime, use vmax = √(2Kmax/me)."
+      ],
+      "terms": [
+        {
+          "term": "Work function W",
+          "meaning": "Minimum surface-removal energy."
+        },
+        {
+          "term": "Stopping potential",
+          "meaning": "Retarding voltage magnitude that stops the fastest electrons."
+        },
+        {
+          "term": "Electronvolt",
+          "meaning": "Energy 1.60 × 10⁻¹⁹ J for the constants used in these papers."
+        }
+      ]
+    },
+    "quantum": {
+      "title": "Matter waves, photons and uncertainty",
+      "unit": 9,
+      "step": 0,
+      "formula": "λmatter = h/p; E = hf; pγ = h/λ; ΔxΔpx ≥ ℏ/2; ℏ = h/(2π)",
+      "paragraphs": [
+        "The de Broglie relation connects a particle’s wavelength to its momentum. For a nonrelativistic particle p = mv. A photon has zero rest mass but nonzero energy and momentum; in vacuum E = pc = hc/λ.",
+        "Position–momentum uncertainty describes the spread of outcomes in a quantum state, not simply instrument error. Energy–time relations require specifying the physical time scale; they are not an ordinary pair of position-like operators. Some photos use approximate inequalities with different numerical factors, so identify the principle separately from memorising that prefactor."
+      ],
+      "terms": [
+        {
+          "term": "Momentum p",
+          "meaning": "For a nonrelativistic massive particle, mv."
+        },
+        {
+          "term": "ℏ",
+          "meaning": "Reduced Planck constant h/(2π)."
+        },
+        {
+          "term": "Uncertainty Δ",
+          "meaning": "Statistical spread of outcomes in a specified state."
+        }
+      ]
+    },
+    "nuclear": {
+      "title": "Nuclear particles, decay and quantum states",
+      "unit": 13,
+      "step": 0,
+      "formula": "A = Z + N; α = 2p + 2n; β⁻: n → p + e⁻ + electron antineutrino",
+      "paragraphs": [
+        "Protons and neutrons are nucleons. An alpha particle is a helium-4 nucleus: two protons and two neutrons, with no accompanying electrons required. In beta-minus decay a neutron changes into a proton while an electron and electron antineutrino are emitted.",
+        "A nuclear shell-model description assigns nucleons quantum states, not definite classical paths. Radioactivity is measured in becquerels: one decay per second. The curie is another activity unit, but it is not the SI unit."
+      ],
+      "terms": [
+        {
+          "term": "Nucleon",
+          "meaning": "Proton or neutron."
+        },
+        {
+          "term": "Becquerel (Bq)",
+          "meaning": "One decay per second."
+        },
+        {
+          "term": "Shell model",
+          "meaning": "Nucleons occupy quantized levels; closed shells can enhance stability."
+        }
+      ]
+    },
+    "magnetic": {
+      "title": "Magnetic moments and magnetic force",
+      "unit": 3,
+      "step": 0,
+      "formula": "U = −μB cosθ; Fwire = BIℓ sinθ; Einductor = ½LI²",
+      "paragraphs": [
+        "A magnetic dipole has lower potential energy when aligned with a uniform field and higher energy when opposed. Potential energy is a scalar, obtained from the negative dot product of magnetic moment and field.",
+        "The force on a straight current-carrying segment depends on its angle to the field. It is greatest at 90° and zero when parallel. Magnetic energy in an ideal inductor depends on both inductance and the square of current. These are different relationships even though all involve magnetic fields."
+      ],
+      "terms": [
+        {
+          "term": "Magnetic moment μ",
+          "meaning": "Vector describing a dipole’s magnetic orientation and strength."
+        },
+        {
+          "term": "Permeability μ₀",
+          "meaning": "Vacuum magnetic constant, about 4π × 10⁻⁷ H/m at introductory precision."
+        },
+        {
+          "term": "Permittivity ε₀",
+          "meaning": "Vacuum electric constant, about 8.85 × 10⁻¹² F/m; distinct from μ₀."
+        }
+      ]
+    },
+    "atomic": {
+      "title": "Quantum numbers and the exclusion principle",
+      "unit": 10,
+      "step": 0,
+      "formula": "Lorbital = |r × p|; circular classical orbit: L = mvr; subshell capacity = 2(2ℓ + 1)",
+      "paragraphs": [
+        "For a circular classical orbit, radius and momentum are perpendicular, giving angular-momentum magnitude mvr. Bohr’s hydrogen model adds L = nℏ. Modern orbital angular momentum instead has magnitude ℏ√[ℓ(ℓ + 1)], so identify which model is being asked about.",
+        "Electrons, protons and neutrons are fermions. Identical fermions cannot occupy the same complete single-particle state. For electrons in an atom this means no two can share all four quantum numbers. A spatial orbital can hold two electrons with opposite spin projections."
+      ],
+      "terms": [
+        {
+          "term": "Fermion",
+          "meaning": "A particle with half-integer spin."
+        },
+        {
+          "term": "Pauli exclusion",
+          "meaning": "Identical fermions cannot share one complete single-particle state."
+        },
+        {
+          "term": "Angular momentum",
+          "meaning": "Rotational momentum, with SI unit kg m²/s."
+        }
+      ]
+    },
+    "compton": {
+      "title": "Compton scattering: subtract the wavelengths",
+      "unit": 7,
+      "step": 2,
+      "formula": "Δλ = λ′ − λ = [h/(mec)](1 − cosθ); cosθ = 1 − Δλ/λC",
+      "paragraphs": [
+        "A photon scattering from a free electron initially at rest can transfer energy and momentum to that electron. Its outgoing wavelength is therefore at least as large as the incident wavelength in this model.",
+        "The electron Compton wavelength λC is about 0.002426 nm. Compute the shift first and keep it in the same units. A shift between zero and twice λC is physically possible; a cosine outside −1 to +1 indicates an inconsistent input or conversion error."
+      ],
+      "terms": [
+        {
+          "term": "λC",
+          "meaning": "Electron Compton wavelength h/(mec)."
+        },
+        {
+          "term": "Scattering angle θ",
+          "meaning": "Angle between incident and outgoing photon directions."
+        },
+        {
+          "term": "Recoil",
+          "meaning": "Motion of the electron receiving energy and momentum."
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "osc-velocity",
+      "title": "Velocity from displacement",
+      "topic": "shm",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "For x(t) = A cos(ωt), which expression gives velocity?",
+      "choices": [
+        "v(t) = A sin(ωt)",
+        "v(t) = −Aω sin(ωt)",
+        "v(t) = −Aω² sin(ωt)",
+        "v(t) = −Aω² cos(ωt)"
+      ],
+      "answer": 1,
+      "steps": [
+        "Differentiate x with respect to time.",
+        "The derivative of cosine is negative sine; differentiating ωt contributes ω.",
+        "Aω has units m/s; Aω² would have units of acceleration."
+      ],
+      "equations": [
+        "v=\\frac{dx}{dt}=-A\\omega\\sin(\\omega t)"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "v(t) = −Aω sin(ωt)"
+    },
+    {
+      "id": "unit-inductance",
+      "title": "SI unit of inductance",
+      "topic": "lc",
+      "sources": [
+        "ticket-1",
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of inductance?",
+      "choices": [
+        "Ohm (Ω)",
+        "Henry (H)",
+        "Watt (W)",
+        "Hertz (Hz)"
+      ],
+      "answer": 1,
+      "steps": [
+        "Inductance relates induced voltage to the time rate of change of current.",
+        "From V = L di/dt, one henry equals one volt second per ampere."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Henry (H)"
+    },
+    {
+      "id": "dark-rings",
+      "title": "Dark Newton-ring radius",
+      "topic": "rings",
+      "sources": [
+        "ticket-1",
+        "ticket-2"
+      ],
+      "prompt": "For reflected Newton’s rings in an air gap, with the central dark spot assigned m = 0, what is the radius of dark ring m?",
+      "choices": [
+        "rₘ = √(mλR)",
+        "rₘ = mλR",
+        "rₘ = √[(m + 1/2)λR]",
+        "rₘ = 2mλR"
+      ],
+      "answer": 0,
+      "steps": [
+        "The dark reflected condition in the usual glass–air–glass geometry is 2t = mλ.",
+        "The thin-gap geometry gives r² ≈ 2Rt.",
+        "Eliminating t gives r² = mλR; take the positive square root."
+      ],
+      "equations": [
+        "r_m^2=m\\lambda R",
+        "r_m=\\sqrt{m\\lambda R}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The centre is order zero. If a source numbers the centre as its first ring, relabel the order before substitution.",
+      "answerText": "rₘ = √(mλR)"
+    },
+    {
+      "id": "orbital-momentum",
+      "title": "Classical orbital angular momentum",
+      "topic": "atomic",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "For an electron moving in a circular classical orbit with speed v and radius r, what is the magnitude of its orbital angular momentum?",
+      "choices": [
+        "L = mvr",
+        "L = mv²",
+        "L = mv/r",
+        "L = vr"
+      ],
+      "answer": 0,
+      "steps": [
+        "Angular momentum is r × p.",
+        "A circular orbit has r perpendicular to p, so the magnitude is rp = mvr.",
+        "In Bohr’s model this is additionally restricted to nℏ."
+      ],
+      "equations": [
+        "L=mvr"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "L = mvr"
+    },
+    {
+      "id": "beta-minus",
+      "title": "Particles emitted in beta-minus decay",
+      "topic": "nuclear",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "Which pair is emitted in β⁻ decay?",
+      "choices": [
+        "A positron and an electron neutrino",
+        "A proton and a neutrino",
+        "Two neutrons",
+        "An electron and an electron antineutrino"
+      ],
+      "answer": 3,
+      "steps": [
+        "A neutron changes into a proton.",
+        "Charge conservation requires emission of a negative electron.",
+        "An electron antineutrino accompanies it, conserving lepton number and participating in the energy–momentum balance."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The source says “beta decay” without a sign; this item explicitly asks β⁻. β⁺ emits a positron and an electron neutrino.",
+      "answerText": "An electron and an electron antineutrino"
+    },
+    {
+      "id": "simple-pendulum",
+      "title": "Small-angle simple-pendulum period",
+      "topic": "shm",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "What is the small-oscillation period of an ideal simple pendulum of length ℓ?",
+      "choices": [
+        "T = 2π√(ℓ/g)",
+        "T = 2π√(g/ℓ)",
+        "T = 2π√(m/k)",
+        "T = 2πℓ/g"
+      ],
+      "answer": 0,
+      "steps": [
+        "For small angles, sinθ ≈ θ makes the restoring torque linear.",
+        "The equation of motion gives angular frequency √(g/ℓ).",
+        "Use T = 2π/ω. The bob’s mass cancels."
+      ],
+      "equations": [
+        "T=2\\pi\\sqrt{\\frac{\\ell}{g}}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The expression with m and k is for a spring oscillator, not a simple pendulum.",
+      "answerText": "T = 2π√(ℓ/g)"
+    },
+    {
+      "id": "unit-capacitance",
+      "title": "SI unit of capacitance",
+      "topic": "lc",
+      "sources": [
+        "ticket-2",
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of capacitance?",
+      "choices": [
+        "Farad (F)",
+        "Henry (H)",
+        "Watt (W)",
+        "Ohm (Ω)"
+      ],
+      "answer": 0,
+      "steps": [
+        "Capacitance is C = Q/V.",
+        "One farad is one coulomb per volt."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Farad (F)"
+    },
+    {
+      "id": "dipole-energy",
+      "title": "Magnetic dipole potential energy",
+      "topic": "magnetic",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "What is the potential energy of a magnetic moment μ in a uniform magnetic field B?",
+      "choices": [
+        "U = −μ · B = −μB cosθ",
+        "U = +μB cosθ",
+        "U = μB sinθ",
+        "U = μ/B"
+      ],
+      "answer": 0,
+      "steps": [
+        "A magnetic moment tends to align with the field.",
+        "The energy must be lowest for θ = 0 and highest for θ = π.",
+        "The negative dot product satisfies both conditions."
+      ],
+      "equations": [
+        "U=-\\mu B\\cos\\theta"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "U = −μ · B = −μB cosθ"
+    },
+    {
+      "id": "nuclear-states",
+      "title": "Nucleons in the shell model",
+      "topic": "nuclear",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "In the nuclear shell model, how is nucleon motion described?",
+      "choices": [
+        "By one imaginary geometric line",
+        "By quantized nuclear states and shells",
+        "By definite circular classical orbits",
+        "Only by straight-line trajectories"
+      ],
+      "answer": 1,
+      "steps": [
+        "A proton or neutron inside a nucleus is a quantum particle.",
+        "The shell model organizes its allowed states into energy levels and shells.",
+        "These states are not literal electron-like circular tracks."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The photograph’s “orbits and shells” wording is simplified; this version uses the quantum interpretation rather than asserting classical paths.",
+      "answerText": "By quantized nuclear states and shells"
+    },
+    {
+      "id": "angular-frequency",
+      "title": "Angular frequency from period",
+      "topic": "shm",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "How is angular frequency related to period T?",
+      "choices": [
+        "ω = 2πT",
+        "ω = 1/T",
+        "ω = 2π/T",
+        "ω = T/(2π)"
+      ],
+      "answer": 2,
+      "steps": [
+        "One complete cycle is 2π radians.",
+        "If that takes T seconds, the phase rate is 2π/T rad/s.",
+        "The expression 1/T is frequency in Hz, not angular frequency."
+      ],
+      "equations": [
+        "\\omega=\\frac{2\\pi}{T}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "ω = 2π/T"
+    },
+    {
+      "id": "reflection",
+      "title": "Law of reflection",
+      "topic": "rays",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "Which law states that the reflection angle equals the incidence angle?",
+      "choices": [
+        "Wien’s displacement law",
+        "The law of reflection",
+        "Snell’s law of refraction",
+        "Brewster’s law"
+      ],
+      "answer": 1,
+      "steps": [
+        "Draw the normal at the incidence point.",
+        "The incident and reflected rays make equal angles with that normal.",
+        "The rays and normal lie in the same plane."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "The law of reflection"
+    },
+    {
+      "id": "matter-wavelength",
+      "title": "de Broglie wavelength",
+      "topic": "quantum",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "What is the nonrelativistic de Broglie wavelength of a particle of mass m and speed v?",
+      "choices": [
+        "λ = mv/h",
+        "λ = hmv",
+        "λ = hc/(mv)",
+        "λ = h/(mv)"
+      ],
+      "answer": 3,
+      "steps": [
+        "Start with the general relation λ = h/p.",
+        "For a nonrelativistic massive particle, p = mv.",
+        "Wavelength has units of length, as h/(mv) does."
+      ],
+      "equations": [
+        "\\lambda=\\frac{h}{mv}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "λ = h/(mv)"
+    },
+    {
+      "id": "energy-time",
+      "title": "Energy–time uncertainty",
+      "topic": "quantum",
+      "sources": [
+        "ticket-3",
+        "ticket-4-typed"
+      ],
+      "prompt": "Which principle is associated with an uncertainty product involving energy and a characteristic time?",
+      "choices": [
+        "The law of reflection",
+        "The energy–time uncertainty relation",
+        "A position–time certainty principle",
+        "A deterministic energy–momentum equality"
+      ],
+      "answer": 1,
+      "steps": [
+        "Identify the quantities: ΔE is an energy spread and Δt is a physically specified time scale.",
+        "This is an energy–time relation, rather than the position–momentum relation.",
+        "A commonly used scale estimate is ΔEΔt ≳ ℏ/2; the precise interpretation depends on the time scale."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "Some photos print a different inequality and prefactor. This asks for the principle; time is not generally a position-like observable with an identical universal operator inequality.",
+      "answerText": "The energy–time uncertainty relation"
+    },
+    {
+      "id": "activity-unit",
+      "title": "SI unit of radioactivity",
+      "topic": "nuclear",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "What is the SI unit of activity of a radioactive sample?",
+      "choices": [
+        "Mole (mol)",
+        "Gray (Gy)",
+        "Becquerel (Bq)",
+        "Curie (Ci)"
+      ],
+      "answer": 2,
+      "steps": [
+        "Activity counts nuclear decays per second.",
+        "One becquerel equals one decay per second.",
+        "Curie is non-SI; gray measures absorbed energy per mass, not activity."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Becquerel (Bq)"
+    },
+    {
+      "id": "resistor-power-rms",
+      "title": "Average resistor power using RMS current",
+      "topic": "ac",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "A resistor R carries sinusoidal current with RMS value Irms. What is its average power?",
+      "choices": [
+        "Pavg = IrmsR",
+        "Pavg = Irms/R",
+        "Pavg = Irms²/R",
+        "Pavg = Irms²R"
+      ],
+      "answer": 3,
+      "steps": [
+        "Instantaneous resistor power is i²R.",
+        "Averaging gives the mean square of current times R.",
+        "The mean square of current is Irms² by definition."
+      ],
+      "equations": [
+        "P=I_{\\mathrm{rms}}^2R"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Pavg = Irms²R"
+    },
+    {
+      "id": "index-definition",
+      "title": "Absolute refractive index",
+      "topic": "rays",
+      "sources": [
+        "ticket-4-photo",
+        "ticket-4-typed"
+      ],
+      "prompt": "What is the absolute refractive index of a medium with light phase speed v?",
+      "choices": [
+        "n = 1/(cv)",
+        "n = c/v",
+        "n = v/c",
+        "n = cv"
+      ],
+      "answer": 1,
+      "steps": [
+        "The reference speed c is the vacuum speed of light.",
+        "Divide c by the phase speed in the medium.",
+        "This ratio is dimensionless."
+      ],
+      "equations": [
+        "n=\\frac{c}{v}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "n = c/v"
+    },
+    {
+      "id": "planck-energy",
+      "title": "Energy and associated frequency",
+      "topic": "quantum",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "Which relation connects quantum energy and its associated frequency f?",
+      "choices": [
+        "E = hf²",
+        "E = f/h",
+        "E = hf",
+        "E = h/f"
+      ],
+      "answer": 2,
+      "steps": [
+        "The Planck–de Broglie energy relation is E = hf.",
+        "Frequency is in hertz and h has units J s.",
+        "Their product therefore has units joule."
+      ],
+      "equations": [
+        "E=hf"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "Called the “second de Broglie equation” in the source. For massive matter waves, be clear whether the model uses total or kinetic energy.",
+      "answerText": "E = hf"
+    },
+    {
+      "id": "position-momentum",
+      "title": "Position–momentum uncertainty",
+      "topic": "quantum",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "What principle is associated with Δx Δpx ≥ ℏ/2?",
+      "choices": [
+        "The energy–time uncertainty relation",
+        "The position–time certainty principle",
+        "The energy–momentum certainty principle",
+        "The position–momentum uncertainty principle"
+      ],
+      "answer": 3,
+      "steps": [
+        "Δx and Δpx refer to spreads of position and the corresponding momentum component.",
+        "Their product has a lower quantum bound.",
+        "It is an intrinsic state property, not merely a limitation of measuring devices."
+      ],
+      "equations": [
+        "\\Delta x\\Delta p_x\\geq\\frac{\\hbar}{2}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The photographed inequality uses h/(2π). The standard position–momentum standard-deviation bound is ℏ/2 = h/(4π).",
+      "answerText": "The position–momentum uncertainty principle"
+    },
+    {
+      "id": "alpha-composition",
+      "title": "Composition of an alpha particle",
+      "topic": "nuclear",
+      "sources": [
+        "ticket-4-photo",
+        "ticket-4-typed"
+      ],
+      "prompt": "What particles form an alpha particle?",
+      "choices": [
+        "Two protons and two neutrons",
+        "Two electrons and two protons",
+        "Two neutrons and two electrons",
+        "Four neutrons"
+      ],
+      "answer": 0,
+      "steps": [
+        "An alpha particle is a helium-4 nucleus.",
+        "Helium has proton number two and mass number four.",
+        "It therefore has two protons and two neutrons, with charge +2e."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "None of the options in the older photographed ticket gives this composition. The checked choices here correct that error.",
+      "answerText": "Two protons and two neutrons"
+    },
+    {
+      "id": "frequency",
+      "title": "Frequency from angular frequency",
+      "topic": "shm",
+      "sources": [
+        "extra-practice",
+        "quiz-1"
+      ],
+      "prompt": "How is frequency f related to angular frequency ω?",
+      "choices": [
+        "f = 2πω",
+        "f = ω²/(2π)",
+        "f = ω/(2π)",
+        "f = 2π/ω"
+      ],
+      "answer": 2,
+      "steps": [
+        "A cycle contains 2π radians.",
+        "Divide the phase rate in rad/s by 2π to count cycles per second."
+      ],
+      "equations": [
+        "f=\\frac{\\omega}{2\\pi}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "f = ω/(2π)"
+    },
+    {
+      "id": "maximum-speed",
+      "title": "Maximum SHM speed",
+      "topic": "shm",
+      "sources": [
+        "extra-practice",
+        "quiz-1"
+      ],
+      "prompt": "Which expression gives the maximum speed of an ideal harmonic oscillator?",
+      "choices": [
+        "vmax = 2πfA",
+        "vmax = (2πf)²A",
+        "vmax = 2πfA²",
+        "vmax = A/(2πf)"
+      ],
+      "answer": 0,
+      "steps": [
+        "Differentiate the displacement to obtain v = −Aω sin(ωt + φ).",
+        "The maximum magnitude of sine is one.",
+        "Therefore vmax = Aω = 2πfA."
+      ],
+      "equations": [
+        "v_{\\max}=2\\pi fA"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "vmax = 2πfA"
+    },
+    {
+      "id": "unit-impedance",
+      "title": "SI unit of impedance",
+      "topic": "ac",
+      "sources": [
+        "extra-practice",
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of impedance?",
+      "choices": [
+        "Watt (W)",
+        "Ohm (Ω)",
+        "Hertz (Hz)",
+        "Henry (H)"
+      ],
+      "answer": 1,
+      "steps": [
+        "Impedance is the voltage-amplitude to current-amplitude ratio.",
+        "One volt per ampere equals one ohm."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Ohm (Ω)"
+    },
+    {
+      "id": "constructive-path",
+      "title": "Constructive-interference path condition",
+      "topic": "young",
+      "sources": [
+        "extra-practice"
+      ],
+      "prompt": "For two initially in-phase coherent waves with no extra phase reversal, what path difference gives constructive interference?",
+      "choices": [
+        "Δ = (m + 1/2)λ",
+        "Δ = λ/4 for every order",
+        "Δ = λ/(2m + 1) for every order",
+        "Δ = mλ, for integer m"
+      ],
+      "answer": 3,
+      "steps": [
+        "Constructive interference requires relative phase 2πm.",
+        "Path difference Δ contributes phase 2πΔ/λ.",
+        "Equating these gives Δ = mλ."
+      ],
+      "equations": [
+        "\\Delta=m\\lambda"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Δ = mλ, for integer m"
+    },
+    {
+      "id": "brewster",
+      "title": "Brewster’s law from air",
+      "topic": "rays",
+      "sources": [
+        "extra-practice"
+      ],
+      "prompt": "For light incident from air onto a dielectric of index n, what is Brewster’s law approximately?",
+      "choices": [
+        "n = tanθB",
+        "n = cosθB",
+        "n = sinθB",
+        "θB = arcsin n"
+      ],
+      "answer": 0,
+      "steps": [
+        "The general condition is tanθB = n₂/n₁.",
+        "For air n₁ ≈ 1 and the second medium has index n.",
+        "Therefore tanθB ≈ n."
+      ],
+      "equations": [
+        "\\tan\\theta_B=n"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "n = tanθB"
+    },
+    {
+      "id": "resistor-power-peak",
+      "title": "Average resistor power using peak current",
+      "topic": "ac",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "A resistor R carries sinusoidal current with peak value I₀. What is its average power?",
+      "choices": [
+        "Pavg = I₀²R",
+        "Pavg = I₀R/2",
+        "Pavg = I₀²/R",
+        "Pavg = I₀²R/2"
+      ],
+      "answer": 3,
+      "steps": [
+        "A sinusoid has Irms = I₀/√2.",
+        "Insert this into Pavg = Irms²R.",
+        "Squaring introduces the factor 1/2."
+      ],
+      "equations": [
+        "P=\\frac{I_0^2R}{2}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Pavg = I₀²R/2"
+    },
+    {
+      "id": "photon-momentum",
+      "title": "Photon momentum",
+      "topic": "quantum",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "What is the momentum magnitude of a vacuum photon with wavelength λ?",
+      "choices": [
+        "p = h/λ",
+        "p = hλ",
+        "p = λ/h",
+        "p = hc/λ"
+      ],
+      "answer": 0,
+      "steps": [
+        "For a photon, E = pc.",
+        "Combining E = hc/λ with p = E/c gives p = h/λ.",
+        "The expression hc/λ is energy, not momentum."
+      ],
+      "equations": [
+        "p=\\frac{h}{\\lambda}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "p = h/λ"
+    },
+    {
+      "id": "wire-force",
+      "title": "Turning a wire parallel to a magnetic field",
+      "topic": "magnetic",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "A straight current-carrying wire turns from perpendicular to parallel to a uniform magnetic field. How does force magnitude change?",
+      "choices": [
+        "It reverses but keeps the same magnitude",
+        "It decreases from BIℓ to zero",
+        "It increases from zero to BIℓ",
+        "It stays at BIℓ"
+      ],
+      "answer": 1,
+      "steps": [
+        "Use F = BIℓ sinθ, with θ between current direction and field.",
+        "Initially θ = 90°, so sinθ = 1.",
+        "Finally θ = 0°, so sinθ = 0."
+      ],
+      "equations": [
+        "F=BI\\ell\\sin\\theta"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "It decreases from BIℓ to zero"
+    },
+    {
+      "id": "capacitive-reactance",
+      "title": "Capacitive reactance",
+      "topic": "ac",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "What is the capacitive reactance at angular frequency ω?",
+      "choices": [
+        "XC = C/ω",
+        "XC = 1/(ωC)",
+        "XC = ωC",
+        "XC = ω/C"
+      ],
+      "answer": 1,
+      "steps": [
+        "Capacitor voltage changes as current adds or removes charge.",
+        "For a sinusoid, the amplitude ratio gives XC = 1/(ωC).",
+        "Higher frequency lowers capacitive reactance."
+      ],
+      "equations": [
+        "X_C=\\frac{1}{\\omega C}"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "XC = 1/(ωC)"
+    },
+    {
+      "id": "snell",
+      "title": "Snell’s law",
+      "topic": "rays",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "Which relation describes refraction at a stationary interface?",
+      "choices": [
+        "n₁ sinθ₁ = n₂ sinθ₂",
+        "n₁ cosθ₁ = n₂ sinθ₂",
+        "n₁ sinθ₂ = n₂ sinθ₁",
+        "n₁θ₁ = n₂θ₂ exactly for all angles"
+      ],
+      "answer": 0,
+      "steps": [
+        "Measure both angles from the interface normal.",
+        "Use the incident and transmitted refractive indices on their corresponding sides.",
+        "A higher-index transmitted medium has a smaller refracted angle for non-normal incidence."
+      ],
+      "equations": [
+        "n_1\\sin\\theta_1=n_2\\sin\\theta_2"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "n₁ sinθ₁ = n₂ sinθ₂"
+    },
+    {
+      "id": "fermions",
+      "title": "Examples of fermions",
+      "topic": "atomic",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "Which set consists entirely of fermions?",
+      "choices": [
+        "Electrons, photons and neutrons",
+        "Photons, protons and pions",
+        "Electrons, protons and neutrons",
+        "Photons, pions and gluons"
+      ],
+      "answer": 2,
+      "steps": [
+        "Fermions have half-integer spin.",
+        "Electrons, protons and neutrons all have spin 1/2.",
+        "Photons, pions and gluons are bosons, not fermions."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Electrons, protons and neutrons"
+    },
+    {
+      "id": "pauli",
+      "title": "No identical complete electron states",
+      "topic": "atomic",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "Which principle forbids two electrons in an atom from sharing all four quantum numbers?",
+      "choices": [
+        "The Pauli exclusion principle",
+        "Huygens’s principle",
+        "The correspondence principle",
+        "The superposition principle"
+      ],
+      "answer": 0,
+      "steps": [
+        "Electrons are identical fermions.",
+        "Exclusion forbids occupation of the same complete single-particle state.",
+        "Two electrons may share a spatial orbital only with different spin projections."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "The Pauli exclusion principle"
+    },
+    {
+      "id": "nucleons",
+      "title": "What are nucleons?",
+      "topic": "nuclear",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "Which particles are called nucleons?",
+      "choices": [
+        "Protons and neutrons",
+        "Electrons and neutrons",
+        "Electrons and protons",
+        "Pions and photons"
+      ],
+      "answer": 0,
+      "steps": [
+        "A nucleus is built from protons and neutrons.",
+        "Both species are called nucleons.",
+        "Atomic electrons belong to the electron cloud rather than the nucleus."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Protons and neutrons"
+    },
+    {
+      "id": "inductor-energy-scaling",
+      "title": "Inductor energy when inductance doubles",
+      "topic": "magnetic",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "At constant current, inductance doubles. How does the stored magnetic energy change?",
+      "choices": [
+        "It halves",
+        "It doubles",
+        "It increases fourfold",
+        "It stays unchanged"
+      ],
+      "answer": 1,
+      "steps": [
+        "Stored energy is E = ½LI².",
+        "The current is explicitly held fixed.",
+        "Doubling L therefore doubles E."
+      ],
+      "equations": [
+        "E=\\frac{1}{2}LI^2"
+      ],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "It doubles"
+    },
+    {
+      "id": "lc-range",
+      "title": "Tunable LC wavelength range",
+      "topic": "lc",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "An ideal LC circuit has L = 2 × 10⁻³ H and capacitance varying from 69 pF to 533 pF. Find the vacuum wavelength range at resonance.",
+      "choices": [
+        "Approximately 22.2–61.7 m",
+        "Approximately 2.22–6.17 m",
+        "Approximately 222–617 m",
+        "Approximately 700–1946 m"
+      ],
+      "answer": 3,
+      "steps": [
+        "Start with f₀ = 1/(2π√LC) and λ = c/f₀. Combining them gives λ = 2πc√LC.",
+        "Since λ grows with √C, use 69 pF for the minimum and 533 pF for the maximum.",
+        "Convert pF to F and substitute each endpoint separately.",
+        "For the printed inductance read as 2 × 10⁻³ H, obtain λmin ≈ 700 m and λmax ≈ 1946 m."
+      ],
+      "equations": [
+        "\\lambda=2\\pi c\\sqrt{LC}",
+        "\\lambda_{\\min}=2\\pi(3.00\\times10^8)\\sqrt{(2\\times10^{-3})(69\\times10^{-12})}\\approx700\\ \\mathrm{m}",
+        "\\lambda_{\\max}=2\\pi(3.00\\times10^8)\\sqrt{(2\\times10^{-3})(533\\times10^{-12})}\\approx1946\\ \\mathrm{m}"
+      ],
+      "kind": "problem",
+      "given": "L = 2 mH; Cmin = 69 × 10⁻¹² F; Cmax = 533 × 10⁻¹² F; c = 3.00 × 10⁸ m/s",
+      "find": "The shortest and longest vacuum wavelengths",
+      "check": "H·F has units s², so c√LC has units m. Larger capacitance produces a longer wavelength.",
+      "sourceNote": "The exponent in the photo appears to be −3. None of its listed ranges matches that reading. A 2 μH inductance would instead give about 22.1–61.5 m, close to its first choice. Confirm the intended exponent before using a source answer letter.",
+      "answerText": "Approximately 700–1946 m"
+    },
+    {
+      "id": "ring-coincidence",
+      "title": "Coinciding mercury-line rings",
+      "topic": "rings",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "In transmitted Newton’s rings, bright order m for λ₁ = 579.1 nm nearly coincides with order m + 1 for λ₂ = 577 nm. Which adjacent orders are nearest?",
+      "choices": [
+        "276 and 277",
+        "273 and 274",
+        "275 and 276",
+        "274 and 275"
+      ],
+      "answer": 2,
+      "steps": [
+        "Equal radii require mλ₁ = (m + 1)λ₂ because r² is proportional to order times wavelength.",
+        "Rearrange to m(λ₁ − λ₂) = λ₂.",
+        "m = 577/(579.1 − 577) = 274.762, so the nearest integer is 275.",
+        "The corresponding second order is 276; 275 × 579.1 = 159252.5 nm and 276 × 577 = 159252 nm."
+      ],
+      "equations": [
+        "m=\\frac{577}{579.1-577}\\approx274.762"
+      ],
+      "kind": "problem",
+      "given": "λ₁ = 579.1 nm; λ₂ = 577 nm; same gap and curvature",
+      "find": "The adjacent bright-ring orders",
+      "check": "These rounded wavelengths give near coincidence rather than exact equality.",
+      "sourceNote": "The source uses a “next bright ring” description. Orders here count the transmitted central bright spot as m = 0.",
+      "answerText": "275 and 276"
+    },
+    {
+      "id": "photo-275",
+      "title": "Threshold, electron energy and speed",
+      "topic": "photo",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "A metal has threshold wavelength 275 nm and is illuminated at 180 nm. Find its work function, maximum photoelectron kinetic energy and maximum speed.",
+      "choices": [
+        "W ≈ 7.22 × 10⁻¹⁹ J; Kmax ≈ 3.50 × 10⁻¹⁹ J; vmax ≈ 8.77 × 10⁵ m/s",
+        "W ≈ 3.81 × 10⁻¹⁹ J; Kmax ≈ 7.22 × 10⁻¹⁹ J; vmax ≈ 1.26 × 10⁶ m/s",
+        "W ≈ 7.22 × 10⁻¹⁹ J; Kmax = 0; vmax = 0",
+        "W ≈ 7.22 × 10⁻¹⁹ J; Kmax ≈ 3.81 × 10⁻¹⁹ J; vmax ≈ 9.15 × 10⁵ m/s"
+      ],
+      "answer": 3,
+      "steps": [
+        "At threshold the outgoing electron has no kinetic energy, so W = hc/λ₀.",
+        "The incident photon energy is hc/λ ≈ 1.1033 × 10⁻¹⁸ J.",
+        "Subtract the work function: Kmax ≈ (11.033 − 7.222) × 10⁻¹⁹ J = 3.812 × 10⁻¹⁹ J.",
+        "Use Kmax = ½mevmax² to obtain vmax ≈ 9.15 × 10⁵ m/s."
+      ],
+      "equations": [
+        "W=\\frac{(6.62\\times10^{-34})(3.00\\times10^8)}{275\\times10^{-9}}\\approx7.22\\times10^{-19}\\ \\mathrm{J}",
+        "K_{\\max}=hc\\left(\\frac{1}{180\\times10^{-9}}-\\frac{1}{275\\times10^{-9}}\\right)\\approx3.81\\times10^{-19}\\ \\mathrm{J}",
+        "v_{\\max}=\\sqrt{\\frac{2(3.81\\times10^{-19})}{9.10\\times10^{-31}}}\\approx9.15\\times10^5\\ \\mathrm{m/s}"
+      ],
+      "kind": "problem",
+      "given": "λ₀ = 275 nm; λ = 180 nm; h = 6.62 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m/s; me = 9.10 × 10⁻³¹ kg",
+      "find": "W, Kmax and vmax",
+      "check": "The illumination wavelength is shorter than threshold, so Kmax must be positive; the speed is far below c.",
+      "sourceNote": "The numerical triples printed in the photograph are inconsistent with 275 nm and 180 nm. The checked result follows the stated wavelengths rather than forcing a source choice.",
+      "answerText": "W ≈ 7.22 × 10⁻¹⁹ J; Kmax ≈ 3.81 × 10⁻¹⁹ J; vmax ≈ 9.15 × 10⁵ m/s"
+    },
+    {
+      "id": "mirror-60-30",
+      "title": "Real image at 30 cm",
+      "topic": "images",
+      "sources": [
+        "ticket-1"
+      ],
+      "prompt": "A concave mirror forms a real image 30 cm in front of it when the object is 60 cm in front. Find focal length, curvature radius, magnification and image type.",
+      "choices": [
+        "f = 40 cm; R = 80 cm; M = −2; real, enlarged",
+        "f = 15 cm; R = 30 cm; M = +2; virtual, enlarged",
+        "f = 20 cm; R = 40 cm; M = −0.50; real, inverted, reduced",
+        "f = 30 cm; R = 60 cm; M = +0.50; virtual, upright"
+      ],
+      "answer": 2,
+      "steps": [
+        "Both object and image are real and in front of the mirror, so both distances are positive.",
+        "1/f = 1/60 + 1/30 = 3/60 cm⁻¹, giving f = 20 cm.",
+        "R = 2f = 40 cm; M = −di/do = −30/60 = −0.50.",
+        "Negative M means inverted; |M| < 1 means reduced."
+      ],
+      "equations": [
+        "\\frac1f=\\frac1{60}+\\frac1{30}=\\frac1{20}",
+        "M=-\\frac{30}{60}=-0.50"
+      ],
+      "kind": "problem",
+      "given": "do = +60 cm; di = +30 cm",
+      "find": "f, R, M and image description",
+      "check": "A real object outside the centre of curvature gives a real, smaller image between the focus and centre of curvature.",
+      "sourceNote": "",
+      "answerText": "f = 20 cm; R = 40 cm; M = −0.50; real, inverted, reduced"
+    },
+    {
+      "id": "lc-L1000",
+      "title": "Inductance for 1000 Hz",
+      "topic": "lc",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "What inductance gives an ideal LC resonance frequency of 1000 Hz with capacitance 2.0 μF?",
+      "choices": [
+        "L ≈ 0.0253 H",
+        "L ≈ 0.0051 H",
+        "L ≈ 0.0506 H",
+        "L ≈ 0.0127 H"
+      ],
+      "answer": 3,
+      "steps": [
+        "Start with f = 1/(2π√LC).",
+        "Square and rearrange: L = 1/(4π²f²C).",
+        "Substitute SI values: L = 1/[4π²(1000)²(2.0 × 10⁻⁶)] ≈ 0.012665 H."
+      ],
+      "equations": [
+        "L=\\frac{1}{4\\pi^2f^2C}\\approx0.0127\\ \\mathrm{H}"
+      ],
+      "kind": "problem",
+      "given": "f = 1000 Hz; C = 2.0 × 10⁻⁶ F",
+      "find": "Inductance L",
+      "check": "The result is about 12.7 mH, not 12.7 μH.",
+      "sourceNote": "",
+      "answerText": "L ≈ 0.0127 H"
+    },
+    {
+      "id": "ring-wavelength",
+      "title": "Fourth dark-ring diameter",
+      "topic": "rings",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "The fourth reflected dark Newton ring has diameter 9.0 mm. The lens curvature radius is 8.6 m and the central dark spot is order zero. Find wavelength.",
+      "choices": [
+        "λ ≈ 735 nm",
+        "λ ≈ 810 nm",
+        "λ ≈ 589 nm (about 590 nm)",
+        "λ ≈ 650 nm"
+      ],
+      "answer": 2,
+      "steps": [
+        "Convert diameter into radius: r = D/2 = 4.5 mm.",
+        "Use r₄² = 4λR and rearrange λ = r₄²/(4R).",
+        "λ = (4.5 × 10⁻³)²/(4 × 8.6) = 5.887 × 10⁻⁷ m ≈ 589 nm."
+      ],
+      "equations": [
+        "\\lambda=\\frac{(4.5\\times10^{-3})^2}{4(8.6)}\\approx5.89\\times10^{-7}\\ \\mathrm{m}"
+      ],
+      "kind": "problem",
+      "given": "D₄ = 9.0 mm; r₄ = 4.5 × 10⁻³ m; m = 4; R = 8.6 m",
+      "find": "Wavelength λ",
+      "check": "Using the diameter in place of radius would make the answer four times too large.",
+      "sourceNote": "",
+      "answerText": "λ ≈ 589 nm (about 590 nm)"
+    },
+    {
+      "id": "potassium-stop",
+      "title": "Potassium stopping potential",
+      "topic": "photo",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "Potassium with work function 2.3 eV is illuminated at wavelength 3300 Å. Find the stopping-potential magnitude.",
+      "choices": [
+        "Vstop ≈ 0.45 V",
+        "Vstop ≈ 0.76 V",
+        "Vstop ≈ 2.15 V",
+        "Vstop ≈ 1.46 V"
+      ],
+      "answer": 3,
+      "steps": [
+        "Convert Å to metres: 3300 Å = 3.30 × 10⁻⁷ m.",
+        "Compute photon energy hc/λ ≈ 6.018 × 10⁻¹⁹ J = 3.761 eV.",
+        "Kmax = 3.761 − 2.3 = 1.461 eV.",
+        "For one electron, eVstop = Kmax, giving a potential magnitude of 1.46 V."
+      ],
+      "equations": [
+        "V_{\\mathrm{stop}}=\\frac{hc}{e\\lambda}-\\frac{W}{e}\\approx3.761-2.3=1.46\\ \\mathrm{V}"
+      ],
+      "kind": "problem",
+      "given": "λ = 3300 Å = 330 nm; W = 2.3 eV; h = 6.62 × 10⁻³⁴ J s; e = 1.60 × 10⁻¹⁹ C",
+      "find": "Stopping-potential magnitude",
+      "check": "Work function must be expressed in the same energy unit as photon energy.",
+      "sourceNote": "The stopping voltage here is its positive magnitude; the collector is biased to retard electrons.",
+      "answerText": "Vstop ≈ 1.46 V"
+    },
+    {
+      "id": "lens-minus15",
+      "title": "Diverging lens, 30 cm object",
+      "topic": "images",
+      "sources": [
+        "ticket-2"
+      ],
+      "prompt": "A diverging thin lens has focal length −15 cm. An object is 30 cm in front. Find image distance, magnification and type.",
+      "choices": [
+        "di = −10 cm; M = +0.33; virtual, upright, reduced",
+        "di = +10 cm; M = −0.33; real, inverted",
+        "di = −30 cm; M = +1; virtual, same size",
+        "di = +30 cm; M = −1; real, inverted"
+      ],
+      "answer": 0,
+      "steps": [
+        "1/di = 1/f − 1/do = −1/15 − 1/30 = −1/10 cm⁻¹.",
+        "Thus di = −10 cm and M = −(−10)/30 = +1/3.",
+        "Negative di identifies a virtual image; positive M identifies upright orientation."
+      ],
+      "equations": [
+        "\\frac1{d_i}=-\\frac1{15}-\\frac1{30}=-\\frac1{10}",
+        "M=-\\frac{-10}{30}=+\\frac13"
+      ],
+      "kind": "problem",
+      "given": "f = −15 cm; do = +30 cm",
+      "find": "di, M and image type",
+      "check": "A diverging lens with a real object gives a virtual, upright and reduced image in this ideal model.",
+      "sourceNote": "",
+      "answerText": "di = −10 cm; M = +0.33; virtual, upright, reduced"
+    },
+    {
+      "id": "shm-position-2",
+      "title": "Speed at a specified displacement",
+      "topic": "shm",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "An oscillator has T = 2 s, amplitude 50 mm and displacement 25 mm. Find the speed at this position.",
+      "choices": [
+        "v = 0",
+        "|v| ≈ 0.1360 m/s",
+        "|v| ≈ 0.2721 m/s",
+        "|v| ≈ 0.0680 m/s"
+      ],
+      "answer": 1,
+      "steps": [
+        "Write energy conservation: ½mv² + ½mω²x² = ½mω²A².",
+        "Cancel ½m and solve v² = ω²(A² − x²).",
+        "ω = 2π/2 rad/s. Substitute A and x in metres to get |v| ≈ 0.1360 m/s.",
+        "The two velocity signs correspond to passing the same location in opposite directions."
+      ],
+      "equations": [
+        "|v|=\\frac{2\\pi}{T}\\sqrt{A^2-x^2}",
+        "|v|=\\frac{2\\pi}{2}\\sqrt{0.05^2-0.025^2}\\approx0.1360\\ \\mathrm{m/s}"
+      ],
+      "kind": "problem",
+      "given": "T = 2 s; A = 0.05 m; x = 0.025 m",
+      "find": "Speed magnitude, and what can be said about its sign",
+      "check": "Speed is below vmax = Aω because the displacement is not zero.",
+      "sourceNote": "The source asks “velocity” but does not specify a passage direction clearly. If x = A cos(ωt) starts at +A, velocity at the first positive-x crossing is negative; its magnitude matches the positive source answer.",
+      "answerText": "|v| ≈ 0.1360 m/s"
+    },
+    {
+      "id": "shm-position-4",
+      "title": "Speed at a specified displacement",
+      "topic": "shm",
+      "sources": [
+        "extra-practice"
+      ],
+      "prompt": "An oscillator has T = 4 s, amplitude 40 mm and displacement 20 mm. Find the speed at this position.",
+      "choices": [
+        "|v| ≈ 0.1088 m/s",
+        "|v| ≈ 0.0272 m/s",
+        "v = 0",
+        "|v| ≈ 0.0544 m/s"
+      ],
+      "answer": 3,
+      "steps": [
+        "Write energy conservation: ½mv² + ½mω²x² = ½mω²A².",
+        "Cancel ½m and solve v² = ω²(A² − x²).",
+        "ω = 2π/4 rad/s. Substitute A and x in metres to get |v| ≈ 0.0544 m/s.",
+        "The two velocity signs correspond to passing the same location in opposite directions."
+      ],
+      "equations": [
+        "|v|=\\frac{2\\pi}{T}\\sqrt{A^2-x^2}",
+        "|v|=\\frac{2\\pi}{4}\\sqrt{0.04^2-0.02^2}\\approx0.0544\\ \\mathrm{m/s}"
+      ],
+      "kind": "problem",
+      "given": "T = 4 s; A = 0.04 m; x = 0.02 m",
+      "find": "Speed magnitude, and what can be said about its sign",
+      "check": "Speed is below vmax = Aω because the displacement is not zero.",
+      "sourceNote": "The source asks “velocity” but does not specify a passage direction clearly. If x = A cos(ωt) starts at +A, velocity at the first positive-x crossing is negative; its magnitude matches the positive source answer.",
+      "answerText": "|v| ≈ 0.0544 m/s"
+    },
+    {
+      "id": "mirror-R60",
+      "title": "Concave mirror with object inside the focus",
+      "topic": "images",
+      "sources": [
+        "ticket-3",
+        "extra-practice"
+      ],
+      "prompt": "A concave mirror has curvature radius 60 cm. An object is 20 cm in front. Find image distance, magnification, orientation and reality; describe the ray construction.",
+      "choices": [
+        "di = +60 cm; M = −3; real, inverted",
+        "di = −30 cm; M = +1.5; virtual, upright",
+        "di = +30 cm; M = −1.5; real, inverted",
+        "di = −60 cm; M = +3; virtual, upright, enlarged"
+      ],
+      "answer": 3,
+      "steps": [
+        "Compute f = R/2 = 30 cm. The object is closer than the focus.",
+        "1/di = 1/30 − 1/20 = −1/60 cm⁻¹, so di = −60 cm.",
+        "M = −(−60)/20 = +3: upright and three times as tall.",
+        "Draw a ray parallel to the axis that reflects through F, and a ray whose line passes through C that retraces its line. Extend the diverging reflected rays backward; they meet behind the mirror at the virtual image."
+      ],
+      "equations": [
+        "f=\\frac{60}{2}=30\\ \\mathrm{cm}",
+        "d_i=\\left(\\frac1{30}-\\frac1{20}\\right)^{-1}=-60\\ \\mathrm{cm}",
+        "M=-\\frac{-60}{20}=+3"
+      ],
+      "kind": "problem",
+      "given": "R = 60 cm; f = +30 cm; do = +20 cm",
+      "find": "Image geometry and two construction rays",
+      "check": "A concave mirror produces an enlarged virtual image when the real object lies inside the focal length.",
+      "sourceNote": "",
+      "answerText": "di = −60 cm; M = +3; virtual, upright, enlarged"
+    },
+    {
+      "id": "rings-liquid",
+      "title": "Liquid index from transmitted rings",
+      "topic": "rings",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "A liquid fills the Newton-ring gap. In transmitted light the third bright ring away from the central bright spot has radius 3.65 mm. Curvature radius is 10 m and vacuum wavelength 589 nm. Find the liquid index.",
+      "choices": [
+        "n ≈ 1.15",
+        "n ≈ 1.50",
+        "n ≈ 1.65",
+        "n ≈ 1.33"
+      ],
+      "answer": 3,
+      "steps": [
+        "For bright transmission, the usual film condition gives r² = mλvacR/n.",
+        "Solve n = mλvacR/r².",
+        "n = 3 × 589 × 10⁻⁹ × 10/(3.65 × 10⁻³)² = 1.326 ≈ 1.33."
+      ],
+      "equations": [
+        "n=\\frac{3(589\\times10^{-9})(10)}{(3.65\\times10^{-3})^2}\\approx1.33"
+      ],
+      "kind": "problem",
+      "given": "m = 3; r = 3.65 × 10⁻³ m; R = 10 m; λvac = 589 × 10⁻⁹ m",
+      "find": "Liquid refractive index",
+      "check": "Index is dimensionless; using a ring diameter instead of radius would alter the result by a factor of four.",
+      "sourceNote": "The central transmitted spot is bright and assigned order zero. “Third bright ring” is interpreted as the third ring away from that spot, matching the source options.",
+      "answerText": "n ≈ 1.33"
+    },
+    {
+      "id": "young-spacing-600",
+      "title": "Adjacent bright fringes at 600 nm",
+      "topic": "young",
+      "sources": [
+        "ticket-3"
+      ],
+      "prompt": "In Young’s experiment, d = 0.20 mm, L = 2.0 m and λ = 600 nm. Find adjacent bright-fringe spacing.",
+      "choices": [
+        "Δy = 6.0 mm",
+        "Δy = 2.0 mm",
+        "Δy = 4.0 mm",
+        "Δy = 8.0 mm"
+      ],
+      "answer": 0,
+      "steps": [
+        "Use Δy = λL/d.",
+        "Convert 0.20 mm to 2.0 × 10⁻⁴ m.",
+        "Δy = 600 × 10⁻⁹ × 2.0/(0.20 × 10⁻³) = 0.0060 m = 6.0 mm."
+      ],
+      "equations": [
+        "\\Delta y=\\frac{(600\\times10^{-9})(2.0)}{0.20\\times10^{-3}}=6.0\\times10^{-3}\\ \\mathrm{m}"
+      ],
+      "kind": "problem",
+      "given": "d = 2.0 × 10⁻⁴ m; L = 2.0 m; λ = 6.00 × 10⁻⁷ m",
+      "find": "Fringe spacing",
+      "check": "This is spacing between neighboring bright fringes, not the width of a single-slit envelope.",
+      "sourceNote": "",
+      "answerText": "Δy = 6.0 mm"
+    },
+    {
+      "id": "inductor-current",
+      "title": "Maximum current at a changed frequency",
+      "topic": "ac",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "An ideal inductor has reactance 54 Ω at 60 Hz. It is connected to a 50 Hz source of 100 V RMS. Find maximum current.",
+      "choices": [
+        "Imax ≈ 4.50 A",
+        "Imax ≈ 1.57 A",
+        "Imax ≈ 3.14 A",
+        "Imax ≈ 2.22 A"
+      ],
+      "answer": 2,
+      "steps": [
+        "Inductance stays fixed, so XL is proportional to frequency.",
+        "At 50 Hz, XL = 54 × 50/60 = 45 Ω.",
+        "Irms = 100/45 = 2.222 A.",
+        "Imax = √2 × 2.222 ≈ 3.14 A."
+      ],
+      "equations": [
+        "X_L=54\\frac{50}{60}=45\\ \\Omega",
+        "I_{\\max}=\\sqrt2\\frac{100}{45}\\approx3.14\\ \\mathrm{A}"
+      ],
+      "kind": "problem",
+      "given": "XL(60 Hz) = 54 Ω; fnew = 50 Hz; Vrms = 100 V",
+      "find": "Peak current at the new frequency",
+      "check": "The intermediate 2.22 A is RMS, not maximum; the old 54 Ω must not be used at 50 Hz.",
+      "sourceNote": "",
+      "answerText": "Imax ≈ 3.14 A"
+    },
+    {
+      "id": "mirror-double",
+      "title": "Twice-size mirror image and separation",
+      "topic": "images",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "A concave mirror forms an image twice the object’s height in magnitude. The object and image are 15 cm apart. Find focal length and optical power.",
+      "choices": [
+        "f = 15 cm; P = +6.67 D",
+        "f = 20 cm; P = +5 D",
+        "f = 5 cm; P = +20 D",
+        "f = 10 cm; P = +10 D"
+      ],
+      "answer": 3,
+      "steps": [
+        "For a real inverted image, di = 2do. Both are in front of the mirror, so separation is di − do = do = 15 cm.",
+        "Thus do = 15 cm and di = 30 cm; 1/f = 1/15 + 1/30 = 1/10 cm⁻¹.",
+        "f = 10 cm = 0.10 m, so optical power is +10 D.",
+        "If instead the twice-size image is virtual and upright, do = 5 cm and di = −10 cm; the same f = 10 cm follows."
+      ],
+      "equations": [
+        "\\frac1f=\\frac1{15}+\\frac1{30}=\\frac1{10}",
+        "P=\\frac{1}{0.10}=10\\ \\mathrm{D}"
+      ],
+      "kind": "problem",
+      "given": "|M| = 2; geometric object–image separation = 15 cm",
+      "find": "Focal length and reciprocal-focal-length optical power",
+      "check": "Use geometric separation, not an automatic sum of signed distances.",
+      "sourceNote": "Image orientation is not specified in the photo. Both consistent branches give the same requested focal length and power in this special case.",
+      "answerText": "f = 10 cm; P = +10 D"
+    },
+    {
+      "id": "nucleon-localization",
+      "title": "Nucleon confinement scale",
+      "topic": "quantum",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "A nucleon inside a nucleus has kinetic energy about 20 MeV. Use momentum and quantum uncertainty to estimate the nuclear length scale.",
+      "choices": [
+        "A length of order 10⁻¹⁵ m, comparable with nuclear dimensions",
+        "A length of order 10⁻¹⁰ m, much larger than a nucleus",
+        "A length of order 10⁻¹⁸ m, much smaller than a nucleus",
+        "A length of order 10⁻⁶ m, much larger than a nucleus"
+      ],
+      "answer": 0,
+      "steps": [
+        "Use p ≈ √(2mK) ≈ 1.03 × 10⁻¹⁹ kg m/s as a characteristic momentum scale.",
+        "A characteristic quantum localization length ℏ/p is about 1.0 × 10⁻¹⁵ m.",
+        "If that characteristic length is identified with a radius, a diameter estimate is about 2 × 10⁻¹⁵ m.",
+        "This is a femtometre scale, compatible in order of magnitude with nuclei. A precise diameter needs a specified state and confinement model."
+      ],
+      "equations": [
+        "p\\approx\\sqrt{2(1.67\\times10^{-27})(3.20\\times10^{-12})}\\approx1.03\\times10^{-19}\\ \\mathrm{kg\\,m/s}",
+        "\\frac{\\hbar}{p}\\approx1.0\\times10^{-15}\\ \\mathrm{m}"
+      ],
+      "kind": "problem",
+      "given": "K ≈ 20 MeV = 3.20 × 10⁻¹² J; m ≈ 1.67 × 10⁻²⁷ kg",
+      "find": "An order-of-magnitude confinement length, not an exact radius",
+      "check": "The uncertainty inequality gives a bound for specified spreads; replacing spread by characteristic momentum is a heuristic estimate.",
+      "sourceNote": "The photo’s approximately 2 fm diameter is an order-of-magnitude model estimate. Do not interpret it as an exact consequence of ΔxΔp ≥ ℏ/2.",
+      "answerText": "A length of order 10⁻¹⁵ m, comparable with nuclear dimensions"
+    },
+    {
+      "id": "young-find-wavelength",
+      "title": "Wavelength from measured fringes",
+      "topic": "young",
+      "sources": [
+        "ticket-4-photo"
+      ],
+      "prompt": "Young’s fringes are 4.0 mm apart, the slit separation is 0.25 mm and the screen is 2.0 m away. Find wavelength.",
+      "choices": [
+        "λ = 700 nm",
+        "λ = 500 nm",
+        "λ = 400 nm",
+        "λ = 600 nm"
+      ],
+      "answer": 1,
+      "steps": [
+        "Rearrange Δy = λL/d to λ = Δy d/L.",
+        "Substitute the three lengths in metres.",
+        "λ = (4.0 × 10⁻³)(2.5 × 10⁻⁴)/2.0 = 5.0 × 10⁻⁷ m = 500 nm."
+      ],
+      "equations": [
+        "\\lambda=\\frac{(4.0\\times10^{-3})(0.25\\times10^{-3})}{2.0}=500\\ \\mathrm{nm}"
+      ],
+      "kind": "problem",
+      "given": "Δy = 4.0 × 10⁻³ m; d = 2.5 × 10⁻⁴ m; L = 2.0 m",
+      "find": "Wavelength",
+      "check": "A visible wavelength around 500 nm is consistent with millimetre-scale fringes in this setup.",
+      "sourceNote": "",
+      "answerText": "λ = 500 nm"
+    },
+    {
+      "id": "young-spacing-500",
+      "title": "Fringe spacing at 500 nm",
+      "topic": "young",
+      "sources": [
+        "extra-practice"
+      ],
+      "prompt": "For slit separation 0.50 mm, screen distance 2.0 m and wavelength 500 nm, find bright-fringe spacing.",
+      "choices": [
+        "Δy = 1.0 mm",
+        "Δy = 5.0 mm",
+        "Δy = 2.0 mm",
+        "Δy = 0.5 mm"
+      ],
+      "answer": 2,
+      "steps": [
+        "Apply Δy = λL/d.",
+        "Δy = (500 × 10⁻⁹)(2.0)/(0.50 × 10⁻³) = 2.0 × 10⁻³ m.",
+        "Convert to millimetres: Δy = 2.0 mm."
+      ],
+      "equations": [
+        "\\Delta y=\\frac{(500\\times10^{-9})(2.0)}{0.50\\times10^{-3}}=2.0\\ \\mathrm{mm}"
+      ],
+      "kind": "problem",
+      "given": "λ = 500 × 10⁻⁹ m; d = 0.50 × 10⁻³ m; L = 2.0 m",
+      "find": "Adjacent bright-fringe spacing",
+      "check": "The first three positive-order bright fringes would be at 2, 4 and 6 mm.",
+      "sourceNote": "",
+      "answerText": "Δy = 2.0 mm"
+    },
+    {
+      "id": "rlc-020-50",
+      "title": "Complete series RLC calculation",
+      "topic": "ac",
+      "sources": [
+        "extra-practice"
+      ],
+      "prompt": "A series RLC circuit has R = 30 Ω, L = 0.20 H and C = 50 μF. A 50 Hz, 120 V RMS source drives it. Find XL, XC, Z, Irms, phase angle and average resistor power.",
+      "choices": [
+        "XL and XC cancel at every frequency; φ = 0° exactly",
+        "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 30.011 Ω; Irms ≈ 3.9985 A; φ ≈ -1.585°; P ≈ 479.63 W",
+        "Z ≈ R + XL + XC; Irms ≈ 0.77 A",
+        "Irms ≈ 120√2/30 = 5.66 A RMS; P ≈ 960 W"
+      ],
+      "answer": 1,
+      "steps": [
+        "ω = 2πf = 314.159 rad/s. Calculate XL = ωL = 62.8319 Ω.",
+        "XC = 1/(ωC) = 63.6620 Ω; net reactance is XL − XC = -0.8301 Ω.",
+        "Z = √[R² + (XL − XC)²] = 30.01148 Ω.",
+        "Irms = Vrms/Z = 3.99847 A.",
+        "φ = arctan[(XL − XC)/R] = -1.5850°. Negative φ means current leads source voltage in this convention.",
+        "Pavg = Irms²R = 479.6328 W."
+      ],
+      "equations": [
+        "X_L=(2\\pi\\times50)(0.2)\\approx62.832\\ \\Omega",
+        "X_C=\\frac{1}{(2\\pi\\times50)(50\\times10^{-6})}\\approx63.662\\ \\Omega",
+        "Z=\\sqrt{30^2+(62.8319-63.6620)^2}\\approx30.0115\\ \\Omega",
+        "I_{\\mathrm{rms}}=\\frac{120}{30.0115}\\approx3.9985\\ \\mathrm{A}",
+        "P=(3.99847)^2(30)\\approx479.63\\ \\mathrm{W}"
+      ],
+      "kind": "problem",
+      "given": "R = 30 Ω; L = 0.2 H; C = 50 × 10⁻⁶ F; f = 50 Hz; Vrms = 120 V",
+      "find": "All six circuit quantities",
+      "check": "The circuit is nearly resonant, so Z is slightly above 30 Ω and current slightly below 4 A. The reactances are close, not exactly equal.",
+      "sourceNote": "Phase is defined as source-voltage phase minus current phase. Some courses report the opposite sign when defining current relative to voltage.",
+      "answerText": "XL ≈ 62.83 Ω; XC ≈ 63.66 Ω; Z ≈ 30.011 Ω; Irms ≈ 3.9985 A; φ ≈ -1.585°; P ≈ 479.63 W"
+    },
+    {
+      "id": "rlc-010-100",
+      "title": "Complete series RLC calculation",
+      "topic": "ac",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "A series RLC circuit has R = 30 Ω, L = 0.10 H and C = 100 μF. A 50 Hz, 120 V RMS source drives it. Find XL, XC, Z, Irms, phase angle and average resistor power.",
+      "choices": [
+        "Z ≈ R + XL + XC; Irms ≈ 0.77 A",
+        "Irms ≈ 120√2/30 = 5.66 A RMS; P ≈ 960 W",
+        "XL and XC cancel at every frequency; φ = 0° exactly",
+        "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 30.003 Ω; Irms ≈ 3.9996 A; φ ≈ -0.793°; P ≈ 479.91 W"
+      ],
+      "answer": 3,
+      "steps": [
+        "ω = 2πf = 314.159 rad/s. Calculate XL = ωL = 31.4159 Ω.",
+        "XC = 1/(ωC) = 31.8310 Ω; net reactance is XL − XC = -0.4151 Ω.",
+        "Z = √[R² + (XL − XC)²] = 30.00287 Ω.",
+        "Irms = Vrms/Z = 3.99962 A.",
+        "φ = arctan[(XL − XC)/R] = -0.7927°. Negative φ means current leads source voltage in this convention.",
+        "Pavg = Irms²R = 479.9081 W."
+      ],
+      "equations": [
+        "X_L=(2\\pi\\times50)(0.1)\\approx31.416\\ \\Omega",
+        "X_C=\\frac{1}{(2\\pi\\times50)(100\\times10^{-6})}\\approx31.831\\ \\Omega",
+        "Z=\\sqrt{30^2+(31.4159-31.8310)^2}\\approx30.0029\\ \\Omega",
+        "I_{\\mathrm{rms}}=\\frac{120}{30.0029}\\approx3.9996\\ \\mathrm{A}",
+        "P=(3.99962)^2(30)\\approx479.91\\ \\mathrm{W}"
+      ],
+      "kind": "problem",
+      "given": "R = 30 Ω; L = 0.1 H; C = 100 × 10⁻⁶ F; f = 50 Hz; Vrms = 120 V",
+      "find": "All six circuit quantities",
+      "check": "The circuit is nearly resonant, so Z is slightly above 30 Ω and current slightly below 4 A. The reactances are close, not exactly equal.",
+      "sourceNote": "Phase is defined as source-voltage phase minus current phase. Some courses report the opposite sign when defining current relative to voltage.",
+      "answerText": "XL ≈ 31.42 Ω; XC ≈ 31.83 Ω; Z ≈ 30.003 Ω; Irms ≈ 3.9996 A; φ ≈ -0.793°; P ≈ 479.91 W"
+    },
+    {
+      "id": "mirror-triple",
+      "title": "Three-times image, 24 cm separation",
+      "topic": "images",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "A concave mirror makes a real inverted image three times the object height. Object and image are 24 cm apart. Find focal length and optical power.",
+      "choices": [
+        "f = 18 cm; P ≈ +5.56 D",
+        "f = 6 cm; P ≈ +16.7 D",
+        "f = 9.0 cm; P ≈ +11.1 D",
+        "f = 12 cm; P ≈ +8.33 D"
+      ],
+      "answer": 2,
+      "steps": [
+        "M = −di/do = −3 gives di = 3do.",
+        "The geometric separation is di − do = 2do = 24 cm, so do = 12 cm and di = 36 cm.",
+        "1/f = 1/12 + 1/36 = 1/9 cm⁻¹.",
+        "Use f = 0.09 m for optical power: P = 1/0.09 = 11.1 D."
+      ],
+      "equations": [
+        "d_o=\\frac{24}{3-1}=12\\ \\mathrm{cm}",
+        "f=\\left(\\frac1{12}+\\frac1{36}\\right)^{-1}=9\\ \\mathrm{cm}"
+      ],
+      "kind": "problem",
+      "given": "M = −3; |di − do| = 24 cm",
+      "find": "f and optical power",
+      "check": "The image is farther from the mirror than the object, with negative magnification.",
+      "sourceNote": "",
+      "answerText": "f = 9.0 cm; P ≈ +11.1 D"
+    },
+    {
+      "id": "lc-time",
+      "title": "Time dependence of LC voltage and current",
+      "topic": "lc",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "An ideal LC circuit has C = 0.040 μF and L = 1.0 H. Initially q = 4.0 μC and i = 0. With i = dq/dt, find capacitor voltage U(t) in V and current i(t) in mA.",
+      "choices": [
+        "U(t) = 100 cos(5000t); i(t) = +20 sin(5000t)",
+        "U(t) = 50 cos(5000t); i(t) = −10 sin(5000t)",
+        "U(t) = 100 cos(2500t); i(t) = −20 sin(2500t)",
+        "U(t) = 100 cos(5000t); i(t) = −20 sin(5000t)"
+      ],
+      "answer": 3,
+      "steps": [
+        "ω = 1/√LC = 1/√(4 × 10⁻⁸) = 5000 rad/s.",
+        "The charge is initially at its positive maximum, so q(t) = Q cos(ωt).",
+        "U = q/C, giving voltage amplitude Q/C = 100 V.",
+        "Differentiate q: i = −Qω sin(ωt) = −0.020 sin(5000t) A = −20 sin(5000t) mA."
+      ],
+      "equations": [
+        "\\omega=\\frac1{\\sqrt{(1)(4.0\\times10^{-8})}}=5000\\ \\mathrm{rad/s}",
+        "U=100\\cos(5000t)\\ \\mathrm{V}",
+        "i=-20\\sin(5000t)\\ \\mathrm{mA}"
+      ],
+      "kind": "problem",
+      "given": "C = 4.0 × 10⁻⁸ F; L = 1 H; Q = 4.0 × 10⁻⁶ C; i = dq/dt",
+      "find": "U(t) and i(t), with signs consistent with the defined current",
+      "check": "At t = 0, voltage is +100 V and current is zero; immediately afterwards charge decreases, so the defined current is negative.",
+      "sourceNote": "",
+      "answerText": "U(t) = 100 cos(5000t); i(t) = −20 sin(5000t)"
+    },
+    {
+      "id": "young-first-three",
+      "title": "First three positive bright-fringe positions",
+      "topic": "young",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "In Young’s experiment λ = 500 nm, d = 0.50 mm and L = 2 m. Give the first three bright-fringe positions on one side, excluding the centre.",
+      "choices": [
+        "4 mm, 8 mm and 12 mm",
+        "1 mm, 2 mm and 3 mm",
+        "2 mm, 6 mm and 10 mm",
+        "2 mm, 4 mm and 6 mm"
+      ],
+      "answer": 3,
+      "steps": [
+        "First find spacing: Δy = λL/d = 2.0 mm.",
+        "The centre is m = 0 and is excluded.",
+        "Use ym = mΔy for m = 1, 2, 3, giving 2, 4 and 6 mm."
+      ],
+      "equations": [
+        "y_m=m\\frac{\\lambda L}{d}=m(2.0\\ \\mathrm{mm})"
+      ],
+      "kind": "problem",
+      "given": "λ = 5.0 × 10⁻⁷ m; d = 5.0 × 10⁻⁴ m; L = 2.0 m",
+      "find": "y₁, y₂, y₃",
+      "check": "Bright-fringe positions are integer multiples of the spacing; dark positions have half-integer offsets.",
+      "sourceNote": "",
+      "answerText": "2 mm, 4 mm and 6 mm"
+    },
+    {
+      "id": "photon-0020",
+      "title": "Energy and momentum at 0.020 Å",
+      "topic": "quantum",
+      "sources": [
+        "ticket-4-typed"
+      ],
+      "prompt": "A photon has wavelength 0.020 Å. Find its energy and momentum.",
+      "choices": [
+        "E ≈ 9.93 × 10⁻¹⁴ J; p ≈ 3.31 × 10⁻²² kg m/s",
+        "E ≈ 9.93 × 10⁻¹⁶ J; p ≈ 3.31 × 10⁻²⁴ kg m/s",
+        "E ≈ 4.97 × 10⁻¹⁴ J; p ≈ 1.66 × 10⁻²² kg m/s",
+        "E ≈ 1.99 × 10⁻¹³ J; p ≈ 6.62 × 10⁻²² kg m/s"
+      ],
+      "answer": 0,
+      "steps": [
+        "Convert angstroms before substituting.",
+        "E = hc/λ = (6.62 × 10⁻³⁴)(3.00 × 10⁸)/(2.0 × 10⁻¹²) = 9.93 × 10⁻¹⁴ J.",
+        "p = h/λ = 3.31 × 10⁻²² kg m/s."
+      ],
+      "equations": [
+        "E=\\frac{hc}{\\lambda}=9.93\\times10^{-14}\\ \\mathrm{J}",
+        "p=\\frac{h}{\\lambda}=3.31\\times10^{-22}\\ \\mathrm{kg\\,m/s}"
+      ],
+      "kind": "problem",
+      "given": "λ = 0.020 × 10⁻¹⁰ m = 2.0 × 10⁻¹² m; h = 6.62 × 10⁻³⁴ J s",
+      "find": "E and p",
+      "check": "E/p must equal c for a vacuum photon.",
+      "sourceNote": "",
+      "answerText": "E ≈ 9.93 × 10⁻¹⁴ J; p ≈ 3.31 × 10⁻²² kg m/s"
+    },
+    {
+      "id": "shm-energy-20g",
+      "title": "Energy and period from an SHM equation",
+      "topic": "shm",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "A 20 g particle obeys x(t) = 3 sin(2πt) cm, with t in seconds. Find total mechanical energy and period.",
+      "choices": [
+        "E ≈ 355 μJ; T = 1.0 s",
+        "E ≈ 178 μJ; T = 1.0 s",
+        "E ≈ 710 μJ; T = 0.5 s",
+        "E ≈ 355 μJ; T = 2.0 s"
+      ],
+      "answer": 0,
+      "steps": [
+        "Read amplitude and angular frequency directly, then convert g to kg and cm to m.",
+        "T = 2π/ω = 1 s.",
+        "E = ½mω²A² = ½(0.020)(2π)²(0.030)² = 3.553 × 10⁻⁴ J.",
+        "Since 1 μJ = 10⁻⁶ J, E ≈ 355 μJ."
+      ],
+      "equations": [
+        "T=\\frac{2\\pi}{2\\pi}=1\\ \\mathrm{s}",
+        "E=\\frac12(0.020)(2\\pi)^2(0.030)^2\\approx355\\ \\mu\\mathrm{J}"
+      ],
+      "kind": "problem",
+      "given": "m = 0.020 kg; A = 0.030 m; ω = 2π rad/s",
+      "find": "E and T",
+      "check": "Leaving the amplitude as 3 instead of 0.03 m would multiply the energy by 10000.",
+      "sourceNote": "",
+      "answerText": "E ≈ 355 μJ; T = 1.0 s"
+    },
+    {
+      "id": "lc-dielectric",
+      "title": "Relative permittivity from resonance",
+      "topic": "lc",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "An ideal LC circuit has L = 40 μH. Its parallel-plate capacitor has area 100 cm² and separation 0.10 mm. The vacuum resonance wavelength is 600 m. Find the dielectric relative permittivity.",
+      "choices": [
+        "εr ≈ 1.96",
+        "εr ≈ 3.72",
+        "εr ≈ 1.43",
+        "εr ≈ 2.86"
+      ],
+      "answer": 3,
+      "steps": [
+        "Convert wavelength to frequency: f = c/λvac = 5.00 × 10⁵ Hz.",
+        "From resonance, C = 1/[(2πf)²L] ≈ 2.533 × 10⁻⁹ F.",
+        "The vacuum plate capacitance is C₀ = ε₀S/d = 8.85 × 10⁻¹⁰ F.",
+        "εr = C/C₀ ≈ 2.86."
+      ],
+      "equations": [
+        "f=\\frac{3.00\\times10^8}{600}=5.00\\times10^5\\ \\mathrm{Hz}",
+        "C=\\frac{1}{(2\\pi\\times5.00\\times10^5)^2(40\\times10^{-6})}\\approx2.533\\times10^{-9}\\ \\mathrm{F}",
+        "\\varepsilon_r=\\frac{Cd}{\\varepsilon_0S}\\approx2.86"
+      ],
+      "kind": "problem",
+      "given": "L = 40 × 10⁻⁶ H; S = 0.0100 m²; d = 1.0 × 10⁻⁴ m; λvac = 600 m; ε₀ = 8.85 × 10⁻¹² F/m",
+      "find": "Relative permittivity",
+      "check": "Area conversion is squared: 100 cm² = 0.0100 m². The answer is dimensionless.",
+      "sourceNote": "",
+      "answerText": "εr ≈ 2.86"
+    },
+    {
+      "id": "young-filter",
+      "title": "Changing the colour filter",
+      "topic": "young",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "A 450 nm filter in Young’s experiment is replaced by a 630 nm filter. By what factor does fringe spacing increase, with the apparatus unchanged?",
+      "choices": [
+        "1.20",
+        "1.40",
+        "0.714",
+        "1.96"
+      ],
+      "answer": 1,
+      "steps": [
+        "Fringe spacing is directly proportional to wavelength at fixed geometry.",
+        "Therefore Δy₂/Δy₁ = λ₂/λ₁ = 630/450 = 1.40.",
+        "This means a 40% increase, not an increase of 140%."
+      ],
+      "equations": [
+        "\\frac{\\Delta y_2}{\\Delta y_1}=\\frac{630}{450}=1.40"
+      ],
+      "kind": "problem",
+      "given": "λ₁ = 450 nm; λ₂ = 630 nm; same L and d",
+      "find": "Δy₂/Δy₁",
+      "check": "Do not square the wavelength ratio; spacing scales linearly.",
+      "sourceNote": "",
+      "answerText": "1.40"
+    },
+    {
+      "id": "compton-cosine",
+      "title": "Compton angle cosine",
+      "topic": "compton",
+      "sources": [
+        "ticket-5"
+      ],
+      "prompt": "An X-ray photon scatters from an electron initially at rest. Wavelength changes from 0.080 nm to 0.083 nm. Find cosθ.",
+      "choices": [
+        "cosθ ≈ +0.237",
+        "cosθ ≈ +0.763",
+        "cosθ ≈ −0.763",
+        "cosθ ≈ −0.237"
+      ],
+      "answer": 3,
+      "steps": [
+        "Compute Δλ = 0.003 nm.",
+        "Rearrange the Compton formula: cosθ = 1 − Δλ/λC.",
+        "cosθ = 1 − 0.003/0.002426 ≈ −0.237.",
+        "The negative cosine means a scattering angle greater than 90°, about 104°."
+      ],
+      "equations": [
+        "\\cos\\theta=1-\\frac{0.003}{0.002426}\\approx-0.237"
+      ],
+      "kind": "problem",
+      "given": "λ = 0.080 nm; λ′ = 0.083 nm; λC ≈ 0.002426 nm",
+      "find": "cosθ",
+      "check": "The shift is below 2λC ≈ 0.004852 nm, so it is allowed.",
+      "sourceNote": "Using the older rounded constants printed on the paper gives about −0.238, consistent with its −0.237 choice.",
+      "answerText": "cosθ ≈ −0.237"
+    },
+    {
+      "id": "unit-current",
+      "title": "Electric current unit",
+      "topic": "ac",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of electric current?",
+      "choices": [
+        "Watt (W)",
+        "Ampere (A)",
+        "Coulomb (C)",
+        "Volt (V)"
+      ],
+      "answer": 1,
+      "steps": [
+        "Current is charge flow per time: 1 A = 1 C/s."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Ampere (A)"
+    },
+    {
+      "id": "unit-frequency",
+      "title": "Frequency unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of frequency?",
+      "choices": [
+        "Hertz (Hz)",
+        "Radian (rad)",
+        "Second (s)",
+        "Radian per second (rad/s)"
+      ],
+      "answer": 0,
+      "steps": [
+        "Hertz means cycles per second; angular frequency uses rad/s."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Hertz (Hz)"
+    },
+    {
+      "id": "unit-period",
+      "title": "Period unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of period?",
+      "choices": [
+        "Hertz (Hz)",
+        "Radian (rad)",
+        "Metre (m)",
+        "Second (s)"
+      ],
+      "answer": 3,
+      "steps": [
+        "A period is an elapsed time for one cycle."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Second (s)"
+    },
+    {
+      "id": "unit-energy",
+      "title": "Energy unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of energy?",
+      "choices": [
+        "Volt (V)",
+        "Ampere (A)",
+        "Joule (J)",
+        "Watt (W)"
+      ],
+      "answer": 2,
+      "steps": [
+        "Energy and power differ: one watt is one joule per second."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Joule (J)"
+    },
+    {
+      "id": "unit-charge",
+      "title": "Electric charge unit",
+      "topic": "lc",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of electric charge?",
+      "choices": [
+        "Coulomb (C)",
+        "Ampere (A)",
+        "Farad (F)",
+        "Henry (H)"
+      ],
+      "answer": 0,
+      "steps": [
+        "Charge equals the time integral of current; 1 C = 1 A s."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Coulomb (C)"
+    },
+    {
+      "id": "unit-voltage",
+      "title": "Voltage unit",
+      "topic": "ac",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of voltage?",
+      "choices": [
+        "Watt (W)",
+        "Coulomb (C)",
+        "Volt (V)",
+        "Joule (J)"
+      ],
+      "answer": 2,
+      "steps": [
+        "Potential difference is energy per charge; 1 V = 1 J/C."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Volt (V)"
+    },
+    {
+      "id": "unit-resistance",
+      "title": "Resistance unit",
+      "topic": "ac",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of resistance?",
+      "choices": [
+        "Henry (H)",
+        "Farad (F)",
+        "Watt (W)",
+        "Ohm (Ω)"
+      ],
+      "answer": 3,
+      "steps": [
+        "Resistance is voltage divided by current; 1 Ω = 1 V/A."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The source matching table lists both Ω and the word Ohm for resistance and impedance. They are the same unit; no false distinction is used here.",
+      "answerText": "Ohm (Ω)"
+    },
+    {
+      "id": "unit-angular",
+      "title": "Angular frequency unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of angular frequency?",
+      "choices": [
+        "Hertz only, with the same numerical value",
+        "Radian (rad)",
+        "Second (s)",
+        "Radian per second (rad/s)"
+      ],
+      "answer": 3,
+      "steps": [
+        "Angular frequency measures phase rate, not cycle count; ω = 2πf."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Radian per second (rad/s)"
+    },
+    {
+      "id": "unit-power",
+      "title": "Power unit",
+      "topic": "ac",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of power?",
+      "choices": [
+        "Henry (H)",
+        "Watt (W)",
+        "Joule (J)",
+        "Volt (V)"
+      ],
+      "answer": 1,
+      "steps": [
+        "Power is energy transferred per time; 1 W = 1 J/s."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Watt (W)"
+    },
+    {
+      "id": "unit-phase",
+      "title": "Phase of oscillation unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of phase of oscillation?",
+      "choices": [
+        "Radian per second (rad/s)",
+        "Hertz (Hz)",
+        "Metre (m)",
+        "Radian (rad)"
+      ],
+      "answer": 3,
+      "steps": [
+        "Phase is an angle within the cycle, not its rate of change."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Radian (rad)"
+    },
+    {
+      "id": "unit-amplitude",
+      "title": "Displacement amplitude unit",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "What is the SI unit of displacement amplitude?",
+      "choices": [
+        "Second (s)",
+        "Radian (rad)",
+        "Metre per second (m/s)",
+        "Metre (m)"
+      ],
+      "answer": 3,
+      "steps": [
+        "For a displacement oscillation, amplitude is a length. Other oscillating quantities have their own amplitude units."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "",
+      "answerText": "Metre (m)"
+    },
+    {
+      "id": "vacuum-permeability",
+      "title": "Vacuum magnetic permeability",
+      "topic": "magnetic",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "Which value is the vacuum magnetic permeability μ₀ at introductory precision?",
+      "choices": [
+        "ε₀ ≈ 4π × 10⁻¹² F/m",
+        "μ₀ ≈ 4π × 10⁻⁷ H/m",
+        "ε₀ ≈ 8.85 × 10⁻¹² F/m",
+        "μ₀ ≈ 2π × 10⁻⁷ H/m"
+      ],
+      "answer": 1,
+      "steps": [
+        "The symbol μ₀ denotes magnetic permeability; ε₀ denotes electric permittivity.",
+        "At the precision of this course, use μ₀ ≈ 4π × 10⁻⁷ H/m.",
+        "H/m is equivalent to T m/A."
+      ],
+      "equations": [],
+      "kind": "theory",
+      "given": "",
+      "find": "",
+      "check": "Check the physical quantity, units and assumptions before selecting a formula.",
+      "sourceNote": "The source calls this “free-space electric permeability,” mixing two terms. The intended μ₀ option is magnetic permeability. Its familiar numerical value is approximate in the modern SI.",
+      "answerText": "μ₀ ≈ 4π × 10⁻⁷ H/m"
+    },
+    {
+      "id": "shm-superposition",
+      "title": "Add two same-frequency oscillations",
+      "topic": "shm",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "x₁ = 4 cos(ωt) cm and x₂ = 3 cos(ωt + π/3) cm. Find the amplitude and initial phase of x = x₁ + x₂, written as A cos(ωt + φ).",
+      "choices": [
+        "A = √37 cm ≈ 6.08 cm; φ ≈ +0.441 rad",
+        "A = 7 cm; φ = π/3",
+        "A = 5 cm; φ = 0",
+        "A ≈ 6.08 cm; φ ≈ −0.441 rad"
+      ],
+      "answer": 0,
+      "steps": [
+        "Expand cos(ωt + π/3) into cosine and sine parts.",
+        "x = [4 + 3 cos(π/3)]cosωt − [3 sin(π/3)]sinωt = 5.5cosωt − 2.598sinωt cm.",
+        "Compare with A cos(ωt + φ) = A cosφ cosωt − A sinφ sinωt.",
+        "A = √(5.5² + 2.598²) = √37 ≈ 6.08 cm.",
+        "φ = arctan(2.598/5.5) ≈ +0.441 rad = 25.3°. Both components determine the quadrant."
+      ],
+      "equations": [
+        "A=\\sqrt{4^2+3^2+2(4)(3)\\cos(\\pi/3)}=\\sqrt{37}\\ \\mathrm{cm}",
+        "\\tan\\phi=\\frac{3\\sin(\\pi/3)}{4+3\\cos(\\pi/3)}\\approx0.4724",
+        "\\phi\\approx0.441\\ \\mathrm{rad}"
+      ],
+      "kind": "problem",
+      "given": "A₁ = 4 cm; A₂ = 3 cm; phase difference π/3; same ω",
+      "find": "Resultant amplitude A and phase φ",
+      "check": "The amplitude lies between |4 − 3| = 1 cm and 4 + 3 = 7 cm. The phase lies between the two input phases.",
+      "sourceNote": "",
+      "answerText": "A = √37 cm ≈ 6.08 cm; φ ≈ +0.441 rad"
+    },
+    {
+      "id": "lc-energy-voltage",
+      "title": "LC energy and maximum capacitor voltage",
+      "topic": "lc",
+      "sources": [
+        "quiz-1"
+      ],
+      "prompt": "An ideal LC circuit has L = 40 mH, C = 2.0 μF and maximum current 0.50 A. Find total oscillation energy and maximum capacitor voltage.",
+      "choices": [
+        "E = 5.0 mJ; Umax ≈ 70.7 V",
+        "E = 5.0 J; Umax ≈ 2236 V",
+        "E = 10 mJ; Umax = 100 V",
+        "E = 2.5 mJ; Umax = 50 V"
+      ],
+      "answer": 0,
+      "steps": [
+        "At maximum current, all ideal-circuit energy is magnetic: E = ½LImax².",
+        "E = ½(0.040)(0.50)² = 0.0050 J = 5.0 mJ.",
+        "At maximum capacitor voltage, the same energy is ½CUmax².",
+        "Umax = √(2E/C) = √(0.0100/(2.0 × 10⁻⁶)) = √5000 ≈ 70.7 V."
+      ],
+      "equations": [
+        "E=\\frac12(0.040)(0.50)^2=5.0\\times10^{-3}\\ \\mathrm{J}",
+        "U_{\\max}=\\sqrt{\\frac{2(5.0\\times10^{-3})}{2.0\\times10^{-6}}}\\approx70.7\\ \\mathrm{V}"
+      ],
+      "kind": "problem",
+      "given": "L = 0.040 H; C = 2.0 × 10⁻⁶ F; Imax = 0.50 A",
+      "find": "E and Umax",
+      "check": "Maximum current and maximum capacitor voltage occur a quarter-cycle apart, not simultaneously.",
+      "sourceNote": "",
+      "answerText": "E = 5.0 mJ; Umax ≈ 70.7 V"
+    }
+  ],
+  "notes": [
+    "These are photographed endterm and quiz questions used as additional final revision, not a prediction of the actual final.",
+    "Repeated photographs and repeated questions are merged. Different numerical data or different peak/RMS conditions stay separate.",
+    "Four joke questions and two unrelated networking sheets are excluded. Answer choices are checked practice choices; source-letter positions are not preserved.",
+    "Original source wording is clarified where needed. Numerical discrepancies and ambiguous notation are flagged beside the affected question."
+  ]
+}
