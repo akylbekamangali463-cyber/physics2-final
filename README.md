@@ -57,3 +57,7 @@ The `#materials` section includes 42-page practice solutions and 14-page annotat
 ## Native worked practices
 
 `data/practice.json` holds 89 problems and reference activities from all ten practices, with English conditions, normalized formulas and Russian worked steps. `web/js/practice.js` renders these as readable cards with solution reveals, search, topic navigation and browser-local review marks. Old `#document/solutions/PAGE` links select the corresponding practice. Source ambiguities and incomplete puzzle references are explicitly retained. PDFs remain optional references.
+
+## Observatory Studio appearance
+
+`web/studio.css` provides the compact responsive navigation, editorial hero, practice rail and aligned lecture cards across the four existing themes. Lecture artwork adds topic-specific vector pulses on click; `web/js/studio.js` adds restrained pointer parallax on the hero. Decorative motion respects the motion toggle and reduced-motion preference.
